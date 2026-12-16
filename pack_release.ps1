@@ -1,14 +1,17 @@
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
-$exe = Join-Path (Split-Path $root) 'IsaacCompanion.exe'
+$release = Join-Path $root 'Release'
+[void][IO.Directory]::CreateDirectory($release)
+$exe = Join-Path $release 'IsaacCompanion.exe'
 & "$root/build.ps1" -OutputPath $exe
 if ([Diagnostics.FileVersionInfo]::GetVersionInfo($exe).FileVersion -ne '4.7.0.0') { throw 'Unexpected version' }
 Add-Type -AssemblyName System.IO.Compression.FileSystem
-$dest = Join-Path (Split-Path $root) 'IsaacCompanion_v4.7_Portable.zip'
+$dest = Join-Path $release 'IsaacCompanion_v4.7_Portable.zip'
 $files = @{'IsaacCompanion.exe'=$exe}
-foreach ($n in 'START-HERE.txt','quick_guide.txt','ZAMIELL-LICENSE','zh-ref-LICENSE','zh-ref-THIRD_PARTY_NOTICES.md') { $files[$n] = Join-Path $root $n }
-foreach ($n in 'metadata.xml','main.lua') { $files["Bridge/$n"] = Join-Path $root $n }
-foreach ($n in 'catalog','item_lookup','item_quality','crafting','pinyin','form_tags','pocket_objects','pocket_unlocks','challenges','crafting_pools') { $files["Defaults/$n.tsv"] = Join-Path $root "$n.tsv" }
+foreach ($n in 'START-HERE.txt','quick_guide.txt') { $files[$n] = Join-Path $root "docs/$n" }
+foreach ($n in 'ZAMIELL-LICENSE','zh-ref-LICENSE','zh-ref-THIRD_PARTY_NOTICES.md') { $files[$n] = Join-Path $root "third_party/$n" }
+foreach ($n in 'metadata.xml','main.lua') { $files["Bridge/$n"] = Join-Path $root "bridge/$n" }
+foreach ($n in 'catalog','item_lookup','item_quality','crafting','pinyin','form_tags','pocket_objects','pocket_unlocks','challenges','crafting_pools') { $files["Defaults/$n.tsv"] = Join-Path $root "data/$n.tsv" }
 $temp = "$dest.$([guid]::NewGuid()).tmp"
 $zip = [IO.Compression.ZipFile]::Open($temp,'Create')
 try { foreach ($n in ($files.Keys | Sort-Object)) { [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,$files[$n],$n) } } finally { $zip.Dispose() }

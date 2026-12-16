@@ -2,7 +2,7 @@ from pathlib import Path
 import sys
 import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'lua_test_deps'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lua_test_deps'))
 from lupa.lua53 import LuaRuntime
 
 STUB = r'''
@@ -61,7 +61,7 @@ class BridgeTest(unittest.TestCase):
             ModCallbacks.MC_POST_NEW_LEVEL=12
             PickupVariant={PICKUP_HEART=10}
         """)
-        self.lua.execute(Path(__file__).with_name('main.lua').read_text(encoding='utf-8'))
+        self.lua.execute((Path(__file__).resolve().parents[1] / 'bridge' / 'main.lua').read_text(encoding='utf-8'))
         self.lua.execute('PickupVariant=nil; invoke(1)')
 
     def run_lua(self, code):
@@ -874,7 +874,7 @@ class BridgeTest(unittest.TestCase):
             CharacterMenu={GetActiveStatus=function() return status end,GetSelectedCharacterPlayerType=function() return selected end}
             MenuManager={GetActiveMenu=function() return menu end}
         ''')
-        lua.execute(Path(__file__).with_name('main.lua').read_text(encoding='utf-8'))
+        lua.execute((Path(__file__).resolve().parents[1] / 'bridge' / 'main.lua').read_text(encoding='utf-8'))
         lua.execute('invoke(13)')
         self.assertIn('event=menu bridge=4.7 player=3',lua.execute('return lines[#lines]'))
         lua.execute('now=1100; status=2; invoke(13)')

@@ -1,6 +1,6 @@
 ﻿param([string]$OutputPath = (Join-Path $PSScriptRoot 'IsaacPanel.exe'))
 $ErrorActionPreference = 'Stop'
-$releaseInfo = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'AssemblyInfo.cs'))
+$releaseInfo = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'src/Core/AssemblyInfo.cs'))
 $releaseMatch = [regex]::Match($releaseInfo, 'public const string Version = "([0-9]+\.[0-9]+)"')
 if (-not $releaseMatch.Success) { throw '无法读取程序集版本号。' }
 $version = $releaseMatch.Groups[1].Value
@@ -27,5 +27,38 @@ function Invoke-IsaacHiddenCompiler {
         if ($process.ExitCode -ne 0) { throw "Compilation failed ($($process.ExitCode))" }
     } finally { $process.Dispose() }
 }
-Invoke-IsaacHiddenCompiler /nologo /utf8output /warn:4 /warnaserror+ /target:winexe /optimize+ /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll /reference:System.Security.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll /reference:System.Xml.Linq.dll "/out:$OutputPath" "/win32icon:$PSScriptRoot\DungeonCandle.ico" "/resource:$PSScriptRoot\DungeonCandle.ico,DungeonCandle.ico" "/resource:$PSScriptRoot\catalog.tsv,catalog.tsv" "/resource:$PSScriptRoot\item_lookup.tsv,item_lookup.tsv" "/resource:$PSScriptRoot\main.lua,main.lua" "/resource:$PSScriptRoot\metadata.xml,metadata.xml" "/resource:$PSScriptRoot\quick_guide.txt,quick_guide.txt" "$PSScriptRoot\Panel.cs" "$PSScriptRoot\AssemblyInfo.cs" "$PSScriptRoot\PracticeTelemetry.cs" "$PSScriptRoot\RunPracticeHints.cs" "$PSScriptRoot\HighRiskSynergies.cs" "$PSScriptRoot\ModProfiles.cs" "$PSScriptRoot\ModProfileControls.cs" "$PSScriptRoot\AutomaticSaveSnapshots.cs" "$PSScriptRoot\PracticalSettingsActions.cs" "$PSScriptRoot\RunReport.cs" "$PSScriptRoot\DamageSourceCatalog.cs" "$PSScriptRoot\ModInstallerService.cs" "$PSScriptRoot\ModInstallationDiagnostics.cs" "$PSScriptRoot\ModWorkshopService.cs" "$PSScriptRoot\ModManagerPage.cs" "${PSScriptRoot}\CraftingPoolCalibration.cs" "${PSScriptRoot}\QuickGuideDialog.cs" "${PSScriptRoot}\BuildLabEngine.cs" "${PSScriptRoot}\VoiceNotifier.cs" "${PSScriptRoot}\DynamicModCatalog.cs" "${PSScriptRoot}\ModFileIndex.cs" "${PSScriptRoot}\ModEidTranslations.cs" "${PSScriptRoot}\ModSourceFilter.cs" "${PSScriptRoot}\ModifierHotkeyManager.cs" "${PSScriptRoot}\GameInstallation.cs" "$PSScriptRoot\DarkControls.cs" "$PSScriptRoot\WindowLayoutSettings.cs" "$PSScriptRoot\PixelIconPainter.cs" "$PSScriptRoot\SpriteAssetManager.cs" "$PSScriptRoot\ItemGalleryPage.cs" "$PSScriptRoot\CatalogFilterBar.cs" "$PSScriptRoot\IconGridView.cs" "$PSScriptRoot\CompletionPostItControl.cs" "$PSScriptRoot\SpinChainControl.cs" "/resource:$PSScriptRoot\item_quality.tsv,item_quality.tsv" "$PSScriptRoot\BufferedControls.cs" "$PSScriptRoot\SidebarNav.cs" "$PSScriptRoot\GlobalStatusBar.cs" "$PSScriptRoot\GlobalSearchPanel.cs" "$PSScriptRoot\SettingsPage.cs" "$PSScriptRoot\Tracker.cs" "$PSScriptRoot\ItemLookup.cs" "$PSScriptRoot\ItemLookupPage.cs" "$PSScriptRoot\MissingGroupsPage.cs" "$PSScriptRoot\CollectionFeatures.cs" "$PSScriptRoot\RunCompanion.cs" "$PSScriptRoot\FloorNameHelper.cs" "$PSScriptRoot\UnlockChain.cs" "$PSScriptRoot\CompanionToolsPage.cs" "$PSScriptRoot\RunPages.cs" "$PSScriptRoot\CollectionRoute.cs" "$PSScriptRoot\RoutePlannerPage.cs" "$PSScriptRoot\CompactMode.cs" "$PSScriptRoot\CompactSections.cs" "$PSScriptRoot\CompactTrackerView.cs" "$PSScriptRoot\LiveGoalEvaluator.cs" "$PSScriptRoot\ItemListsPage.cs" "$PSScriptRoot\GrantPage.cs" "$PSScriptRoot\GrantEffectFilter.cs" "$PSScriptRoot\DungeonTheme.cs" "$PSScriptRoot\DungeonLayout.cs" "$PSScriptRoot\UserSettings.cs" "$PSScriptRoot\HotKeyManager.cs" "$PSScriptRoot\AliasSearch.cs" "$PSScriptRoot\BridgeProtocol.cs" "$PSScriptRoot\SpindownAdvisor.cs" "$PSScriptRoot\V2Catalog.cs" "$PSScriptRoot\ChallengesPage.cs" "$PSScriptRoot\RoomIntel.cs" "$PSScriptRoot\NextRunAdvisor.cs" "$PSScriptRoot\CraftingGuide.cs" "/resource:$PSScriptRoot\crafting.tsv,crafting.tsv" "$PSScriptRoot\CatalogOverrides.cs" "$PSScriptRoot\SaveBackupManager.cs" "$PSScriptRoot\SafetyAndActions.cs" "/resource:$PSScriptRoot\pinyin.tsv,pinyin.tsv" "/resource:$PSScriptRoot\form_tags.tsv,form_tags.tsv" "/resource:$PSScriptRoot\pocket_objects.tsv,pocket_objects.tsv" "/resource:$PSScriptRoot\pocket_unlocks.tsv,pocket_unlocks.tsv" "/resource:$PSScriptRoot\challenges.tsv,challenges.tsv" "$PSScriptRoot\GuideTelemetry.cs" "$PSScriptRoot\RunAdvisorEngine.cs" "$PSScriptRoot\SynergyScanner.cs" "$PSScriptRoot\TaintedAssistant.cs" "$PSScriptRoot\SecretRoomHelper.cs" "$PSScriptRoot\CompactContextRenderer.cs" "$PSScriptRoot\DeadGodPlanner.cs" "$PSScriptRoot\AiGuidePanel.cs" "/resource:$PSScriptRoot\crafting_pools.tsv,crafting_pools.tsv" "$PSScriptRoot\ActionGuideEngine.cs" "$PSScriptRoot\BuildDiagnosis.cs" "$PSScriptRoot\ModConflictCatalog.cs" "$PSScriptRoot\ChallengeGuide.cs" "$PSScriptRoot\EnvironmentDiagnostics.cs" "$PSScriptRoot\OverlayShortcuts.cs" "$PSScriptRoot\OverlayHotkeyBar.cs" "$PSScriptRoot\OverlayAppearance.cs" "$PSScriptRoot\OverlayFooterSettings.cs" "$PSScriptRoot\MarkTargetActions.cs" "$PSScriptRoot\V45LiveViews.cs" "$PSScriptRoot\SessionNavigation.cs" "$PSScriptRoot\EnvironmentDiagnosticsView.cs" "$PSScriptRoot\OverlayRunTelemetry.cs" "$PSScriptRoot\PocketReference.cs" "$PSScriptRoot\OverlayRunHints.cs" "$PSScriptRoot\UnlockPriorityPlanner.cs" "$PSScriptRoot\PriorityUnlockView.cs" "$PSScriptRoot\TransformationStatusView.cs" "$PSScriptRoot\OverlayAssistView.cs" "$PSScriptRoot\OverlayCharacterPicker.cs" "$PSScriptRoot\OverlayLock.cs" "$PSScriptRoot\ModifierState.cs" "$PSScriptRoot\AutomaticMarkTracking.cs" "$PSScriptRoot\ModZipEncoding.cs" "$PSScriptRoot\LocalModImport.cs" "$PSScriptRoot\DungeonContextMenu.cs" "$PSScriptRoot\ModDownloadMenu.cs" "$PSScriptRoot\ModLocalImportView.cs" "$PSScriptRoot\WorkshopCategoryFilter.cs" "$PSScriptRoot\RouteUnlocks.cs" "$PSScriptRoot\RouteTriggerGuide.cs" "$PSScriptRoot\RouteGuidanceViews.cs" "$PSScriptRoot\AchievementMilestones.cs" "$PSScriptRoot\OverlayTextLayout.cs" "$PSScriptRoot\CompactToolTips.cs" "$PSScriptRoot\SaveReloadMonitor.cs" "$PSScriptRoot\PrerequisiteProgression.cs" "$PSScriptRoot\SaveReloadIntegration.cs" "$PSScriptRoot\CharacterUnlocks.cs" "$PSScriptRoot\PlanetariumGuide.cs" "$PSScriptRoot\RunFloorProgress.cs" "$PSScriptRoot\RunSafetyRules.cs" "$PSScriptRoot\RunSafetyViews.cs" "$PSScriptRoot\LiveCharacterTracking.cs" "$PSScriptRoot\OverlayWindowBounds.cs" "$PSScriptRoot\SaveFileLocator.cs"
+$compilerOptions = @(
+    '/nologo'
+    '/utf8output'
+    '/warn:4'
+    '/warnaserror+'
+    '/target:winexe'
+    '/optimize+'
+    '/reference:System.Windows.Forms.dll'
+    '/reference:System.Drawing.dll'
+    '/reference:System.Net.Http.dll'
+    '/reference:System.Web.Extensions.dll'
+    '/reference:System.Security.dll'
+    '/reference:System.IO.Compression.dll'
+    '/reference:System.IO.Compression.FileSystem.dll'
+    '/reference:System.Xml.Linq.dll'
+    "/out:$OutputPath"
+    "/win32icon:$PSScriptRoot\assets\DungeonCandle.ico"
+    "/resource:$PSScriptRoot\assets\DungeonCandle.ico,DungeonCandle.ico"
+    "/resource:$PSScriptRoot\data\catalog.tsv,catalog.tsv"
+    "/resource:$PSScriptRoot\data\item_lookup.tsv,item_lookup.tsv"
+    "/resource:$PSScriptRoot\bridge\main.lua,main.lua"
+    "/resource:$PSScriptRoot\bridge\metadata.xml,metadata.xml"
+    "/resource:$PSScriptRoot\docs\quick_guide.txt,quick_guide.txt"
+    "/resource:$PSScriptRoot\data\item_quality.tsv,item_quality.tsv"
+    "/resource:$PSScriptRoot\data\crafting.tsv,crafting.tsv"
+    "/resource:$PSScriptRoot\data\pinyin.tsv,pinyin.tsv"
+    "/resource:$PSScriptRoot\data\form_tags.tsv,form_tags.tsv"
+    "/resource:$PSScriptRoot\data\pocket_objects.tsv,pocket_objects.tsv"
+    "/resource:$PSScriptRoot\data\pocket_unlocks.tsv,pocket_unlocks.tsv"
+    "/resource:$PSScriptRoot\data\challenges.tsv,challenges.tsv"
+    "/resource:$PSScriptRoot\data\crafting_pools.tsv,crafting_pools.tsv"
+)
+$sources = Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'src') -Filter '*.cs' -File -Recurse | Sort-Object FullName | ForEach-Object { $_.FullName }
+Invoke-IsaacHiddenCompiler @compilerOptions @sources
 Write-Output "Build v$version succeeded: $OutputPath (0 errors, 0 warnings)"
