@@ -1,7 +1,8 @@
 name: Release v4.7
 on:
   push:
-    tags: ['v4.7']
+    branches: [main]
+    paths: ['.github/workflows/release-v47.yml']
 permissions:
   contents: write
 jobs:
@@ -10,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: refs/tags/v4.7
           persist-credentials: false
       - name: Build and verify portable archive
         shell: powershell
@@ -20,6 +22,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $zip = '../IsaacCompanion_v4.7_Portable.zip'
-          Add-Content RELEASE-v4.7.md ("
-SHA-256: " + (Get-FileHash $zip).Hash)
+          Add-Content RELEASE-v4.7.md ("`nSHA-256: " + (Get-FileHash $zip).Hash)
           gh release create v4.7 $zip --verify-tag --title '以撒随身面板 · Isaac Companion v4.7' --notes-file RELEASE-v4.7.md
