@@ -1,6 +1,6 @@
 # 以撒随身面板 · Isaac Companion v4.7
 
-[简体中文](#中文) · [English](#english) · [更新记录 / Changelog](CHANGELOG.md)
+[下载便携版 / Download portable ZIP](https://github.com/yeyuaaaaaa/IsaacCompanion/releases/tag/v4.7) · [简体中文](#中文) · [English](#english) · [更新记录 / Changelog](CHANGELOG.md)
 
 ## 中文
 
