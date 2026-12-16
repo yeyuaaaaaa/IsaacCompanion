@@ -1,0 +1,1360 @@
+﻿A	1	Magdalene	抹大拉	同时拥有至少 7 个红心容器。	Magdalene (character)	cumulative			1	Have 7 or more Red Heart Containers at one time
+A	2	Cain	该隐	同时持有 55 枚硬币。	Cain (character)	cumulative			1	Hold 55 Coins at one time
+A	3	Judas	犹大	击败撒但。	Judas (character)	boss_first_kill		satan	1	Defeat Satan
+A	4	The Womb	子宫	击败妈腿。	Chapter 4 - The Womb unlocked.	misc			0	Defeat Mom
+A	5	The Harbingers	天启骑士	击败妈腿。	The horsemen are loose.	misc			0	Defeat Mom
+A	6	A Cube of Meat	肉块	击败妈腿。	A Cube of Meat (item)	misc			0	Defeat Mom
+A	7	The Book of Revelations	启示录	击败饥荒骑士、瘟疫骑士、战争骑士或死亡骑士1次。	The Book of Revelations (item)	misc			0	Defeat a Harbinger
+A	8	A Noose	超凡升天	击败妈妈的心脏3次。	A Noose (item)	cumulative			0	Defeat Mom's Heart 3 times
+A	9	The Nail	钉子	用阿撒泻勒获得头目车轮战通关标记。	The Nail (item)	character_completion	azazel	boss_rush	0	Complete the Boss Rush as Azazel
+A	10	A Quarter	25美分	击败妈妈的心脏8次。	A Quarter (item)	cumulative			0	Defeat Mom's Heart 8 times
+A	11	A Fetus in a Jar	胎儿博士	击败妈妈的心脏9次。	A Fetus in a Jar (item)	cumulative			0	Defeat Mom's Heart 9 times
+A	12	A Small Rock	小石头	摧毁标记石头100次。	A Small Rock (item)	cumulative			0	Destroy 100 Tinted Rocks
+A	13	Monstro's Tooth	萌死戳的牙	通关第一章。	Monstro's Tooth (item)	cumulative			0	Beat Chapter 1
+A	14	Lil' Chubby	小胖蛆	通关第二章。	Lil' Chubby (item)	cumulative			0	Beat Chapter 2
+A	15	Loki's Horns	洛基的角	击败双子洛基。	Loki's Horns (item)	misc			0	Defeat Lokii
+A	16	Something From The Future	来自未来的家伙！	通过地下室40次。	New boss in the basement!	cumulative			0	Beat Basement 40 times
+A	17	Something Cute	可爱的家伙	累计通关第二章 30 次。	New boss in the caves!	cumulative			0	Beat Chapter 2 30 times
+A	18	Something Sticky	粘粘的家伙	通过深牢20次。	New boss in the depths!	cumulative			0	Beat Chapter 3 20 times
+A	19	A Bandage	超级绷带女孩	在同一局中将绷带球升到 4 级，召唤超级绷带女孩。可通过拾取 4 个绷带球达成。	A Bandage (item)	cumulative			0	Make a Super Bandage Girl by picking up 4 copies of Ball of Bandages in one runSee Unlocking Super Meat Boy & Super Bandage Girl
+A	20	A Cross	圣遗物	使用抹大拉击败大教堂的以撒。	A Cross (item)	character_completion	magdalene	isaac	0	Defeat Isaac as Magdalene
+A	21	A Bag of Pennies	硬币袋	使用该隐击败大教堂的以撒。	A Bag of Pennies (item)	character_completion	cain	isaac	0	Defeat Isaac as Cain
+A	22	The Book of Sin	七原罪之书	击败傲慢、贪婪、色欲、嫉妒、暴食、愤怒和懒惰各1次。	The Book of Sin (item)	cumulative			0	Defeat all 7 Deadly Sins
+A	23	Little Gish	吉什宝宝	击败吉什1次。	Little Gish (item)	misc			0	Defeat Gish
+A	24	Little Steven	史蒂文宝宝	击败史蒂文1次。	Little Steven (item)	misc			0	Defeat Steven
+A	25	Little C.H.A.D.	查德宝宝	击败查德1次。	Little C.H.A.D. (item)	misc			0	Defeat C.H.A.D.
+A	26	A Gamekid	游戏掌机	进入10个赌博房。	A Gamekid (item)	cumulative			0	Visit 10 Arcades
+A	27	A Halo	光环	使用圣经击败妈妈、妈妈的心脏或它还活着！。	A Halo (item)	misc			0	Defeat Mom, Mom's Heart, or It Lives! using The Bible or XV - The Devil?
+A	28	Mr. Mega	大爆弹先生	摧毁标记石头10次。	Mr. Mega (item)	cumulative			0	Destroy 10 Tinted Rocks
+A	29	The D6	六面骰	用???获得以撒通关标记。	Isaac now holds the D6!	character_completion	blue_baby	isaac	0	Defeat Isaac as ???
+A	30	The Scissors	剪刀	统计数据中的死亡次数达到100次。	The Scissors (item)	cumulative			0	Die 100 times
+A	31	The Parasite	寄生虫	在一局游戏中，拾取2个标签“死亡”的道具。	The Parasite (item)	cumulative			0	Pick up 2 dead-related items in a single run Dead-related items are Bob's Rotten Head, Dead Cat, Cricket's Head, and Tammy's Head Dead-related items have the 'dead' item tag
+A	32	???	???	累计击败妈心 10 次。	??? (character)	cumulative			1	Defeat Mom's Heart 10 times
+A	33	Everything Is Terrible!!!	一切都好可怕！！！	累计击败妈心 5 次。	The game just got harder!	cumulative			0	Defeat Mom's Heart 5 times
+A	34	It Lives!	它还活着！	击败妈妈的心脏11次。	Your future's past waits.	cumulative			0	Defeat Mom's Heart 11 times
+A	35	Mom's Contact	妈妈的美瞳	在一局游戏中，拾取3个标签“妈妈”的道具。	Mom's Contact (item)	misc			0	Obtain three Yes Mother? items in one run
+A	36	The Necronomicon	死灵之书	使用XIII-死亡4次。	The Necronomicon (item)	cumulative			0	Use XIII - Death 4 times
+A	37	Basement Boy	地下室小子	在不受到伤害的情况下，通过第一章。	Beat basement without taking damage.	cumulative			0	Beat Chapter 1 without taking damage
+A	38	Spelunker Boy	探窟小子	在不受到伤害的情况下，通过第二章。	Beat caves without taking damage.	cumulative			0	Beat Chapter 2 without taking damage
+A	39	Dark Boy	黑暗小子	在不受到伤害的情况下，通过第三章。	Beat depths without taking damage.	cumulative			0	Beat Chapter 3 without taking damage
+A	40	Mama's Boy	妈宝小子	在不受到伤害的情况下，通过第四章。	Beat womb without taking damage.	cumulative			0	Beat Chapter 4 without taking damage
+A	41	Golden God!	黄金大神	击败???和羔羊各1次。	You are the best!!	misc			0	Defeat ??? and The Lamb
+A	42	Eve	夏娃	连续两层均不拾取心。	Eve (character)	cumulative			1	Don't pick up any hearts for 2 floors in a row
+A	43	Mom's Knife	妈妈的菜刀	用以撒获得撒但通关标记。	Mom's Knife (item)	character_completion	isaac	satan	0	Defeat Satan as Isaac
+A	44	The Razor	剃刀片	用夏娃获得撒但通关标记。	The Razor (item)	character_completion	eve	satan	0	Defeat Satan as Eve
+A	45	Guardian Angel	守护天使	用抹大拉获得撒但通关标记。	Guardian Angel (item)	character_completion	magdalene	satan	0	Defeat Satan as Magdalene
+A	46	A Bag of Bombs	炸弹袋	用该隐获得撒但通关标记。	A Bag of Bombs (item)	character_completion	cain	satan	0	Defeat Satan as Cain
+A	47	Demon Baby	恶魔宝宝 A	用阿撒泻勒获得羔羊通关标记。	Demon Baby (item)	character_completion	azazel	lamb	0	Defeat The Lamb as Azazel
+A	48	Forget Me Now	遗忘药 A	用???获得撒但通关标记。	Forget Me Now (item)	character_completion	blue_baby	satan	0	Defeat Satan as ???
+A	49	The D20	二十面骰！	用以撒获得???通关标记。	The D20 (item)	character_completion	isaac	blue_baby	0	Defeat ??? as Isaac
+A	50	Celtic Cross	凯尔特十字	用抹大拉获得???通关标记。	Celtic Cross (item)	character_completion	magdalene	blue_baby	0	Defeat ??? as Magdalene
+A	51	Abel	亚伯	用该隐获得羔羊通关标记。	Abel (item)	character_completion	cain	lamb	0	Defeat The Lamb as Cain
+A	52	Curved Horn	弯羊角	用犹大获得羔羊通关标记。	Curved Horn (item)	character_completion	judas	lamb	0	Defeat The Lamb as Judas
+A	53	Sacrificial Dagger	献祭匕首	用夏娃获得???通关标记。	Sacrificial Dagger (item)	character_completion	eve	blue_baby	0	Defeat ??? as Eve
+A	54	Bloody Lust	嗜血	用参孙获得以撒通关标记。	Bloody Lust (item)	character_completion	samson	isaac	0	Defeat Isaac as Samson
+A	55	Blood Penny	染血硬币	用参孙获得???通关标记。	Blood Penny (item)	character_completion	samson	blue_baby	0	Defeat ??? as Samson
+A	56	Blood Rights	血之权利	用参孙获得撒但通关标记。	Blood Rights (item)	character_completion	samson	satan	0	Defeat Satan as Samson
+A	57	The Polaroid	全家福	击败以撒5次。	The Polaroid (item)	cumulative			0	Defeat Isaac 5 times
+A	58	Dad's Key	爸爸的钥匙	在同一局中拾取两块钥匙碎片。	Dad's Key (item)	misc			0	Pick up both Key Pieces from the Angels in one run
+A	59	Blue Candle	蓝蜡烛 A	捐献900枚硬币给捐款机。	Blue Candle (item)	cumulative			0	Donate 900 coins to the Donation Machine
+A	60	Burnt Penny	焦灼硬币	通过挑战 #13。	Burnt Penny (item)	challenge		challenge_13	0	Complete Beans! (challenge #13)
+A	61	Lucky Toe	幸运脚趾！	消灭商店店主20次。	Lucky Toe (item)	cumulative			0	Blow up 20 Shopkeepers
+A	62	Epic Fetus	史诗胎儿博士	通过挑战 #19。	Epic Fetus (item)	challenge		challenge_19	0	Complete The Family Man (challenge #19)
+A	63	SMB Super Fan	超级食肉男孩死忠粉	通过挑战 #14。	SMB Super Fan (item)	challenge		challenge_14	0	Complete It's in the Cards (challenge #14)
+A	64	Counterfeit Coin	假币	在赌博乞丐处赌博100次。	Counterfeit Coin (item)	cumulative			0	Play either Shell Game or Hell Game 100 times
+A	65	Guppy's Hairball	嗝屁猫的毛球	在一局游戏中，拾取3个标签“嗝屁猫”的道具。	Guppy's Hairball (item)	misc			0	Become Guppy
+A	66	A Forgotten Horseman	被遗忘的骑士	在天使房中，拾取10个道具。		cumulative			0	Take 10 Angel Room items
+A	67	Samson	参孙	连续两层均不受伤。	Samson (character)	cumulative			1	Complete 2 floors in a row without taking damage
+A	68	Something Icky	恶心的家伙！	击败以撒10次。	New boss in the womb!	cumulative			0	Defeat Isaac 10 times
+A	69	!Platinum God!	白金大神！	解锁重生版本中除游魂及其相关成就以外的所有道具、结局和成就。	OMG!	cumulative			0	Collect all non-DLC items, and unlock all non-DLC secrets and endings (minus The Lost and his 6 unlockable items)
+A	70	Isaac's Head	以撒的头	用以撒获得头目车轮战通关标记。	Isaac's Head (item)	character_completion	isaac	boss_rush	0	Complete the Boss Rush as Isaac
+A	71	Maggy's Faith	抹大拉的信仰	用抹大拉获得羔羊通关标记。	Maggy's Faith (item)	character_completion	magdalene	lamb	0	Defeat The Lamb as Magdalene
+A	72	Judas' Tongue	犹大的舌头	用犹大获得撒但通关标记。	Judas' Tongue (item)	character_completion	judas	satan	0	Defeat Satan as Judas
+A	73	???'s Soul	???的灵魂	用???获得羔羊通关标记。	???'s Soul (item)	character_completion	blue_baby	lamb	0	Defeat The Lamb as ???
+A	74	Samson's Lock	参孙的发髻	用参孙获得羔羊通关标记。	Samson's Lock (item)	character_completion	samson	lamb	0	Defeat The Lamb as Samson
+A	75	Cain's Eye	该隐的眼睛	用该隐获得???通关标记。	Cain's Eye (item)	character_completion	cain	blue_baby	0	Defeat ??? as Cain
+A	76	Eve's Bird Foot	夏娃的鸟爪	用夏娃获得以撒通关标记。	Eve's Bird Foot (item)	character_completion	eve	isaac	0	Defeat Isaac as Eve
+A	77	The Left Hand	左断手	用犹大获得 ??? 通关标记，或者击败究极傲慢1次。	The Left Hand (item)	character_completion	judas	blue_baby	0	Defeat Ultra Pride as any character, or ??? as Judas
+A	78	The Negative	底片	击败撒但5次。	The Negative (item)	cumulative			0	Defeat Satan 5 times
+A	79	Azazel	阿撒泻勒	同一局完成三次恶魔交易。	Azazel (character)	cumulative			1	Make 3 Deals with the Devil in one run
+A	80	Lazarus	拉撒路	同时拥有至少 4 颗魂心。	Lazarus (character)	cumulative			1	Have 4 or more Soul Hearts at one time
+A	81	Eden	伊甸	完成第四章。	Eden (character)	cumulative			1	Complete Chapter 4
+A	82	The Lost	游魂	携带寻人启事，在献祭房内死亡。	The Lost (character)	misc			1	It's complicated Die in a Sacrifice Room while holding Missing Poster
+A	83	Dead Boy	死亡小子	在不受到伤害的情况下，通过第六章。	Beat Chest or Dark Room without taking damage.	cumulative			0	Complete Chapter 6 without taking damage
+A	84	The Real Platinum God	真·白金大神！	收集所有道具并解锁所有结局。	111% now stop playing!	cumulative			0	Collect all non-DLC items, and unlock all non-DLC secrets and endings
+A	85	Lucky Rock	幸运石 A	摧毁100个石头。	Destroy 100 rocks.	cumulative			0	Destroy 100 rocks
+A	86	The Cellar	地窖	击败地下室中的所有头目各1次。	Alt stage to the basement.	misc			0	Beat all Basement bosses Except Baby PlumNot restricted to beating bosses in The Basement
+A	87	The Catacombs	墓穴	击败洞穴中的所有头目各1次。	Alt stage to the caves.	misc			0	Beat all Caves bosses Except BumbinoNot restricted to beating bosses in The Caves
+A	88	The Necropolis	坟场	击败深牢中的所有头目各1次。	Alt stage to the depths.	misc			0	Beat all Depths bosses Except Reap CreepNot restricted to beating bosses in The Depths
+A	89	Rune of Hagalaz	冰雹符文	通过挑战 #1。	Rune of Hagalaz (item)	challenge		challenge_1	0	Complete Pitch Black (challenge #1)
+A	90	Rune of Jera	收获符文	通过挑战 #2。	Rune of Jera (item)	challenge		challenge_2	0	Complete High Brow (challenge #2)
+A	91	Rune of Ehwaz	马骑符文	通过挑战 #3。	Rune of Ehwaz (item)	challenge		challenge_3	0	Complete Head Trauma (challenge #3)
+A	92	Rune of Dagaz	朝夕符文 the	通过挑战 #4。	Rune of Dagaz (item)	challenge		challenge_4	0	Complete Darkness Falls (challenge #4)
+A	93	Rune of Ansuz	诸神符文	通过挑战 #5。	Rune of Ansuz (item)	challenge		challenge_5	0	Complete The Tank (challenge #5)
+A	94	Rune of Perthro	签筒符文	通过挑战 #6。	Rune of Perthro (item)	challenge		challenge_6	0	Complete Solar System (challenge #6)
+A	95	Rune of Berkano	桦木符文	通过挑战 #20。	Rune of Berkano (item)	challenge		challenge_20	0	Complete Purist (challenge #20)
+A	96	Rune of Algiz	保护符文	通过挑战 #8。	Rune of Algiz (item)	challenge		challenge_8	0	Complete Cat Got Your Tongue (challenge #8)
+A	97	Chaos Card	混沌卡	通过挑战 #9。	Chaos Card (item)	challenge		challenge_9	0	Complete Demo Man (challenge #9)
+A	98	Credit Card	信用卡	通过挑战 #10。	Credit Card (item)	challenge		challenge_10	0	Complete Cursed! (challenge #10)
+A	99	Rules Card	规则卡	通过挑战 #11。	Rules Card (item)	challenge		challenge_11	0	Complete Glass Cannon (challenge #11)
+A	100	Card Against Humanity	反人类卡	通过挑战 #12。	Card Against Humanity (item)	challenge		challenge_12	0	Complete When Life Gives You Lemons (challenge #12)
+A	101	Swallowed Penny	被吞下的硬币	通过挑战 #15。	Swallowed Penny (item)	challenge		challenge_15	0	Complete Slow Roll (challenge #15)
+A	102	Robo-Baby 2.0	机器宝宝2.0！	通过挑战 #16。	Robo-Baby 2.0 (item)	challenge		challenge_16	0	Complete Computer Savvy (challenge #16)
+A	103	Death's Touch	死神之触	通过挑战 #17。	Death's Touch (item)	challenge		challenge_17	0	Complete Waka Waka (challenge #17)
+A	104	Technology .5	科技0.5	通过挑战 #18。	Technology .5 (item)	challenge		challenge_18	0	Complete The Host (challenge #18)
+A	105	Missing No.	编号丢失	用拉撒路获得头目车轮战通关标记。	Missing No. (item)	character_completion	lazarus	boss_rush	0	Complete the Boss Rush as Lazarus
+A	106	Isaac's Tears	以撒的泪盆	用以撒获得以撒通关标记。	Isaac's Tears (item)	character_completion	isaac	isaac	0	Defeat Isaac as Isaac
+A	107	Guillotine	断头台	用犹大获得以撒通关标记。	Guillotine (item)	character_completion	judas	isaac	0	Defeat Isaac as Judas
+A	108	Judas' Shadow	犹大的影子	用犹大获得头目车轮战通关标记。	Judas' Shadow (item)	character_completion	judas	boss_rush	0	Complete the Boss Rush as Judas
+A	109	Maggy's Bow	抹大拉的蝴蝶结	用抹大拉获得头目车轮战通关标记。	Maggy's Bow (item)	character_completion	magdalene	boss_rush	0	Complete the Boss Rush as Magdalene
+A	110	Cain's Other Eye	该隐的另一只眼	用该隐获得头目车轮战通关标记。	Cain's Other Eye (item)	character_completion	cain	boss_rush	0	Complete the Boss Rush as Cain
+A	111	Black Lipstick	黑色口红	用夏娃获得羔羊通关标记。	Black Lipstick (item)	character_completion	eve	lamb	0	Defeat The Lamb as Eve
+A	112	Eve's Mascara	夏娃的睫毛膏	用夏娃获得头目车轮战通关标记。	Eve's Mascara (item)	character_completion	eve	boss_rush	0	Complete the Boss Rush as Eve
+A	113	Fate	宿命	用???获得???通关标记。	Fate (item)	character_completion	blue_baby	blue_baby	0	Defeat ??? as ???
+A	114	???'s Only Friend	???唯一的朋友	用???获得头目车轮战通关标记。	???'s Only Friend (item)	character_completion	blue_baby	boss_rush	0	Complete the Boss Rush as ???
+A	115	Samson's Chains	参孙的脚镣	用参孙获得头目车轮战通关标记。	Samson's Chains (item)	character_completion	samson	boss_rush	0	Complete the Boss Rush as Samson
+A	116	Lazarus' Rags	拉撒路的绷带	用拉撒路获得以撒通关标记。	Lazarus' Rags (item)	character_completion	lazarus	isaac	0	Defeat Isaac as Lazarus
+A	117	Broken Ankh	碎安卡十字	用拉撒路获得撒但通关标记。	Broken Ankh (item)	character_completion	lazarus	satan	0	Defeat Satan as Lazarus
+A	118	Store Credit	商店积分	用拉撒路获得???通关标记。	Store Credit (item)	character_completion	lazarus	blue_baby	0	Defeat ??? as Lazarus
+A	119	Pandora's Box	潘多拉魔盒	用拉撒路获得羔羊通关标记。	Pandora's Box (item)	character_completion	lazarus	lamb	0	Defeat The Lamb as Lazarus
+A	120	Suicide King	自杀之王	通过挑战 #7。	Suicide King (item)	challenge		challenge_7	0	Complete Suicide King (challenge #7)
+A	121	Blank Card	空白卡牌 A	用伊甸获得以撒通关标记。	Blank Card (item)	character_completion	eden	isaac	0	Defeat Isaac as Eden
+A	122	Book of Secrets	秘密之书	用伊甸获得撒但通关标记。	Book of Secrets (item)	character_completion	eden	satan	0	Defeat Satan as Eden
+A	123	Mysterious Paper	神秘纸片	用伊甸获得???通关标记。	Mysterious Paper (item)	character_completion	eden	blue_baby	0	Defeat ??? as Eden
+A	124	Mystery Sack	神秘的袋子	用伊甸获得羔羊通关标记。	Mystery Sack (item)	character_completion	eden	lamb	0	Defeat The Lamb as Eden
+A	125	Undefined	未定义	用伊甸获得头目车轮战通关标记。	Undefined (item)	character_completion	eden	boss_rush	0	Complete the Boss Rush as Eden
+A	126	Satanic Bible	撒但圣经	用阿撒泻勒获得以撒通关标记。	Satanic Bible (item)	character_completion	azazel	isaac	0	Defeat Isaac as Azazel
+A	127	Daemon's Tail	恶魔的尾巴	用阿撒泻勒获得撒但通关标记。	Daemon's Tail (item)	character_completion	azazel	satan	0	Defeat Satan as Azazel
+A	128	Abaddon	亚巴顿	用阿撒泻勒获得???通关标记。	Abaddon (item)	character_completion	azazel	blue_baby	0	Defeat ??? as Azazel
+A	129	Isaac's Heart	以撒的心脏	用游魂获得以撒通关标记。	Isaac's Heart (item)	character_completion	the_lost	isaac	0	Defeat Isaac as The Lost
+A	130	The Mind	思想	用游魂获得撒但通关标记。	The Mind (item)	character_completion	the_lost	satan	0	Defeat Satan as The Lost
+A	131	The Body	肉体	用游魂获得???通关标记。	The Body (item)	character_completion	the_lost	blue_baby	0	Defeat ??? as The Lost
+A	132	The Soul	灵魂	用游魂获得羔羊通关标记。	The Soul (item)	character_completion	the_lost	lamb	0	Defeat The Lamb as The Lost
+A	133	The D100	一百面骰！	用游魂获得头目车轮战通关标记。	The D100 (item)	character_completion	the_lost	boss_rush	0	Complete the Boss Rush as The Lost
+A	134	Blue Map	蓝地图 A	捐献10枚硬币给捐款机。	Blue Map (item)	cumulative			0	Donate 10 Coins to the Donation Machine
+A	135	There's Options	额外选择	捐献50枚硬币给捐款机。	There's Options (item)	cumulative			0	Donate 50 Coins to the Donation Machine
+A	136	Black Candle	黑蜡烛 A	捐献150枚硬币给捐款机。	Black Candle (item)	cumulative			0	Donate 150 Coins to the Donation Machine
+A	137	Red Candle	红蜡烛 A	捐献400枚硬币给捐款机。	Red Candle (item)	cumulative			0	Donate 400 Coins to the Donation Machine
+A	138	Stop Watch	怀表	捐献999枚硬币给捐款机。	Stop Watch (item)	cumulative			0	Donate 999 Coins to the Donation Machine
+A	139	Wire Coat Hanger	铁丝衣架	击败妈妈的心脏4次。	Wire Coat Hanger (item)	cumulative			0	Defeat Mom's Heart 4 times
+A	140	Ipecac	吐根酊	击败妈妈的心脏6次。	Ipecac (item)	cumulative			0	Defeat Mom's Heart 6 times
+A	141	Experimental Treatment	实验性疗法	击败妈妈的心脏7次。	Experimental Treatment (item)	cumulative			0	Defeat Mom's Heart 7 times
+A	142	Krampus	坎卜斯	在恶魔房中，进行20次恶魔交易。		cumulative			0	Take 20 items from Devil Rooms
+A	143	Head of Krampus	坎卜斯的头	击败坎卜斯1次。	Head of Krampus (item)	misc			0	Defeat Krampus
+A	144	Super Meat Boy	超级食肉男孩！	生成1个4级的肉块。	Built him out of meat cubes.	cumulative			0	Make a Super Meat Boy by picking up 4 copies of Cube of Meat in one runSee Unlocking Super Meat Boy & Super Bandage Girl
+A	145	Butter Bean	棉豆	摧毁100个大便 (障碍物)。	Butter Bean (item)	cumulative			0	Destroy 100 poops
+A	146	Little Baggy	小药袋	在一局游戏中，拾取2个标签“注射器”的道具。	Little Baggy (item)	cumulative			0	Pick up 2 syringe-related items in a single run Syringe-related items are Roid Rage, The Virus, Growth Hormones, Experimental Treatment, and Speed Ball Syringe-related items have the 'syringe' item tag
+A	147	Blood Bag	血袋	使用献血机30次。	Blood Bag (item)	cumulative			0	Use the Blood Donation Machine 30 times
+A	148	The D4	四面骰！	摧毁赌博机30次。	The D4 (item)	cumulative			0	Blow up 30 Slot Machine
+A	149	Missing Poster	寻人启事	用以撒获得羔羊通关标记。	Missing Poster (item)	character_completion	isaac	lamb	0	Defeat The Lamb as Isaac
+A	150	Rubber Cement	橡胶胶水	击败妈妈的心脏2次。	Rubber Cement (item)	cumulative			0	Defeat Mom's Heart 2 times
+A	151	Store Upgrade lv.1	商店升级	捐献20枚硬币给捐款机。	Donated 20 pennies to the shop.	cumulative			0	Donate 20 Coins to the Donation Machine
+A	152	Store Upgrade lv.2	商店升级	捐献100枚硬币给捐款机。	Donated 100 pennies to the shop.	cumulative			0	Donate 100 Coins to the Donation Machine
+A	153	Store Upgrade lv.3	商店升级	捐献200枚硬币给捐款机。	Donated 200 pennies to the shop.	cumulative			0	Donate 200 Coins to the Donation Machine
+A	154	Store Upgrade lv.4	商店升级	捐献600枚硬币给捐款机。	Donated 600 pennies to the shop.	cumulative			0	Donate 600 Coins to the Donation Machine
+A	155	Angels	天使	击败???或羔羊1次。	They are waiting.	cumulative			0	Complete Chapter 6
+A	156	Godhead	神性	用游魂获得所有困难模式通关标记。	Godhead (item)	conditional	the_lost		0	Earn all 6 / 9 / 10 / 12 Completion Marks on Hard mode as The Lost
+A	157	Darkness Falls	黑暗降临	解锁献祭匕首和它还活着！。		character_completion	eve	moms_heart	0	Defeat Mom's Heart 11 times and unlock Eve Defeat Mom's Heart 11 times and defeat ??? as Eve
+A	158	The Tank	坦克	解锁抹大拉。		cumulative			0	Have 7 or more Red Heart Containers at one time
+A	159	Solar System	太阳系	累计击败妈心 3 次。		cumulative			0	Defeat Mom's Heart 3 times
+A	160	Suicide King	自杀之王	解锁它还活着！。		cumulative			0	Defeat Mom's Heart 11 times and unlock Lazarus
+A	161	Cat Got Your Tongue	好奇害死猫	在一局内集齐 3 件不同的嗝屁猫套装道具，变身嗝屁猫。		misc			0	Become Guppy
+A	162	Demo Man	拆迁办	累计击败妈心 9 次。		cumulative			0	Defeat Mom's Heart 9 times
+A	163	Cursed!	诅咒！	解锁抹大拉。		cumulative			0	Have 7 or more Red Heart Containers at one time
+A	164	Glass Cannon	玻璃大炮	通关第 19 号挑战「顾家男人」，击败双子洛基，并解锁犹大和「它还活着！」。	Glass Cannon (challenge)	challenge		challenge_19	0	Beat The Family Man (challenge #19), defeat Lokii, and unlock Judas and It Lives!
+A	165	The Family Man	顾家男人	在同一局中拾取两块钥匙碎片。		misc			0	Pick up both Key Pieces from the Angels in one run
+A	166	Purist	返璞归真	解锁第四章。		misc			0	Defeat Mom
+A	167	Lost Baby	失身宝宝	用以撒获得困难模式妈妈的心脏通关标记。	Lost Baby (co-op baby)	character_completion	isaac	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Isaac
+A	168	Cute Baby	可爱宝宝	用抹大拉获得困难模式妈妈的心脏通关标记。	Cute Baby (co-op baby)	character_completion	magdalene	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Magdalene
+A	169	Crow Baby	乌鸦宝宝	用夏娃获得困难模式妈妈的心脏通关标记。	Crow Baby (co-op baby)	character_completion	eve	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Eve
+A	170	Shadow Baby	影子宝宝	用犹大获得困难模式妈妈的心脏通关标记。	Shadow Baby (co-op baby)	character_completion	judas	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Judas
+A	171	Glass Baby	玻璃宝宝	用该隐获得困难模式妈妈的心脏通关标记。	Glass Baby (co-op baby)	character_completion	cain	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Cain
+A	172	Wrapped Baby	绷带宝宝	用拉撒路获得困难模式妈妈的心脏通关标记。	Wrapped Baby (co-op baby)	character_completion	lazarus	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Azazel Defeat Mom's Heart or It Lives! on Hard mode as Lazarus
+A	173	Begotten Baby	受生魔宝宝	用阿撒泻勒获得困难模式妈妈的心脏通关标记。	Begotten Baby (co-op baby)	character_completion	azazel	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Lazarus Defeat Mom's Heart or It Lives! on Hard mode as Azazel
+A	174	Dead Baby	死尸宝宝	用???获得困难模式妈妈的心脏通关标记。	Dead Baby (co-op baby)	character_completion	blue_baby	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as ???
+A	175	-0- Baby	0 号宝宝	用游魂获得困难模式妈妈的心脏通关标记。	-0- Baby (co-op baby)	character_completion	the_lost	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as The Lost
+A	176	Glitch Baby	错误宝宝	用伊甸获得困难模式妈妈的心脏通关标记。	Glitch Baby (co-op baby)	character_completion	eden	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Eden
+A	177	Fighting Baby	格斗宝宝	用参孙获得困难模式妈妈的心脏通关标记。	Fighting Baby (co-op baby)	character_completion	samson	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Samson
+A	178	Lord of the Flies	苍蝇领主！	在一局游戏中，拾取3个标签“苍蝇”的道具。	You became Lord of the Flies.	misc			0	Become Beelzebub
+A	179	Fart Baby	放屁宝宝	用以撒获得死寂通关标记。	Fart Baby (item)	character_completion	isaac	hush	0	Defeat Hush as Isaac
+A	180	Purity	纯洁	用抹大拉获得死寂通关标记。	Purity (item)	character_completion	magdalene	hush	0	Defeat Hush as Magdalene
+A	181	D12	十二面骰	用该隐获得死寂通关标记。	D12 (item)	character_completion	cain	hush	0	Defeat Hush as Cain
+A	182	Betrayal	背叛	用犹大获得死寂通关标记。	Betrayal (item)	character_completion	judas	hush	0	Defeat Hush as Judas
+A	183	Fate's Reward	宿命的报答	用???获得死寂通关标记。	Fate's Reward (item)	character_completion	blue_baby	hush	0	Defeat Hush as ???
+A	184	Athame	祭祀之刃	用夏娃获得死寂通关标记。	Athame (item)	character_completion	eve	hush	0	Defeat Hush as Eve
+A	185	Blind Rage	盲目的怒火	用参孙获得死寂通关标记。	Blind Rage (item)	character_completion	samson	hush	0	Defeat Hush as Samson
+A	186	Maw of the Void	虚空之喉	用阿撒泻勒获得死寂通关标记。	Maw of the Void (item)	character_completion	azazel	hush	0	Defeat Hush as Azazel
+A	187	Empty Vessel	空容器	用拉撒路获得死寂通关标记。	Empty Vessel (item)	character_completion	lazarus	hush	0	Defeat Hush as Lazarus
+A	188	Eden's Blessing	伊甸的祝福	用伊甸获得死寂通关标记。	Eden's Blessing (item)	character_completion	eden	hush	0	Defeat Hush as Eden
+A	189	Sworn Protector	宣誓守护者	用游魂获得死寂通关标记。	Sworn Protector (item)	character_completion	the_lost	hush	0	Defeat Hush as The Lost
+A	190	Incubus	淫魔	用莉莉丝获得死寂通关标记。	Incubus (item)	character_completion	lilith	hush	0	Defeat Hush as Lilith
+A	191	Keeper now holds... A Penny!	一枚硬币！	用店主获得死寂通关标记。	Keeper now holds... A Penny! (item)	character_completion	keeper	hush	0	Defeat Hush as Keeper
+A	192	Lil' Chest	小箱子	用以撒获得贪婪模式通关标记。	Lil' Chest (item)	character_completion	isaac	greed	0	Defeat Ultra Greed as Isaac
+A	193	Censer	香炉	用抹大拉获得贪婪模式通关标记。	Censer (item)	character_completion	magdalene	greed	0	Defeat Ultra Greed as Magdalene
+A	194	Evil Eye	邪恶之眼	用该隐获得贪婪模式通关标记。	Evil Eye (item)	character_completion	cain	greed	0	Defeat Ultra Greed as Cain
+A	195	My Shadow	我的影子	用犹大获得贪婪模式通关标记。	My Shadow (item)	character_completion	judas	greed	0	Defeat Ultra Greed as Judas
+A	196	Cracked Dice	碎裂六面骰	用???获得贪婪模式通关标记。	Cracked Dice (item)	character_completion	blue_baby	greed	0	Defeat Ultra Greed as ???
+A	197	Black Feather	黑色羽毛	用夏娃获得贪婪模式通关标记。	Black Feather (item)	character_completion	eve	greed	0	Defeat Ultra Greed as Eve
+A	198	Lusty Blood	血嗜	用参孙获得贪婪模式通关标记。	Lusty Blood (item)	character_completion	samson	greed	0	Defeat Ultra Greed as Samson
+A	199	Lilith	莉莉丝	用阿撒泻勒击败究极贪婪。	Lilith (character)	character_completion	azazel	greed	1	Defeat Ultra Greed as Azazel
+A	200	Key Bum	钥匙乞丐	用拉撒路获得贪婪模式通关标记。	Key Bum (item)	character_completion	lazarus	greed	0	Defeat Ultra Greed as Lazarus
+A	201	GB Bug	恶性漏洞	用伊甸获得贪婪模式通关标记。	GB Bug (item)	character_completion	eden	greed	0	Defeat Ultra Greed as Eden
+A	202	Zodiac	黄道十二宫	用游魂获得贪婪模式通关标记。	Zodiac (item)	character_completion	the_lost	greed	0	Defeat Ultra Greed as The Lost
+A	203	Box of Friends	朋友盒	用莉莉丝获得贪婪模式通关标记。	Box of Friends (item)	character_completion	lilith	greed	0	Defeat Ultra Greed as Lilith
+A	204	Rib of Greed	贪婪的肋骨	用店主获得贪婪模式通关标记。	Rib of Greed (item)	character_completion	keeper	greed	0	Defeat Ultra Greed as Keeper
+A	205	Cry Baby	爱哭宝宝	用以撒获得超级撒但通关标记。	Cry Baby (co-op baby)	character_completion	isaac	mega_satan	0	Defeat Mega Satan as Isaac
+A	206	Red Baby	红宝宝	用抹大拉获得超级撒但通关标记。	Red Baby (co-op baby)	character_completion	magdalene	mega_satan	0	Defeat Mega Satan as Magdalene
+A	207	Green Baby	绿宝宝	用该隐获得超级撒但通关标记。	Green Baby (co-op baby)	character_completion	cain	mega_satan	0	Defeat Mega Satan as Cain
+A	208	Brown Baby	棕宝宝	用犹大获得超级撒但通关标记。	Brown Baby (co-op baby)	character_completion	judas	mega_satan	0	Defeat Mega Satan as Judas
+A	209	Blue Baby	蓝宝宝	用???获得超级撒但通关标记。	Blue Baby (co-op baby)	character_completion	blue_baby	mega_satan	0	Defeat Mega Satan as ???
+A	210	Lil' Baby	小宝宝	用夏娃获得超级撒但通关标记。	Lil' Baby (co-op baby)	character_completion	eve	mega_satan	0	Defeat Mega Satan as Eve
+A	211	Rage Baby	愤怒宝宝	用参孙获得超级撒但通关标记。	Rage Baby (co-op baby)	character_completion	samson	mega_satan	0	Defeat Mega Satan as Samson
+A	212	Black Baby	黑宝宝	用阿撒泻勒获得超级撒但通关标记。	Black Baby (co-op baby)	character_completion	azazel	mega_satan	0	Defeat Mega Satan as Azazel
+A	213	Long Baby	长宝宝	用拉撒路获得超级撒但通关标记。	Long Baby (co-op baby)	character_completion	lazarus	mega_satan	0	Defeat Mega Satan as Lazarus
+A	214	Yellow Baby	黄宝宝	用伊甸获得超级撒但通关标记。	Yellow Baby (co-op baby)	character_completion	eden	mega_satan	0	Defeat Mega Satan as Eden
+A	215	White Baby	白宝宝	用游魂获得超级撒但通关标记。	White Baby (co-op baby)	character_completion	the_lost	mega_satan	0	Defeat Mega Satan as The Lost
+A	216	Big Baby	大宝宝	用莉莉丝获得超级撒但通关标记。	Big Baby (co-op baby)	character_completion	lilith	mega_satan	0	Defeat Mega Satan as Lilith
+A	217	Noose Baby	上吊绳宝宝	用店主获得超级撒但通关标记。	Noose Baby (co-op baby)	character_completion	keeper	mega_satan	0	Defeat Mega Satan as Keeper
+A	218	Rune Bag	符文袋	用莉莉丝获得以撒通关标记。	Rune Bag (item)	character_completion	lilith	isaac	0	Defeat Isaac as Lilith
+A	219	Cambion Conception	恶魔受胎	用莉莉丝获得???通关标记。	Cambion Conception (item)	character_completion	lilith	blue_baby	0	Defeat ??? as Lilith
+A	220	Serpent's Kiss	蛇蝎之吻	用莉莉丝获得撒但通关标记。	Serpent's Kiss (item)	character_completion	lilith	satan	0	Defeat Satan as Lilith
+A	221	Succubus	魅魔	用莉莉丝获得羔羊通关标记。	Succubus (item)	character_completion	lilith	lamb	0	Defeat The Lamb as Lilith
+A	222	Immaculate Conception	圣灵受胎	用莉莉丝获得头目车轮战通关标记。	Immaculate Conception (item)	character_completion	lilith	boss_rush	0	Complete the Boss Rush as Lilith
+A	223	Goat Head Baby	羊头宝宝	用莉莉丝获得困难模式妈妈的心脏通关标记。	Goat Head Baby (co-op baby)	character_completion	lilith	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Lilith
+A	224	Gold Heart	金心	通过挑战 #21。	Gold Heart (item)	challenge		challenge_21	0	Complete XXXXXXXXL (challenge #21)
+A	225	Get out of Jail Free Card	免费保释卡	通过挑战 #22。	Get out of Jail Free Card (item)	challenge		challenge_22	0	Complete SPEED! (challenge #22)
+A	226	Gold Bomb	金炸弹	通过挑战 #23。	Gold Bomb (item)	challenge		challenge_23	0	Complete Blue Bomber (challenge #23)
+A	227	2 new pills	2枚新胶囊	通过挑战 #24。	2 new pills (item)	challenge		challenge_24	0	Complete PAY TO PLAY (challenge #24)
+A	228	2 new pills	2枚新胶囊	通过挑战 #25。	2 new pills (item)	challenge		challenge_25	0	Complete Have a Heart (challenge #25)
+A	229	Poker Chip	筹码	通过挑战 #26。	Poker Chip (item)	challenge		challenge_26	0	Complete I RULE! (challenge #26)
+A	230	Stud Finder	饰钉定位器	通过挑战 #27。	Stud Finder (item)	challenge		challenge_27	0	Complete BRAINS! (challenge #27)
+A	231	D8	八面骰	通过挑战 #28。	D8 (item)	challenge		challenge_28	0	Complete PRIDE DAY! (challenge #28)
+A	232	Kidney Stone	肾结石	通过挑战 #29。	Kidney Stone (item)	challenge		challenge_30	0	Complete The Guardian (challenge #30) Complete Onan's Streak (challenge #29)
+A	233	Blank Rune	空白符文	通过挑战 #30。	Blank Rune (item)	challenge		challenge_29	0	Complete Onan's Streak (challenge #29) Complete The Guardian (challenge #30)
+A	234	Blue Womb	蓝子宫！	击败妈妈的心脏10次。		cumulative			0	Defeat Mom's Heart 10 times
+A	235	1001%	1001%！！	收集图鉴中的所有道具并解锁重生和胎衣版本中所有成就和结局。	Nerd x 1000000	cumulative			0	Unlock all Afterbirth secrets and endings, and collect every Afterbirth item Unlock 275 random achievements and have at least 510 items in the collection page
+A	236	Keeper holds Wooden Nickel	木制镍币	用店主获得以撒通关标记。		character_completion	keeper	isaac	0	Defeat Isaac as Keeper
+A	237	Keeper holds Store Key	商店钥匙	用店主获得撒但通关标记。		character_completion	keeper	satan	0	Defeat Satan as Keeper
+A	238	Deep Pockets	深口袋	用店主获得???通关标记。	Deep Pockets (item)	character_completion	keeper	blue_baby	0	Defeat ??? as Keeper
+A	239	Karma	业报	用店主获得羔羊通关标记。	Karma (item)	character_completion	keeper	lamb	0	Defeat The Lamb as Keeper
+A	240	Sticky Nickels	黏性镍币	用店主获得头目车轮战通关标记。	Sticky Nickels (item)	character_completion	keeper	boss_rush	0	Complete the Boss Rush as Keeper
+A	241	Super Greed Baby	超级贪婪宝宝	用店主获得困难模式妈妈的心脏通关标记。	Super Greed Baby (co-op baby)	character_completion	keeper	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Keeper
+A	242	Lucky Pennies	幸运硬币	捐献2枚硬币给贪婪机。	Lucky Pennies (item)	cumulative			0	Donate 2 Coins to the Greed Donation Machine
+A	243	Special Hanging Shopkeepers	特殊上吊店主！	捐献14枚硬币给贪婪机。		cumulative			0	Donate 14 Coins to the Greed Donation Machine
+A	244	Wooden Nickel	木制镍币	捐献33枚硬币给贪婪机。	Wooden Nickel (item)	cumulative			0	Donate 33 Coins to the Greed Donation Machine
+A	245	Cain holds Paperclip	回形针	捐献68枚硬币给贪婪机。		cumulative			0	Donate 68 Coins to the Greed Donation Machine
+A	246	Everything is Terrible 2!!!	一切都好可怕2！！！	向贪婪捐款机累计捐入 111 枚硬币。	Greed just got harder!	cumulative			0	Donate 111 Coins to the Greed Donation Machine
+A	247	Special Shopkeepers	特殊店主！	捐献234枚硬币给贪婪机。		cumulative			0	Donate 234 Coins to the Greed Donation Machine
+A	248	Eve now holds Razor Blade	剃刀片	捐献439枚硬币给贪婪机。		cumulative			0	Donate 439 Coins to the Greed Donation Machine
+A	249	Store Key	商店钥匙	捐献666枚硬币给贪婪机。	Store Key (item)	cumulative			0	Donate 666 Coins to the Greed Donation Machine
+A	250	Lost holds Holy Mantle	神圣屏障	捐献879枚硬币给贪婪机。		cumulative			0	Donate 879 Coins to the Greed Donation Machine
+A	251	Keeper	店主	向贪婪捐款机累计捐入 1000 枚硬币。	Keeper (character)	cumulative			1	Donate 1000 Coins to the Greed Donation Machine
+A	252	Hive Baby	虫巢宝宝	用???获得所有困难通关标记。	Hive Baby (co-op baby)	conditional	blue_baby		0	Earn all Hard mode Completion Marks as ???
+A	253	Buddy Baby	无头宝宝	用以撒获得所有困难通关标记。	Buddy Baby (co-op baby)	conditional	isaac		0	Earn all Hard mode Completion Marks as Isaac
+A	254	Colorful Baby	彩色宝宝	用抹大拉获得所有困难通关标记。	Colorful Baby (co-op baby)	conditional	magdalene		0	Earn all Hard mode Completion Marks as Magdalene
+A	255	Whore Baby	淫妇宝宝	用夏娃获得所有困难通关标记。	Whore Baby (co-op baby)	conditional	eve		0	Earn all Hard mode Completion Marks as Eve
+A	256	Cracked Baby	碎裂宝宝	用伊甸获得所有困难通关标记。	Cracked Baby (co-op baby)	conditional	eden		0	Earn all Hard mode Completion Marks as Eden
+A	257	Dripping Baby	滴血宝宝	用拉撒路获得所有困难通关标记。	Dripping Baby (co-op baby)	conditional	lazarus		0	Earn all Hard mode Completion Marks as Lazarus
+A	258	Blinding Baby	亮瞎宝宝	使用白卡触发XIX-太阳。	Blinding Baby (co-op baby)	cumulative			0	Use Blank Card while holding XIX - The Sun
+A	259	Sucky Baby	魅魔宝宝	用阿撒泻勒获得所有困难通关标记。	Sucky Baby (co-op baby)	conditional	azazel		0	Earn all Hard mode Completion Marks as Azazel
+A	260	Dark Baby	黑暗宝宝	用莉莉丝获得所有困难通关标记。	Dark Baby (co-op baby)	conditional	lilith		0	Earn all Hard mode Completion Marks as Lilith
+A	261	Picky Baby	衣架宝宝	用该隐获得所有困难通关标记。	Picky Baby (co-op baby)	conditional	cain		0	Earn all Hard mode Completion Marks as Cain
+A	262	Revenge Baby	复仇宝宝	用参孙获得所有困难通关标记。	Revenge Baby (co-op baby)	conditional	samson		0	Earn all Hard mode Completion Marks as Samson
+A	263	Belial Baby	彼列宝宝	用犹大获得所有困难通关标记。	Belial Baby (co-op baby)	conditional	judas		0	Earn all Hard mode Completion Marks as Judas
+A	264	Sale Baby	折扣宝宝	用店主获得所有困难通关标记。	Sale Baby (co-op baby)	conditional	keeper		0	Earn all Hard mode Completion Marks as Keeper
+A	265	XXXXXXXXL	超超超超超大层	解锁第四章。		misc			0	Defeat Mom
+A	266	SPEED!	快马加鞭！	解锁第四章。		misc			0	Defeat Mom
+A	267	Blue Bomber	蓝色炸弹人	累计摧毁 10 块标记石头，并击败妈心 11 次。		cumulative			0	Destroy 10 Tinted Rocks and defeat Mom's Heart 11 times
+A	268	PAY TO PLAY	充钱游戏	使用该隐击败以撒，并累计摧毁 10 块标记石头。	PAY TO PLAY (item)	character_completion	cain	isaac	0	Defeat Isaac as Cain and destroy 10 Tinted Rocks
+A	269	Have a Heart	没心没肺	解锁第四章。		misc			0	Defeat Mom
+A	270	I RULE!	以撒传说！	击败超级撒但1次。		character_completion	isaac	lamb	0	Defeat ??? or The Lamb, defeat Satan as Isaac, and unlock The Negative Defeat ??? or The Lamb, and defeat Satan as Isaac Defeat Mega Satan and unlock The Negative
+A	271	BRAINS!	脑子！	累计击败以撒 5 次。		cumulative			0	Defeat Isaac 5 times
+A	272	PRIDE DAY!	彩虹日！	解锁第四章。		misc			0	Defeat Mom
+A	273	Onan's Streak	俄南连击	解锁犹大和它还活着！。		misc			0	Defeat Mom Unlock Judas and It Lives!
+A	274	The Guardian	守护者	解锁第四章。		misc			0	Defeat Mom
+A	275	Generosity	慷慨	捐献999枚硬币给贪婪机。	If only everyone was as generous as you are...	cumulative			0	Donate 999 Coins to the Greed Donation Machine
+A	276	Mega	超级喷射！	用所有非堕化人物获得超级撒但通关标记。		character_completion	eve	mega_satan	0	Defeat Mega Satan as every character ( except tainted characters)
+A	277	Backasswards	本末倒置	击败超级撒但1次。	Backasswards (challenge)	misc			0	Defeat ??? or The Lamb Defeat Mega Satan and unlock The Negative
+A	278	Aprils fool	愚人节	解锁第四章。	Aprils fool (challenge)	misc			0	Defeat Mom
+A	279	Pokey Mans	宝可萌	解锁它还活着！。	Pokey Mans (challenge)	cumulative			0	Defeat Mom's Heart 11 times
+A	280	Ultra Hard	终极困难	击败超级撒但，并解锁底片。	Ultra Hard (challenge)	misc			0	Defeat ??? or The Lamb Defeat Mega Satan and unlock The Negative Possession of The Polaroid / The Negative is required, barring getting to Dark Room through a Sacrifice Room
+A	281	PONG	乒乓	累计击败以撒 5 次。	PONG (challenge)	cumulative			0	Defeat Isaac 5 times
+A	282	D infinity	∞面骰	用以撒获得百变怪通关标记。	D infinity (item)	character_completion	isaac	delirium	0	Defeat Delirium as Isaac
+A	283	Eucharist	圣餐	用抹大拉获得百变怪通关标记。	Eucharist (item)	character_completion	magdalene	delirium	0	Defeat Delirium as Magdalene
+A	284	Silver Dollar	银币	用该隐获得百变怪通关标记。	Silver Dollar (item)	character_completion	cain	delirium	0	Defeat Delirium as Cain
+A	285	Shade	阴影	用犹大获得百变怪通关标记。	Shade (item)	character_completion	judas	delirium	0	Defeat Delirium as Judas
+A	286	King Baby	国王宝宝	用???获得百变怪通关标记。	King Baby (co-op baby)	character_completion	blue_baby	delirium	0	Defeat Delirium as ???
+A	287	Bloody Crown	染血王冠	用参孙获得百变怪通关标记。	Bloody Crown (item)	character_completion	samson	delirium	0	Defeat Delirium as Samson
+A	288	Dull Razor	钝剃刀片	用夏娃获得百变怪难通关标记。	Dull Razor (item)	character_completion	eve	delirium	0	Defeat Delirium as Eve
+A	289	Eden's Soul	伊甸的灵魂	用伊甸获得百变怪通关标记。	Eden's Soul (item)	character_completion	eden	delirium	0	Defeat Delirium as Eden
+A	290	Dark Prince's Crown	黑王子之冠	用阿撒泻勒获得百变怪通关标记。	Dark Prince's Crown (item)	character_completion	azazel	delirium	0	Defeat Delirium as Azazel
+A	291	Compound Fracture	复杂性骨折	用拉撒路获得百变怪通关标记。	Compound Fracture (item)	character_completion	lazarus	delirium	0	Defeat Delirium as Lazarus
+A	292	Euthanasia	安乐死	用莉莉丝获得百变怪通关标记。	Euthanasia (item)	character_completion	lilith	delirium	0	Defeat Delirium as Lilith
+A	293	Holy Card	神圣卡	用游魂获得百变怪通关标记。	Holy Card (item)	character_completion	the_lost	delirium	0	Defeat Delirium as The Lost
+A	294	Crooked Penny	被掰弯的硬币	用店主获得百变怪通关标记。	Crooked Penny (item)	character_completion	keeper	delirium	0	Defeat Delirium as Keeper
+A	295	Void	虚空	用亚玻伦获得百变怪通关标记。	Void (item)	character_completion	apollyon	delirium	0	Defeat Delirium as Apollyon
+A	296	D1	一面骰	用以撒获得困难贪婪模式通关标记。	D1 (item)	character_completion	isaac	greed	0	Defeat Ultra Greedier as Isaac
+A	297	Glyph of Balance	平衡符号	用抹大拉获得困难贪婪模式通关标记。	Glyph of Balance (item)	character_completion	magdalene	greed	0	Defeat Ultra Greedier as Magdalene
+A	298	Sack of Sacks	袋中袋	用该隐获得困难贪婪模式通关标记。	Sack of Sacks (item)	character_completion	cain	greed	0	Defeat Ultra Greedier as Cain
+A	299	Eye of Belial	彼列之眼	用犹大获得困难贪婪模式通关标记。	Eye of Belial (item)	character_completion	judas	greed	0	Defeat Ultra Greedier as Judas
+A	300	Meconium	胎粪	用???获得困难贪婪模式通关标记。	Meconium (item)	character_completion	blue_baby	greed	0	Defeat Ultra Greedier as ???
+A	301	Stem Cell	干细胞	用参孙获得困难贪婪模式通关标记。	Stem Cell (item)	character_completion	samson	greed	0	Defeat Ultra Greedier as Samson
+A	302	Crow Heart	乌鸦的心	用夏娃获得困难贪婪模式通关标记。	Crow Heart (item)	character_completion	eve	greed	0	Defeat Ultra Greedier as Eve
+A	303	Metronome	节拍器	用伊甸获得困难贪婪模式通关标记。	Metronome (item)	character_completion	eden	greed	0	Defeat Ultra Greedier as Eden
+A	304	Bat Wing	蝙蝠翅膀	用阿撒泻勒获得困难贪婪模式通关标记。	Bat Wing (item)	character_completion	azazel	greed	0	Defeat Ultra Greedier as Azazel
+A	305	Plan C	计划C	用拉撒路获得困难贪婪模式通关标记。	Plan C (item)	character_completion	lazarus	greed	0	Defeat Ultra Greedier as Lazarus
+A	306	Duality	二元性	用莉莉丝获得困难贪婪模式通关标记。	Duality (item)	character_completion	lilith	greed	0	Defeat Ultra Greedier as Lilith
+A	307	Dad's Lost Coin	爸爸丢失的硬币	用游魂获得困难贪婪模式通关标记。	Dad's Lost Coin (item)	character_completion	the_lost	greed	0	Defeat Ultra Greedier as The Lost
+A	308	Eye of Greed	贪婪的眼睛	用店主获得困难贪婪模式通关标记。	Eye of Greed (item)	character_completion	keeper	greed	0	Defeat Ultra Greedier as Keeper
+A	309	Black Rune	黑符文	用亚玻伦获得困难贪婪模式通关标记。	Black Rune (item)	character_completion	apollyon	greed	0	Defeat Ultra Greedier as Apollyon
+A	310	Locust of Wrath	战争蝗虫	用亚玻伦获得以撒通关标记。	Locust of Wrath (item)	character_completion	apollyon	isaac	0	Defeat Isaac as Apollyon
+A	311	Locust of Pestilence	瘟疫蝗虫	用亚玻伦获得撒但通关标记。	Locust of Pestilence (item)	character_completion	apollyon	satan	0	Defeat Satan as Apollyon
+A	312	Locust of Famine	饥荒蝗虫	用亚玻伦获得???通关标记。	Locust of Famine (item)	character_completion	apollyon	blue_baby	0	Defeat ??? as Apollyon
+A	313	Locust of Death	死亡蝗虫	用亚玻伦获得羔羊通关标记。	Locust of Death (item)	character_completion	apollyon	lamb	0	Defeat The Lamb as Apollyon
+A	314	Locust of Conquest	征服蝗虫	用亚玻伦获得头目车轮战通关标记。	Locust of Conquest (item)	character_completion	apollyon	boss_rush	0	Complete the Boss Rush as Apollyon
+A	315	Hushy	小死寂	用亚玻伦获得死寂通关标记。	Hushy (item)	character_completion	apollyon	hush	0	Defeat Hush as Apollyon
+A	316	Brown Nugget	棕色粪块	用亚玻伦获得贪婪模式通关标记。	Brown Nugget (item)	character_completion	apollyon	greed	0	Defeat Ultra Greed as Apollyon
+A	317	Mort Baby	死眼宝宝	用亚玻伦获得超级撒但通关标记。	Mort Baby (co-op baby)	character_completion	apollyon	mega_satan	0	Defeat Mega Satan as Apollyon
+A	318	Smelter	熔炉	用亚玻伦获得困难模式妈妈的心脏通关标记。	Smelter (item)	character_completion	apollyon	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Apollyon
+A	319	Apollyon Baby	亚玻伦宝宝	用亚玻伦获得所有困难通关标记。	Apollyon Baby (co-op baby)	conditional	apollyon		0	Earn all Hard mode Completion Marks as Apollyon
+A	320	New Area	虚空	击败死寂1次。		boss_first_kill		hush	0	Defeat Hush
+A	321	Once More with Feeling!	再次心动！	完成跑圈1次。	Once More with Feeling! (item)	misc			0	Complete a Victory Lap by defeating The Lamb
+A	322	Hat trick!	帽子戏法！	完成3连胜1次。	Hat trick! (item)	cumulative			0	Get a 3-win streak
+A	323	5 Nights at Mom's	超级标记石头	用5个不同的人物完成5连胜1次。参见成就/323。		cumulative			0	Get a 5-win streak, using a different character each time This number can be reduced to 3, see the notes section
+A	324	Sin collector	罪恶收藏家	探索怪物图鉴中的所有怪物。	Sin collector (item)	cumulative			0	Collect every entry in the BestiaryBugged v190 - Mobs that don't exist in the bestiary are being counted. This allows Sin Collector to be unlocked without a complete bestiary
+A	325	Dedication	献身	累计参加31天的每日挑战。	Dedication (item)	cumulative			0	Participate in 31 Daily ChallengesThey don't have to be consecutive; it will still count if Isaac dies in the first room
+A	326	ZIP!	冲！	在20分钟内击败羔羊。	ZIP! (item)	cumulative			0	Defeat The Lamb in under 20 minutes
+A	327	It's the Key	这就是钥匙	在不拾取心、硬币和炸弹的情况下，击败羔羊。	It's the Key (item)	cumulative			0	Defeat The Lamb without taking Hearts, Coins, or Bombs through the entire runLetting certain familiars (e.g. Bum Friend, Dark Bum, Bumbo or Lil Portal) or bosses (e.g. Bumbino) pick up the consumables fails this condition as well
+A	328	Mr. Resetter!	重开先生！	连续重新开始游戏7次（PC）/达到-10连胜（NS、PS4）。	Mr. Resetter! (item)	cumulative			0	Reset 7 times in a rowSwitchPS 4 Get a minus 10-win streak
+A	329	Living on the edge	刀刃上生存	在只拥有半颗心的情况下，完成一层（第一层除外）。	Living on the edge (item)	cumulative			0	Complete a Chapter (floors I and II) after Basement, start-to-finish, with only half a Heart total (can use The Lost)
+A	330	U Broke It!	你弄坏了！	在一局游戏中，拥有50个以上的道具。	U Broke It! (item)	cumulative			0	Obtain 50 items in a runDuplicate passive items/familiars count towards the total, e.g., multiple Breakfast
+A	331	Laz Bleeds More!	拉撒路大出血！	通过挑战 #31。	Laz Bleeds More! (challenge)	challenge		challenge_31	0	Complete Backasswards (challenge #31)
+A	332	Maggy Now Holds a Pill!	一枚胶囊！	通过挑战 #32。	Maggy Now Holds a Pill! (challenge)	challenge		challenge_32	0	Complete Aprils Fool (challenge #32)
+A	333	Charged Key	充能钥匙	通过挑战 #33。	Charged Key (item)	challenge		challenge_33	0	Complete Pokey Mans (challenge #33)
+A	334	Samson Feels Healthy!	参孙感觉很健康！	通过挑战 #34。	Samson Feels Healthy! (challenge)	challenge		challenge_34	0	Complete Ultra Hard (challenge #34)
+A	335	Greed's Gullet	贪婪的胃袋	通过挑战 #35。	Greed's Gullet (item)	challenge		challenge_35	0	Complete Pong (challenge #35)
+A	336	The Marathon	碎裂的王冠	每日挑战完成5连胜，且分数大于0（不必连续5天）。	The Marathon (item)	cumulative			0	Get a 5-win streak in the Daily ChallengesThey don't have to be consecutive days, only the runs you play are counted
+A	337	RERUN	续关	在一局游戏中，完成跑圈3次。		cumulative			0	Complete 3 Victory Laps by defeating The Lamb
+A	338	Delirious	精神错乱	击败百变怪1次。	Delirious (item)	boss_first_kill		delirium	0	Defeat Delirium
+A	339	1000000%	1000000%	解锁胎衣+所需的成就和结局，收集道具，并完成怪物图鉴。	Just Stop!	cumulative			0	Collect every item in the game, unlock all secrets and endings, and complete the Bestiary Unlock 402 random achievements and have at least 510 items in the collection page
+A	340	Apollyon	亚玻伦	击败超级撒但。	Apollyon (character)	boss_first_kill		mega_satan	1	Defeat Mega Satan
+A	341	Greedier!	更加贪婪！	捐献500枚硬币给贪婪机。	New mode unlocked!	cumulative			0	Donate 500 Coins to the Greed Donation Machine
+A	342	Burning Basement	燃烧！	击败妈妈的心脏11次。	Alt stage to the basement.	cumulative			0	Defeat Mom's Heart 11 times
+A	343	Flooded Caves	水淹！	击败它还活着！16次。	Alt stage to the caves.	cumulative			0	Defeat Mom's Heart/It Lives! 16 times
+A	344	Dank Depths	阴冷！	击败它还活着！21次。	Alt stage to the depths.	cumulative			0	Defeat Mom's Heart/It Lives! 21 times
+A	345	Scarred Womb	瘢痕！	击败它还活着！30次。	Alt stage to the womb.	cumulative			0	Defeat Mom's Heart/It Lives! 30 times
+A	346	Something wicked this way comes!	邪恶的怪物正在接近！	用非堕化人物获得3个???通关标记。		cumulative			0	Defeat ??? as 3 different Characters
+A	347	Something wicked this way comes+!	邪恶的怪物正在接近+！	用非堕化人物获得6个???通关标记。		cumulative			0	Defeat ??? as 6 different Characters
+A	348	The gate is open!	大门是开着的！	击败羔羊1次。		boss_first_kill		lamb	0	Defeat The Lamb
+A	349	Black Hole	黑洞 A	击败虚空传送门20次。	Black Hole (item)	cumulative			0	Defeat 20 Portals
+A	350	Mystery Gift	神秘礼物	摧毁500个石头。	Mystery Gift (item)	cumulative			0	Destroy 500 rocks
+A	351	Sprinkler	洒水器	在不受到伤害的情况下，通过第一章。	Sprinkler (item)	cumulative			0	Beat Chapter 1 without taking damage
+A	352	Angry Fly	愤怒苍蝇 An	在一局游戏中，拾取3个标签“苍蝇”的道具。	Angry Fly (item)	misc			0	Become Beelzebub
+A	353	Bozo	派对帽	摧毁5个彩虹大便。	Bozo (item)	cumulative			0	Destroy 5 rainbow poops
+A	354	Broken Modem	损坏的调制解调器	每日挑战胜利7次。	Broken Modem (item)	cumulative			0	Complete 7 Daily Challenges (by touching the trophy at the end)
+A	355	Buddy in a Box	伙伴盲盒	在一局游戏中，获得5个跟班。	Buddy in a Box (item)	cumulative			0	Pick up 5 familiars in a single run
+A	356	Fast Bombs	快速炸弹	击败小角恶魔20次。	Fast Bombs (item)	cumulative			0	Defeat Little Horn 20 times
+A	357	Lil Delirium	精神错乱宝宝	击败百变怪1次。	Lil Delirium (item)	misc			0	Defeat Delirium for the 1st time
+A	358	Hairpin	发夹	拾取电池20次。	Hairpin (item)	cumulative			0	Recharge using Lil' Batteries 20 times
+A	359	Wooden Cross	木十字架	使用床1次。	Wooden Cross (item)	misc			0	Sleep in a bed
+A	360	Butter!	黄油！	在一局游戏中，完成跑圈2次。	Butter! (item)	cumulative			0	Complete 2 Victory Laps by defeating The Lamb
+A	361	Huge Growth	卡牌变巨术	在一局游戏中，让角色体型达到3.00以上。	Huge Growth (item)	cumulative			0	Be 3 times larger than the starting size. Depending on the item/card/pill size's multiplier, 5 to 7 size increases will be required.
+A	362	Ancient Recall	卡牌先祖召唤	使用卡牌20次。	Ancient Recall (item)	cumulative			0	Use Cards and Runes 20 times
+A	363	Era Walk	卡牌时空漫步	在道具图鉴中登记损坏的怀表和秒表。	Era Walk (item)	cumulative			0	Add both the Broken Watch and the Stop Watch to your collection
+A	364	Coupon	代金券	进行商店交易和恶魔交易共50次。	Coupon (item)	cumulative			0	Purchase anything from Shops, Devil Rooms, and/or Black Markets 50 times
+A	365	Telekinesis	念力	在不受到伤害的情况下，通过第二章。	Telekinesis (item)	cumulative			0	Beat Chapter 2 without taking damage
+A	366	Moving Box	搬家盒	在暗室中，使用潘多拉魔盒。	Moving Box (item)	cumulative			0	Use Pandora's Box in Dark Room
+A	367	Jumper Cables	跨接电缆	在一局游戏中，拾取2个标签“电池”的道具。	Jumper Cables (item)	cumulative			0	Pick up 2 battery-related items in a single run Battery-related items are 9 Volt, The Battery, and Car Battery Battery-related items have the 'battery' item tag)
+A	368	Leprosy	麻风病	在不受到伤害的情况下，通过第三章。	Leprosy (item)	cumulative			0	Beat Chapter 3 without taking damage
+A	369	Technology Zero	科技零	在一局游戏中，拾取2个标签“科技”的道具。	Technology Zero (item)	cumulative			0	Pick up 2 technology-related items in a single run Technology-related items have the 'tech' item tag
+A	370	Filigree Feather	银丝羽毛	在同一局中取得钥匙碎片 1 和钥匙碎片 2。	Filigree Feather (item)	cumulative			0	Acquire both Key Piece 1 and Key Piece 2
+A	371	Mr. ME!	自我先生！	打开金箱子和永恒箱子共20次。	Mr. ME! (item)	cumulative			0	Open 20 Locked Chests
+A	372	7 Seals	七印	击败饥荒骑士、瘟疫骑士、战争骑士、天使和死亡骑士各1次。	7 Seals (item)	cumulative			0	Defeat all 5 Harbingers
+A	373	Angelic Prism	天使棱镜	击败乌列和加百列共20次。	Angelic Prism (item)	cumulative			0	Defeat an Angel 10 times
+A	374	Pop!	噗！	在不受到伤害的情况下，通过第四章。	Pop! (item)	cumulative			0	Beat Chapter 4 without taking damage
+A	375	Door Stop	门挡	炸开房间的门或隐藏房50次。	Door Stop (item)	cumulative			0	Blow up doors and Secret Room walls 50 times
+A	376	Death's List	死神名册	进行恶魔交易25次。	Death's List (item)	cumulative			0	Take 25 Deals with the Devil
+A	377	Haemolacria	泪血症	累计拾取血块 10 次。	Haemolacria (item)	cumulative			0	Acquire Blood Clot 10 times
+A	378	Lachryphagy	食泪症	在一局游戏中，拾取10个标签“射速上升”的道具。	Lachryphagy (item)	cumulative			0	Collect 10 "Tears Up" items or pills in one run
+A	379	Schoolbag	书包	在一局游戏中，进入6个商店。	Schoolbag (item)	cumulative			0	Enter 6 Shops in one run
+A	380	Trisagion	三圣颂	在天使房中，拾取道具25次。	Trisagion (item)	cumulative			0	Take 25 Angel Rooms items
+A	381	Extension Cord	扩接电线	在道具图鉴中登记电池、9 伏特电池和汽车电瓶。	Extension Cord (item)	cumulative			0	Have The Battery, 9 Volt, and Car Battery in Isaac's collection
+A	382	Flat Stone	扁石	累计拾取橡胶胶水 5 次。	Flat Stone (item)	cumulative			0	Acquire Rubber Cement 5 times
+A	383	Sacrificial Altar	祭坛	进行恶魔交易50次。	Sacrificial Altar (item)	cumulative			0	Take 50 Deals with the Devil
+A	384	Lil Spewer	呕吐虫宝宝	被角色自己的爆炸眼泪炸死。	Lil Spewer (item)	misc			0	Have Isaac die to his own explosion from any explosive and poisoned tear (Ipecac, Bob's Rotten Head, Fire Mind / Explosivo + Scorpio, or a Horf! pill)
+A	385	Blanket	毛毯	使用床10次。	Blanket (item)	cumulative			0	Sleep in 10 beds
+A	386	Marbles	弹珠袋	在同一局中使用 5 次「吞下去！」胶囊。使用安慰剂触发同一效果也计入。	Marbles (item)	cumulative			0	Use 5 Gulp! pills in one runPlacebo uses count
+A	387	Mystery Egg	神秘的卵	在一个房间中，同时拥有3个具有魅惑状态的敌人。	Mystery Egg (item)	misc			0	Spawn three charmed enemies in the same room
+A	388	Rotten Penny	腐烂硬币	在一局游戏中，同时拥有20个蓝苍蝇。	Rotten Penny (item)	cumulative			0	Have 20 Blue Flies at the same time
+A	389	Baby-Bender	儿童弯勺	叠加2层追踪效果。	Baby-Bender (item)	cumulative			0	Use I - The Magician or Telepathy For Dummies while already having homing tears
+A	390	The Forgotten	遗骸	开局一分钟内击败首层首领，回出生房放炸弹取破碎铲柄；带铲柄打完首领车轮战拿完整铲子，再去黑暗层挖土堆。	The Forgotten (character)	misc			1	It's complicated
+A	391	Bone Heart	骨心	解锁遗骸。	Bone Heart (item)	misc			0	It's complicated
+A	392	Marrow	骨髓	用遗骸获得困难妈妈的心脏通关标记。	Marrow (item)	character_completion	the_forgotten	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as The Forgotten
+A	393	Slipped Rib	滑肋骨	用遗骸获得以撒通关标记。	Slipped Rib (item)	character_completion	the_forgotten	isaac	0	Defeat Isaac as The Forgotten
+A	394	Pointy Rib	尖肋骨	用遗骸获得撒但通关标记。	Pointy Rib (item)	character_completion	the_forgotten	satan	0	Defeat Satan as The Forgotten
+A	395	Jaw Bone	颌骨	用遗骸获得???通关标记。	Jaw Bone (item)	character_completion	the_forgotten	blue_baby	0	Defeat ??? as The Forgotten
+A	396	Brittle Bones	成骨不全症	用遗骸获得羔羊通关标记。	Brittle Bones (item)	character_completion	the_forgotten	lamb	0	Defeat The Lamb as The Forgotten
+A	397	Divorce Papers	离婚协议书	用遗骸获得头目车轮战通关标记。	Divorce Papers (item)	character_completion	the_forgotten	boss_rush	0	Complete the Boss Rush as The Forgotten
+A	398	Hallowed Ground	圣地大便	用遗骸获得死寂通关标记。	Hallowed Ground (item)	character_completion	the_forgotten	hush	0	Defeat Hush as The Forgotten
+A	399	Finger Bone	指骨	用遗骸获得贪婪模式通关标记。	Finger Bone (item)	character_completion	the_forgotten	greed	0	Defeat Ultra Greed as The Forgotten
+A	400	Dad's Ring	爸爸的戒指	用遗骸获得困难贪婪模式通关标记。	Dad's Ring (item)	character_completion	the_forgotten	greed	0	Defeat Ultra Greedier as The Forgotten
+A	401	Book of the Dead	亡者之书	用遗骸获得百变怪通关标记。	Book of the Dead (item)	character_completion	the_forgotten	delirium	0	Defeat Delirium as The Forgotten
+A	402	Bone Baby	骨头宝宝	用遗骸在困难模式下获得所有通关标记。	Bone Baby (co-op baby)	conditional	the_forgotten		0	Earn all Hard mode Completion Marks as The Forgotten
+A	403	Bound Baby	羁绊宝宝	用遗骸获得超级撒但通关标记。	Bound Baby (co-op baby)	character_completion	the_forgotten	mega_satan	0	Defeat Mega Satan as The Forgotten
+A	404	Bethany	伯大尼	用拉撒路在困难模式下通关第四章且未死亡过。	Beat Hard mode as Lazarus without losing a life	character_completion	lazarus	moms_heart	0	Defeat Mom's Heart or It Lives! on hard mode as Lazarus, without dying at all
+A	405	Jacob and Esau	雅各和以扫	击败母亲1次。	You are just like your father...	boss_first_kill		mother	0	Defeat Mother
+A	406	The Planetarium	星象房	在一局游戏中，拾取3个标签“星星”的道具。	Kids shouldn't believe in fortunes...	cumulative			0	Collect any 3 items with the 'stars' item tag in a single run
+A	407	A Secret Exit	秘密出口	击败死寂3次。	Complete ??? 3 times.	cumulative			0	Defeat Hush 3 times
+A	408	Forgotten Lullaby	失落摇篮曲	炸开海妖的头颅。	Get that song out of her head.	cumulative			0	Blow up The Siren's skull after defeating her
+A	409	Fruity Plum	果味甜蝇宝	击败糖梅宝宝10次。	Defeat Baby Plum 10 times.	cumulative			0	Defeat Baby Plum 10 times
+A	410	Plum Flute	甜蝇溜溜笛	让糖梅宝宝逃跑。	Make a new friend!	misc			0	Allow Baby Plum to escape instead of defeating her
+A	411	Rotten Heart	腐心	进入尸宫1次。	Enter the Corpse...	misc			0	Enter Corpse for the first time
+A	412	Dross	污水井	击败下水道中的所有头目。	Defeat all bosses in Downpour.	misc			0	Defeat all bosses in Downpour
+A	413	Ashpit	灰坑	击败矿洞中的所有头目。	Defeat all bosses in the Mines.	misc			0	Defeat all bosses in Mines
+A	414	Gehenna	炼狱	击败陵墓中的所有头目。	Defeat all bosses in the Mausoleum.	misc			0	Defeat all bosses in Mausoleum
+A	415	Red Key	红钥匙	打开妈妈的箱子。	The other side is calling...	misc			0	Open Mom's Chest in Home
+A	416	Wisp Baby	魂火宝宝	用伯大尼获得困难模式妈妈的心脏通关标记。	Beat the game in Hard mode with Bethany.	character_completion	bethany	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Bethany
+A	417	Book of Virtues	美德之书	用伯大尼获得以撒通关标记。	Complete the Cathedral with Bethany.	character_completion	bethany	isaac	0	Defeat Isaac as Bethany
+A	418	Urn of Souls	灵魂之瓮	用伯大尼获得撒但通关标记。	Complete Sheol with Bethany.	character_completion	bethany	satan	0	Defeat Satan as Bethany
+A	419	Blessed Penny	神圣硬币	用伯大尼获得???通关标记。	Complete the Chest with Bethany.	character_completion	bethany	blue_baby	0	Defeat ??? as Bethany
+A	420	Alabaster Box	白玉香膏盒	用伯大尼获得羔羊通关标记。	Complete the Dark Room with Bethany.	character_completion	bethany	lamb	0	Defeat The Lamb as Bethany
+A	421	Beth's Faith	伯大尼的信仰	用伯大尼获得头目车轮战通关标记。	Complete Boss Rush with Bethany.	character_completion	bethany	boss_rush	0	Complete the Boss Rush as Bethany
+A	422	Soul Locket	灵魂吊坠	用伯大尼获得贪婪模式通关标记。	Beat Greed mode with Bethany.	character_completion	bethany	greed	0	Defeat Ultra Greed as Bethany
+A	423	Divine Intervention	神圣干预	用伯大尼获得死寂通关标记。	Complete ??? with Bethany.	character_completion	bethany	hush	0	Defeat Hush as Bethany
+A	424	Vade Retro	驱魔护符	用伯大尼获得困难贪婪模式通关标记。	Beat Greedier mode with Bethany.	character_completion	bethany	greed	0	Defeat Ultra Greedier as Bethany
+A	425	Star of Bethlehem	伯列恒之星	用伯大尼获得百变怪通关标记。	Beat the Void with Bethany.	character_completion	bethany	delirium	0	Defeat Delirium as Bethany
+A	426	Hope Baby	希望宝宝	用伯大尼获得所有困难通关标记。	Beat everything in Hard mode with Bethany.	conditional	bethany		0	Earn all Hard mode Completion Marks as Bethany
+A	427	Glowing Baby	发光宝宝	用伯大尼获得超级撒但通关标记。	Defeat Mega Satan with Bethany.	character_completion	bethany	mega_satan	0	Defeat Mega Satan as Bethany
+A	428	Double Baby	连体宝宝	用雅各获得困难模式妈妈的心脏通关标记。	Beat the game in Hard mode with Jacob and Esau.	character_completion	jacob_esau	moms_heart	0	Defeat Mom's Heart or It Lives! on Hard mode as Jacob and Esau
+A	429	The Stairway	天堂阶梯	用雅各获得以撒通关标记。	Complete the Cathedral with Jacob and Esau.	character_completion	jacob_esau	isaac	0	Defeat Isaac as Jacob and Esau
+A	430	Red Stew	红豆汤	用雅各获得撒但通关标记。	Complete Sheol with Jacob and Esau.	character_completion	jacob_esau	satan	0	Defeat Satan as Jacob and Esau
+A	431	Birthright	长子名分	用雅各获得???通关标记。	Complete the Chest with Jacob and Esau.	character_completion	jacob_esau	blue_baby	0	Defeat ??? as Jacob and Esau
+A	432	Damocles	达摩克里斯之剑	用雅各获得羔羊通关标记。	Complete the Dark Room with Jacob and Esau.	character_completion	jacob_esau	lamb	0	Defeat The Lamb as Jacob and Esau
+A	433	Rock Bottom	谷底石	用雅各获得头目车轮战通关标记。	Complete Boss Rush with Jacob and Esau.	character_completion	jacob_esau	boss_rush	0	Complete Boss Rush as Jacob and Esau
+A	434	Inner Child	内在孩童	用雅各获得贪婪模式通关标记。	Beat Greed mode with Jacob and Esau.	character_completion	jacob_esau	greed	0	Defeat Ultra Greed as Jacob and Esau
+A	435	Vanishing Twin	消失的胞胎	用雅各获得死寂通关标记。	Complete ??? with Jacob and Esau.	character_completion	jacob_esau	hush	0	Defeat Hush as Jacob and Esau
+A	436	Genesis	创世记	用雅各获得困难贪婪模式通关标记。	Beat Greedier mode with Jacob and Esau.	character_completion	jacob_esau	greed	0	Defeat Ultra Greedier as Jacob and Esau
+A	437	Suplex!	背摔！	用雅各获得百变怪通关标记。	Complete the Void with Jacob and Esau.	character_completion	jacob_esau	delirium	0	Defeat Delirium as Jacob and Esau
+A	438	Solomon's Baby	所罗门宝宝	用雅各获得所有困难通关标记。	Beat everything in Hard mode with Jacob and Esau.	conditional	jacob_esau		0	Earn all Hard mode Completion Marks as Jacob and Esau
+A	439	Illusion Baby	幻象宝宝	用雅各获得超级撒但通关标记。	Defeat Mega Satan with Jacob and Esau.	character_completion	jacob_esau	mega_satan	0	Defeat Mega Satan as Jacob and Esau
+A	440	Meat Cleaver	切肉刀	用以撒获得母亲通关标记。	Complete the Corpse with Isaac.	character_completion	isaac	mother	0	Defeat Mother as Isaac
+A	441	Options?	选择？	用以撒获得祸兽通关标记。	Complete the final chapter with Isaac.	character_completion	isaac	beast	0	Defeat The Beast as Isaac
+A	442	Yuck Heart	难吃的心	用抹大拉获得母亲通关标记。	Complete the Corpse with Magdalene.	character_completion	magdalene	mother	0	Defeat Mother as Magdalene
+A	443	Candy Heart	糖心	用抹大拉获得祸兽通关标记。	Complete the final chapter with Magdalene.	character_completion	magdalene	beast	0	Defeat The Beast as Magdalene
+A	444	Guppy's Eye	嗝屁猫的眼睛	用该隐获得母亲通关标记。	Complete the Corpse with Cain.	character_completion	cain	mother	0	Defeat Mother as Cain
+A	445	A Pound of Flesh	一磅肉	用该隐获得祸兽通关标记。	Complete the final chapter with Cain.	character_completion	cain	beast	0	Defeat The Beast as Cain
+A	446	Akeldama	血田	用犹大获得母亲通关标记。	Complete the Corpse with Judas.	character_completion	judas	mother	0	Defeat Mother as Judas
+A	447	Redemption	赎罪	用犹大获得祸兽通关标记。	Complete the final chapter with Judas.	character_completion	judas	beast	0	Defeat The Beast as Judas
+A	448	Eternal D6	永恒六面骰	用???获得母亲通关标记。	Complete the Corpse with ???.	character_completion	blue_baby	mother	0	Defeat Mother as ???
+A	449	Montezuma's Revenge	水土不服症	用???获得祸兽通关标记。	Complete the final chapter with ???.	character_completion	blue_baby	beast	0	Defeat The Beast as ???
+A	450	Bird Cage	鸟肥笼	用夏娃获得母亲通关标记。	Complete the Corpse with Eve.	character_completion	eve	mother	0	Defeat Mother as Eve
+A	451	Cracked Orb	碎裂的宝珠	用夏娃获得祸兽通关标记。	Complete the final chapter with Eve.	character_completion	eve	beast	0	Defeat The Beast as Eve
+A	452	Bloody Gust	嗜血腥风	用参孙获得母亲通关标记。	Complete the Corpse with Samson.	character_completion	samson	mother	0	Defeat Mother as Samson
+A	453	Empty Heart	空虚之心	用参孙获得祸兽通关标记。	Complete the final chapter with Samson.	character_completion	samson	beast	0	Defeat The Beast as Samson
+A	454	Devil's Crown	恶魔王冠	用阿撒泻勒获得母亲通关标记。	Complete the Corpse with Azazel.	character_completion	azazel	mother	0	Defeat Mother as Azazel
+A	455	Lil Abaddon	亚巴顿宝宝	用阿撒泻勒获得祸兽通关标记。	Complete the final chapter with Azazel.	character_completion	azazel	beast	0	Defeat The Beast as Azazel
+A	456	Tinytoma	小畸胎瘤	用拉撒路获得母亲通关标记。	Complete the Corpse with Lazarus.	character_completion	lazarus	mother	0	Defeat Mother as Lazarus
+A	457	Astral Projection	灵魂出窍	用拉撒路获得祸兽通关标记。	Complete the final chapter with Lazarus.	character_completion	lazarus	beast	0	Defeat The Beast as Lazarus
+A	458	'M	'M	用伊甸获得母亲通关标记。	Complete the Corpse with Eden.	character_completion	eden	mother	0	Defeat Mother as Eden
+A	459	Everything Jar	百宝罐	用伊甸获得祸兽通关标记。	Complete the final chapter with Eden.	character_completion	eden	beast	0	Defeat The Beast as Eden
+A	460	Lost Soul	迷失游魂	用游魂获得母亲通关标记。	Complete the Corpse with the Lost.	character_completion	the_lost	mother	0	Defeat Mother as The Lost
+A	461	Hungry Soul	饥饿幽魂	用游魂获得祸兽通关标记。	Complete the final chapter with the Lost.	character_completion	the_lost	beast	0	Defeat The Beast as The Lost
+A	462	Blood Puppy	嗜血小宠	用莉莉丝获得母亲通关标记。	Complete the Corpse with Lilith.	character_completion	lilith	mother	0	Defeat Mother as Lilith
+A	463	C Section	剖腹产	用莉莉丝获得祸兽通关标记。	Complete the final chapter with Lilith.	character_completion	lilith	beast	0	Defeat The Beast as Lilith
+A	464	Keeper's Sack	店主的胯袋	用店主获得母亲通关标记。	Complete the Corpse with Keeper.	character_completion	keeper	mother	0	Defeat Mother as Keeper
+A	465	Keeper's Box	店主的盒子	用店主获得祸兽通关标记。	Complete the final chapter with Keeper.	character_completion	keeper	beast	0	Defeat The Beast as Keeper
+A	466	Lil Portal	黑洞宝宝	用亚玻伦获得母亲通关标记。	Complete the Corpse with Apollyon.	character_completion	apollyon	mother	0	Defeat Mother as Apollyon
+A	467	Worm Friend	触手朋友	用亚玻伦获得祸兽通关标记。	Complete the final chapter with Apollyon.	character_completion	apollyon	beast	0	Defeat The Beast as Apollyon
+A	468	Bone Spurs	骨刺	用遗骸获得母亲通关标记。	Complete the Corpse with the Forgotten.	character_completion	the_forgotten	mother	0	Defeat Mother as The Forgotten
+A	469	Spirit Shackles	灵魂枷锁	用遗骸获得祸兽通关标记。	Complete the final chapter with the Forgotten.	character_completion	the_forgotten	beast	0	Defeat The Beast as The Forgotten
+A	470	Revelation	终末天启	用伯大尼获得母亲通关标记。	Complete the Corpse with Bethany.	character_completion	bethany	mother	0	Defeat Mother as Bethany
+A	471	Jar of Wisps	魂火罐	用伯大尼获得祸兽通关标记。	Complete the final chapter with Bethany.	character_completion	bethany	beast	0	Defeat The Beast as Bethany
+A	472	Magic Skin	玄奇驴皮	用雅各获得母亲通关标记。	Complete the Corpse with Jacob and Esau.	character_completion	jacob_esau	mother	0	Defeat Mother as Jacob and Esau
+A	473	Friend Finder	寻友护符	用雅各获得祸兽通关标记。	Complete the final chapter with Jacob and Esau.	character_completion	jacob_esau	beast	0	Defeat The Beast as Jacob and Esau
+A	474	The Broken	神伤者（里以撒）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	isaac		1	Use Red Key (etc.) to open the hidden closet in Home as Isaac
+A	475	The Dauntless	无畏者（里抹大拉）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	magdalene		1	Use Red Key (etc.) to open the hidden closet in Home as Magdalene
+A	476	The Hoarder	囤积者（里该隐）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	cain		1	Use Red Key (etc.) to open the hidden closet in Home as Cain
+A	477	The Deceiver	背叛者（里犹大）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	judas		1	Use Red Key (etc.) to open the hidden closet in Home as Judas
+A	478	The Soiled	污秽者（里???）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	blue_baby		1	Use Red Key (etc.) to open the hidden closet in Home as ???
+A	479	The Curdled	血凝者（里夏娃）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	eve		1	Use Red Key (etc.) to open the hidden closet in Home as Eve
+A	480	The Savage	残暴者（里参孙）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	samson		1	Use Red Key (etc.) to open the hidden closet in Home as Samson
+A	481	The Benighted	堕落者（里阿撒泻勒）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	azazel		1	Use Red Key (etc.) to open the hidden closet in Home as Azazel
+A	482	The Enigma	迷离者（里拉撒路）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	lazarus		1	Use Red Key (etc.) to open the hidden closet in Home as Lazarus
+A	483	The Capricious	无常者（里伊甸）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	eden		1	Use Red Key (etc.) to open the hidden closet in Home as Eden
+A	484	The Baleful	受难者（里游魂）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	the_lost		1	Use Red Key (etc.) to open the hidden closet in Home as The Lost
+A	485	The Harlot	浪荡者（里莉莉丝）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	lilith		1	Use Red Key (etc.) to open the hidden closet in Home as Lilith
+A	486	The Miser	吝财者（里店主）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	keeper		1	Use Red Key (etc.) to open the hidden closet in Home as Keeper
+A	487	The Empty	空虚者（里亚玻伦）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	apollyon		1	Use Red Key (etc.) to open the hidden closet in Home as Apollyon
+A	488	The Fettered	受缚者（里遗骸）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	the_forgotten		1	Use Red Key (etc.) to open the hidden closet in Home as The Forgotten
+A	489	The Zealot	狂信者（里伯大尼）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	bethany		1	Use Red Key (etc.) to open the hidden closet in Home as Bethany
+A	490	The Deserter	流亡者（里雅各和以扫）	用对应的表角色走回家路线。在家的暗门用红钥匙或碎裂的钥匙打开壁橱，再触碰里角色。		conditional	jacob_esau		1	Use Red Key (etc.) to open the hidden closet in Home as Jacob and Esau
+A	491	Glitched Crown	错误王冠	用堕化以撒获得祸兽通关标记。	Glitched Crown (item)	character_completion	tainted_isaac	beast	0	Defeat The Beast as Tainted Isaac
+A	492	Belly Jelly	肚肚软糖	用堕化抹大拉获得祸兽通关标记。	Belly Jelly (item)	character_completion	tainted_magdalene	beast	0	Defeat The Beast as Tainted Magdalene
+A	493	Blue Key	蓝钥匙	用堕化该隐获得祸兽通关标记。		character_completion	tainted_cain	beast	0	Defeat The Beast as Tainted Cain
+A	494	Sanguine Bond	血色羁绊	用堕化犹大获得祸兽通关标记。	Sanguine Bond (item)	character_completion	tainted_judas	beast	0	Defeat The Beast as Tainted Judas
+A	495	The Swarm	虫群	用堕化???获得祸兽通关标记。	The Swarm (item)	character_completion	tainted_blue_baby	beast	0	Defeat The Beast as Tainted ???
+A	496	Heartbreak	心碎	用堕化夏娃获得祸兽通关标记。	Heartbreak (item)	character_completion	tainted_eve	beast	0	Defeat The Beast as Tainted Eve
+A	497	Larynx	声带	用堕化参孙获得祸兽通关标记。	Larynx (item)	character_completion	tainted_samson	beast	0	Defeat The Beast as Tainted Samson
+A	498	Azazel's Rage	阿撒泻勒之怒	用堕化阿撒泻勒获得祸兽通关标记。	Azazel's Rage (item)	character_completion	tainted_azazel	beast	0	Defeat The Beast as Tainted Azazel
+A	499	Salvation	救恩	用堕化拉撒路获得祸兽通关标记。	Salvation (item)	character_completion	tainted_lazarus	beast	0	Defeat The Beast as Tainted Lazarus
+A	500	TMTRAINER	错误技	用堕化伊甸获得祸兽通关标记。	TMTRAINER (item)	character_completion	tainted_eden	beast	0	Defeat The Beast as Tainted Eden
+A	501	Sacred Orb	十字圣球	用堕化游魂获得祸兽通关标记。	Sacred Orb (item)	character_completion	tainted_lost	beast	0	Defeat The Beast as Tainted Lost
+A	502	Twisted Pair	作孽双子	用堕化莉莉丝获得祸兽通关标记。	Twisted Pair (item)	character_completion	tainted_lilith	beast	0	Defeat The Beast as Tainted Lilith
+A	503	Strawman	稻草人	用堕化店主获得祸兽通关标记。	Strawman (item)	character_completion	tainted_keeper	beast	0	Defeat The Beast as Tainted Keeper
+A	504	Echo Chamber	回声室	用堕化亚玻伦获得祸兽通关标记。	Echo Chamber (item)	character_completion	tainted_apollyon	beast	0	Defeat The Beast as Tainted Apollyon
+A	505	Isaac's Tomb	以撒的坟墓	用堕化遗骸获得祸兽通关标记。	Isaac's Tomb (item)	character_completion	tainted_forgotten	beast	0	Defeat The Beast as Tainted Forgotten
+A	506	Vengeful Spirit	复仇之魂	用堕化伯大尼获得祸兽通关标记。	Vengeful Spirit (item)	character_completion	tainted_bethany	beast	0	Defeat The Beast as Tainted Bethany
+A	507	Esau Jr.	小以扫	用堕化雅各获得祸兽通关标记。	Esau Jr. (item)	character_completion	tainted_jacob	beast	0	Defeat The Beast as Tainted Jacob
+A	508	Bloody Mary	血腥玛丽	解锁伯大尼、血袋和「它还活着！」。	Bloody Mary (challenge)	misc			0	Unlock Bethany, Blood Bag, and It Lives!
+A	509	Baptism by Fire	圣火洗礼	使用伯大尼击败撒但，累计击败妈心 11 次，并解锁抹大拉的信仰。	Baptism by Fire (challenge)	character_completion	bethany	satan	0	Defeat Satan as Bethany, defeat Mom's Heart 11 times, and unlock Maggy's Faith
+A	510	Isaac's Awakening	以撒织梦岛	击败母亲1次。	Isaac's Awakening (challenge)	boss_first_kill		mother	0	Defeat Mother
+A	511	Seeing Double	重影幻视	解锁雅各。	Seeing Double (challenge)	boss_first_kill		mother	0	Defeat Mother
+A	512	Pica Run	异食游戏	累计击败妈心 11 次，并解锁弹珠。	Pica Run (challenge)	cumulative			0	Defeat Mom's Heart 11 times and unlock Marbles
+A	513	Hot Potato	烫手山芋	解锁堕化遗骸。	Hot Potato (challenge)	misc			0	Unlock Tainted Forgotten
+A	514	Cantripped!	大量过牌！	解锁堕化该隐。	Cantripped! (challenge)	misc			0	Unlock Tainted Cain
+A	515	Red Redemption	赤键救赎	解锁堕化雅各。	Red Redemption (challenge)	misc			0	Unlock Tainted Jacob
+A	516	DELETE THIS	删了这个	解锁堕化伊甸。	TODO: remove this achievement	misc			0	Unlock Tainted Eden
+A	517	Dirty Mind	龌龊之心	通过挑战 #36。	Dirty Mind (challenge)	challenge		challenge_36	0	Complete Scat Man (challenge #36)
+A	518	Sigil of Baphomet	巴风特之印	通过挑战 #37。	Sigil of Baphomet (challenge)	challenge		challenge_37	0	Complete Bloody Mary (challenge #37)
+A	519	Purgatory	炼狱恶鬼	通过挑战 #38。	Purgatory (challenge)	challenge		challenge_38	0	Complete Baptism by Fire (challenge #38)
+A	520	Spirit Sword	英灵剑	通过挑战 #39。	Spirit Sword (challenge)	challenge		challenge_39	0	Complete Isaac's Awakening (challenge #39)
+A	521	Broken Glasses	碎掉的眼镜	通过挑战 #40。	Broken Glasses (challenge)	challenge		challenge_40	0	Complete Seeing Double (challenge #40)
+A	522	Ice Cube	冰块	通过挑战 #41。	Ice Cube (challenge)	challenge		challenge_41	0	Complete Pica Run (challenge #41)
+A	523	Charged Penny	充能硬币	向电池乞丐捐赠，使其奖励道具5次。	They will charge you up... for a small fee.	cumulative			0	Donate to Battery Bums until they pay out with an item 5 times
+A	524	The Fool	愚者	用堕化游魂获得困难贪婪模式通关标记。		character_completion	tainted_lost	greed	0	Defeat Ultra Greedier as Tainted Lost
+A	525	The Magician	魔术师	用堕化犹大获得困难贪婪模式通关标记。	I - The Magician?	character_completion	tainted_judas	greed	0	Defeat Ultra Greedier as Tainted Judas
+A	526	The High Priestess	女祭司	用堕化莉莉丝获得困难贪婪模式通关标记。		character_completion	tainted_lilith	greed	0	Defeat Ultra Greedier as Tainted Lilith
+A	527	The Empress	皇后	用堕化夏娃获得困难贪婪模式通关标记。		character_completion	tainted_eve	greed	0	Defeat Ultra Greedier as Tainted Eve
+A	528	The Emperor	皇帝	用堕化???获得困难贪婪模式通关标记。		character_completion	tainted_blue_baby	greed	0	Defeat Ultra Greedier as Tainted ???
+A	529	The Hierophant	教皇	用堕化伯大尼获得困难贪婪模式通关标记。		character_completion	tainted_bethany	greed	0	Defeat Ultra Greedier as Tainted Bethany
+A	530	The Lovers	恋人	用堕化抹大拉获得困难贪婪模式通关标记。		character_completion	tainted_magdalene	greed	0	Defeat Ultra Greedier as Tainted Magdalene
+A	531	The Chariot	战车	通过挑战 #42。	The Chariot (challenge)	challenge		challenge_42	0	Complete Hot Potato (challenge #42)
+A	532	Justice	正义	通过挑战 #43。	Justice (challenge)	challenge		challenge_43	0	Complete Cantripped (challenge #43)
+A	533	The Hermit	隐者	通过挑战 #44。	The Hermit (challenge)	challenge		challenge_44	0	Complete Red Redemption (challenge #44)
+A	534	Wheel of Fortune	命运之轮	用堕化该隐获得困难贪婪模式通关标记。		character_completion	tainted_cain	greed	0	Defeat Ultra Greedier as Tainted Cain
+A	535	Strength	力量	用堕化参孙获得困难贪婪模式通关标记。		character_completion	tainted_samson	greed	0	Defeat Ultra Greedier as Tainted Samson
+A	536	The Hanged Man	倒吊人	用堕化店主获得困难贪婪模式通关标记。		character_completion	tainted_keeper	greed	0	Defeat Ultra Greedier as Tainted Keeper
+A	537	Death	死亡	用堕化遗骸获得困难贪婪模式通关标记。		character_completion	tainted_forgotten	greed	0	Defeat Ultra Greedier as Tainted Forgotten
+A	538	Temperance	节制	通过挑战 #45。	Temperance (challenge)	challenge		challenge_45	0	Complete DELETE THIS (challenge #45)
+A	539	The Devil	恶魔	用堕化阿撒泻勒获得困难贪婪模式通关标记。		character_completion	tainted_azazel	greed	0	Defeat Ultra Greedier as Tainted Azazel
+A	540	The Tower	塔	用堕化亚玻伦获得困难贪婪模式通关标记。		character_completion	tainted_apollyon	greed	0	Defeat Ultra Greedier as Tainted Apollyon
+A	541	The Stars	星星	用堕化以撒获得困难贪婪模式通关标记。		character_completion	tainted_isaac	greed	0	Defeat Ultra Greedier as Tainted Isaac
+A	542	The Sun and the Moon	太阳与月亮	用堕化雅各获得困难贪婪模式通关标记。		character_completion	tainted_jacob	greed	0	Defeat Ultra Greedier as Tainted Jacob
+A	543	Judgement	审判	用堕化拉撒路获得困难贪婪模式通关标记。		character_completion	tainted_lazarus	greed	0	Defeat Ultra Greedier as Tainted Lazarus
+A	544	The World	世界	用堕化伊甸获得困难贪婪模式通关标记。		character_completion	tainted_eden	greed	0	Defeat Ultra Greedier as Tainted Eden
+A	545	Old Capacitor	老旧电容	消灭电池乞丐10次。	Kill 10 Battery Bums.	cumulative			0	Kill 10 Battery Bums
+A	546	Brimstone Bombs	硫磺火炸弹	在矿山鬼逃跑前消灭它。	Kill Hornfel before he escapes!	misc			0	After breaking Hornfel's minecart, kill him before he can escape
+A	547	Mega Mush	超级蘑菇	用所有非堕化人物获得所有困难通关标记。	Beat everything in Hard Mode as every character.	misc			0	Earn all Hard mode Completion Marks for all non-Tainted characters
+A	548	Mom's Lock	妈妈的发髻	用堕化以撒获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_isaac	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Isaac
+A	549	Dice Bag	骰子袋	用堕化以撒获得母亲通关标记。		character_completion	tainted_isaac	mother	0	Defeat Mother as Tainted Isaac
+A	550	Holy Crown	神圣王冠	用堕化抹大拉获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_magdalene	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Magdalene
+A	551	Mother's Kiss	母亲的吻	用堕化抹大拉获得母亲通关标记。		character_completion	tainted_magdalene	mother	0	Defeat Mother as Tainted Magdalene
+A	552	Gilded Key	镀金钥匙	用堕化该隐获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_cain	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Cain
+A	553	Lucky Sack	幸运袋	用堕化该隐获得母亲通关标记。		character_completion	tainted_cain	mother	0	Defeat Mother as Tainted Cain
+A	554	Your Soul	你的灵魂	用堕化犹大获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_judas	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Judas
+A	555	Number Magnet	数字冰箱贴	用堕化犹大获得母亲通关标记。		character_completion	tainted_judas	mother	0	Defeat Mother as Tainted Judas
+A	556	Dingle Berry	粪蛋	用堕化???获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_blue_baby	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted ???
+A	557	Ring Cap	火药圈	用堕化???获得母亲通关标记。		character_completion	tainted_blue_baby	mother	0	Defeat Mother as Tainted ???
+A	558	Strange Key	奇怪的钥匙	用堕化夏娃获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_eve	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Eve
+A	559	Lil Clot	小血团	用堕化夏娃获得母亲通关标记。		character_completion	tainted_eve	mother	0	Defeat Mother as Tainted Eve
+A	560	Temporary Tattoo	纹身贴	用堕化参孙获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_samson	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Samson
+A	561	Swallowed M80	被吞下的M80鞭炮	用堕化参孙获得母亲通关标记。		character_completion	tainted_samson	mother	0	Defeat Mother as Tainted Samson
+A	562	Wicked Crown	邪恶王冠	用堕化阿撒泻勒获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_azazel	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Azazel
+A	563	Azazel's Stump	阿撒泻勒的残角	用堕化阿撒泻勒获得母亲通关标记。		character_completion	tainted_azazel	mother	0	Defeat Mother as Tainted Azazel
+A	564	Torn Pocket	破损的口袋	用堕化拉撒路获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_lazarus	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Lazarus
+A	565	Torn Card	扑克牌残片	用堕化拉撒路获得母亲通关标记。		character_completion	tainted_lazarus	mother	0	Defeat Mother as Tainted Lazarus
+A	566	Nuh Uh!	滚啊！	用堕化伊甸获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_eden	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Eden
+A	567	Modeling Clay	塑型黏土	用堕化伊甸获得母亲通关标记。		character_completion	tainted_eden	mother	0	Defeat Mother as Tainted Eden
+A	568	Kid's Drawing	儿童涂鸦	用堕化游魂获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_lost	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Lost
+A	569	Crystal Key	水晶钥匙	用堕化游魂获得母亲通关标记。		character_completion	tainted_lost	mother	0	Defeat Mother as Tainted Lost
+A	570	The Twins	双胞胎	用堕化莉莉丝获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_lilith	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Lilith
+A	571	Adoption Papers	领养协议书	用堕化莉莉丝获得母亲通关标记。		character_completion	tainted_lilith	mother	0	Defeat Mother as Tainted Lilith
+A	572	Keeper's Bargain	店主的协议	用堕化店主获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_keeper	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Keeper
+A	573	Cursed Penny	诅咒硬币	用堕化店主获得母亲通关标记。		character_completion	tainted_keeper	mother	0	Defeat Mother as Tainted Keeper
+A	574	Cricket Leg	蟋蟀腿	用堕化亚玻伦获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_apollyon	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Apollyon
+A	575	Apollyon's Best Friend	亚玻伦的挚友	用堕化亚玻伦获得母亲通关标记。		character_completion	tainted_apollyon	mother	0	Defeat Mother as Tainted Apollyon
+A	576	Polished Bone	抛光骨头	用堕化遗骸获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_forgotten	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Forgotten
+A	577	Hollow Heart	空壳心	用堕化遗骸获得母亲通关标记。		character_completion	tainted_forgotten	mother	0	Defeat Mother as Tainted Forgotten
+A	578	Expansion Pack	扩展电路板	用堕化伯大尼获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_bethany	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Bethany
+A	579	Beth's Essence	伯大尼的精华	用堕化伯大尼获得母亲通关标记。		character_completion	tainted_bethany	mother	0	Defeat Mother as Tainted Bethany
+A	580	RC Remote	赛车遥控器	用堕化雅各获得以撒、???、撒但和羔羊通关标记。		character_completion	tainted_jacob	lamb	0	Defeat Isaac, ???, Satan, and The Lamb as Tainted Jacob
+A	581	Found Soul	复得游魂	用堕化雅各获得母亲通关标记。		character_completion	tainted_jacob	mother	0	Defeat Mother as Tainted Jacob
+A	582	Member Card	会员卡	在单个商店中，消费40个以上的硬币。	Spend 40+ pennies in a single shop.	cumulative			0	Spend 40+ coins in a single Shop
+A	583	Golden Razor	金剃刀片	在一局游戏中，拥有99硬币，然后全部花光。	Obtain 99 pennies. Then spend every single one of them.	cumulative			0	In a single run, obtain 99 Coins, then spend all of them
+A	584	Spindown Dice	计数二十面骰	用堕化以撒获得百变怪通关标记。	Spindown Dice (item)	character_completion	tainted_isaac	delirium	0	Defeat Delirium as Tainted Isaac
+A	585	Hypercoagulation	高凝血	用堕化抹大拉获得百变怪通关标记。	Hypercoagulation (item)	character_completion	tainted_magdalene	delirium	0	Defeat Delirium as Tainted Magdalene
+A	586	Bag of Crafting	合成宝袋	用堕化该隐获得百变怪通关标记。	Bag of Crafting (item)	character_completion	tainted_cain	delirium	0	Defeat Delirium as Tainted Cain
+A	587	Dark Arts	暗仪刺刀	用堕化犹大获得百变怪通关标记。	Dark Arts (item)	character_completion	tainted_judas	delirium	0	Defeat Delirium as Tainted Judas
+A	588	IBS	大肠激躁症	用堕化???获得百变怪通关标记。	IBS (item)	character_completion	tainted_blue_baby	delirium	0	Defeat Delirium as Tainted ???
+A	589	Sumptorium	圣血吸管	用堕化夏娃获得百变怪通关标记。	Sumptorium (item)	character_completion	tainted_eve	delirium	0	Defeat Delirium as Tainted Eve
+A	590	Berserk!	狂怒！	用堕化参孙获得百变怪通关标记。	Berserk! (item)	character_completion	tainted_samson	delirium	0	Defeat Delirium as Tainted Samson
+A	591	Hemoptysis	咯血症	用堕化阿撒泻勒获得百变怪通关标记。	Hemoptysis (item)	character_completion	tainted_azazel	delirium	0	Defeat Delirium as Tainted Azazel
+A	592	Flip	生死逆转	用堕化拉撒路获得百变怪通关标记。	Flip (item)	character_completion	tainted_lazarus	delirium	0	Defeat Delirium as Tainted Lazarus
+A	593	Corrupted Data	存档错误	用堕化伊甸获得百变怪通关标记。		character_completion	tainted_eden	delirium	0	Defeat Delirium as Tainted Eden
+A	594	Ghost Bombs	幽灵炸弹	用堕化游魂获得百变怪通关标记。	Ghost Bombs (item)	character_completion	tainted_lost	delirium	0	Defeat Delirium as Tainted Lost
+A	595	Gello	格罗	用堕化莉莉丝获得百变怪通关标记。	Gello (item)	character_completion	tainted_lilith	delirium	0	Defeat Delirium as Tainted Lilith
+A	596	Keeper's Kin	店主的亲友	用堕化店主获得百变怪通关标记。	Keeper's Kin (item)	character_completion	tainted_keeper	delirium	0	Defeat Delirium as Tainted Keeper
+A	597	Abyss	无底坑	用堕化亚玻伦获得百变怪通关标记。	Abyss (item)	character_completion	tainted_apollyon	delirium	0	Defeat Delirium as Tainted Apollyon
+A	598	Decap Attack	飞头攻击	用堕化遗骸获得百变怪通关标记。	Decap Attack (item)	character_completion	tainted_forgotten	delirium	0	Defeat Delirium as Tainted Forgotten
+A	599	Lemegeton	所罗门魔典	用堕化伯大尼获得百变怪通关标记。	Lemegeton (item)	character_completion	tainted_bethany	delirium	0	Defeat Delirium as Tainted Bethany
+A	600	Anima Sola	孤魂铁索	用堕化雅各获得百变怪通关标记。	Anima Sola (item)	character_completion	tainted_jacob	delirium	0	Defeat Delirium as Tainted Jacob
+A	601	Mega Chest	大箱子	用堕化以撒获得超级撒但通关标记。		character_completion	tainted_isaac	mega_satan	0	Defeat Mega Satan as Tainted Isaac
+A	602	Queen of Hearts	红桃Q	用堕化抹大拉获得超级撒但通关标记。		character_completion	tainted_magdalene	mega_satan	0	Defeat Mega Satan as Tainted Magdalene
+A	603	Gold Pill	金胶囊	用堕化该隐获得超级撒但通关标记。		character_completion	tainted_cain	mega_satan	0	Defeat Mega Satan as Tainted Cain
+A	604	Black Sack	黑福袋	用堕化犹大获得超级撒但通关标记。		character_completion	tainted_judas	mega_satan	0	Defeat Mega Satan as Tainted Judas
+A	605	Charming Poop	友好大便	用堕化???获得超级撒但通关标记。		character_completion	tainted_blue_baby	mega_satan	0	Defeat Mega Satan as Tainted ???
+A	606	Horse Pill	大胶囊	用堕化夏娃获得超级撒但通关标记。		character_completion	tainted_eve	mega_satan	0	Defeat Mega Satan as Tainted Eve
+A	607	Crane Game	夹娃娃机	用堕化参孙获得超级撒但通关标记。		character_completion	tainted_samson	mega_satan	0	Defeat Mega Satan as Tainted Samson
+A	608	Hell Game	地狱抽奖	用堕化阿撒泻勒获得超级撒但通关标记。		character_completion	tainted_azazel	mega_satan	0	Defeat Mega Satan as Tainted Azazel
+A	609	Wooden Chest	木箱子	用堕化拉撒路获得超级撒但通关标记。		character_completion	tainted_lazarus	mega_satan	0	Defeat Mega Satan as Tainted Lazarus
+A	610	Wild Card	万用牌	用堕化伊甸获得超级撒但通关标记。		character_completion	tainted_eden	mega_satan	0	Defeat Mega Satan as Tainted Eden
+A	611	Haunted Chest	闹鬼箱子	用堕化游魂获得超级撒但通关标记。		character_completion	tainted_lost	mega_satan	0	Defeat Mega Satan as Tainted Lost
+A	612	Fool's Gold	愚人金	用堕化莉莉丝获得超级撒但通关标记。		character_completion	tainted_lilith	mega_satan	0	Defeat Mega Satan as Tainted Lilith
+A	613	Golden Penny	金硬币	用堕化店主获得超级撒但通关标记。		character_completion	tainted_keeper	mega_satan	0	Defeat Mega Satan as Tainted Keeper
+A	614	Rotten Beggar	腐烂乞丐	用堕化亚玻伦获得超级撒但通关标记。		character_completion	tainted_apollyon	mega_satan	0	Defeat Mega Satan as Tainted Apollyon
+A	615	Golden Battery	金电池	用堕化遗骸获得超级撒但通关标记。		character_completion	tainted_forgotten	mega_satan	0	Defeat Mega Satan as Tainted Forgotten
+A	616	Confessional	忏悔室	用堕化伯大尼获得超级撒但通关标记。		character_completion	tainted_bethany	mega_satan	0	Defeat Mega Satan as Tainted Bethany
+A	617	Golden Trinket	金饰品	用堕化雅各获得超级撒但通关标记。		character_completion	tainted_jacob	mega_satan	0	Defeat Mega Satan as Tainted Jacob
+A	618	Soul of Isaac	以撒的魂石	用堕化以撒获得头目车轮战和死寂通关标记。		character_completion	tainted_isaac	boss_rush	0	Defeat Hush and Boss Rush as Tainted Isaac
+A	619	Soul of Magdalene	抹大拉的魂石	用堕化抹大拉获得头目车轮战和死寂通关标记。		character_completion	tainted_magdalene	boss_rush	0	Defeat Hush and Boss Rush as Tainted Magdalene
+A	620	Soul of Cain	该隐的魂石	用堕化该隐获得头目车轮战和死寂通关标记。		character_completion	tainted_cain	boss_rush	0	Defeat Hush and Boss Rush as Tainted Cain
+A	621	Soul of Judas	犹大的魂石	用堕化犹大获得头目车轮战和死寂通关标记。		character_completion	tainted_judas	boss_rush	0	Defeat Hush and Boss Rush as Tainted Judas
+A	622	Soul of ???	???的魂石	用堕化???获得头目车轮战和死寂通关标记。		character_completion	tainted_blue_baby	boss_rush	0	Defeat Hush and Boss Rush as Tainted ???
+A	623	Soul of Eve	夏娃的魂石	用堕化夏娃获得头目车轮战和死寂通关标记。		character_completion	tainted_eve	boss_rush	0	Defeat Hush and Boss Rush as Tainted Eve
+A	624	Soul of Samson	参孙的魂石	用堕化参孙获得头目车轮战和死寂通关标记。		character_completion	tainted_samson	boss_rush	0	Defeat Hush and Boss Rush as Tainted Samson
+A	625	Soul of Azazel	阿撒泻勒的魂石	用堕化阿撒泻勒获得头目车轮战和死寂通关标记。		character_completion	tainted_azazel	boss_rush	0	Defeat Hush and Boss Rush as Tainted Azazel
+A	626	Soul of Lazarus	拉撒路的魂石	用堕化拉撒路获得头目车轮战和死寂通关标记。		character_completion	tainted_lazarus	boss_rush	0	Defeat Hush and Boss Rush as Tainted Lazarus
+A	627	Soul of Eden	伊甸的魂石	用堕化伊甸获得头目车轮战和死寂通关标记。		character_completion	tainted_eden	boss_rush	0	Defeat Hush and Boss Rush as Tainted Eden
+A	628	Soul of the Lost	游魂的魂石	用堕化游魂获得头目车轮战和死寂通关标记。		character_completion	tainted_lost	boss_rush	0	Defeat Hush and Boss Rush as Tainted Lost
+A	629	Soul of Lilith	莉莉丝的魂石	用堕化莉莉丝获得头目车轮战和死寂通关标记。		character_completion	tainted_lilith	boss_rush	0	Defeat Hush and Boss Rush as Tainted Lilith
+A	630	Soul of the Keeper	店主的魂石	用堕化店主获得头目车轮战和死寂通关标记。		character_completion	tainted_keeper	boss_rush	0	Defeat Hush and Boss Rush as Tainted Keeper
+A	631	Soul of Apollyon	亚玻伦的魂石	用堕化亚玻伦获得头目车轮战和死寂通关标记。		character_completion	tainted_apollyon	boss_rush	0	Defeat Hush and Boss Rush as Tainted Apollyon
+A	632	Soul of the Forgotten	遗骸的魂石	用堕化遗骸获得头目车轮战和死寂通关标记。		character_completion	tainted_forgotten	boss_rush	0	Defeat Hush and Boss Rush as Tainted Forgotten
+A	633	Soul of Bethany	伯大尼的魂石	用堕化伯大尼获得头目车轮战和死寂通关标记。		character_completion	tainted_bethany	boss_rush	0	Defeat Hush and Boss Rush as Tainted Bethany
+A	634	Soul of Jacob and Esau	雅各与以扫的魂石	用堕化雅各获得头目车轮战和死寂通关标记。		character_completion	tainted_jacob	boss_rush	0	Defeat Hush and Boss Rush as Tainted Jacob
+A	635	A Strange Door	奇怪的门	击败母亲1次。	Where could it lead to?	boss_first_kill		mother	0	Defeat Mother
+A	636	Death Certificate	死亡证明	用所有人物获得所有困难通关标记。	...	misc			0	Earn all Hard mode Completion Marks for all characters, including tainted ones
+A	637	Dead God	弑神大神	完成此版本要求的成就，在存档中登记全套道具。		cumulative			0	Unlock all the other achievements ( including the 4 Repentance+ achievements) and collect every item in the game
+A	638	Play Online	游玩联机模式	游玩一局在线游戏。	Played Online	misc			0	Play an Online game
+A	639	Win Online	通关联机模式	赢得一局在线游戏。	Won Online	misc			0	Win an Online run
+A	640	Win Online Daily	通关联机每日挑战	赢得一局在线每日挑战。	Won Online Daily	misc			0	Win an Online Daily run
+A	641	Item Descriptions	读它！	击败妈腿。	Read Up!	misc			0	Defeat Mom
+I	1	The Sad Onion	悲伤洋葱	0	1	↑ 射速+0.7
+I	2	The Inner Eye	内眼	0	1	↓ 射速修正x0.51；角色一次发射3颗泪弹
+I	3	Spoon Bender	弯勺魔术	0	1	追踪泪弹
+I	4	Cricket's Head	柯吉猫的头	0	1	↑ 伤害+0.5；↑ 伤害修正x1.5
+I	5	My Reflection	我的镜像	0	1	↑ 伤害+1.5↑ 射程+1.5；↑ 射程修正x2；↑ 弹速修正x1.6；↓ 幸运-1；泪弹具有回旋效果
+I	6	Number One	小号	0	1	↑ 射速+1.5；↓ 射程-1.5；↓ 射程修正x0.8
+I	7	Blood of the Martyr	殉道者之血	0	1	↑ 伤害+1
+I	8	Brother Bobby	波比兄弟	0	1	发射普通泪弹；泪弹造成3.5点伤害
+I	9	Skatole	粪臭素	0	1	所有敌对苍蝇变得友好
+I	10	Halo of Flies	苍蝇光环	0	1	环绕苍蝇+2；阻挡弹幕
+I	11	1UP	1UP!	0	1	↑ 生命+1；角色重生后回满血
+I	12	Magic Mushroom	魔法蘑菇	0	1	↑ 红心 +1心之容器；↑ 移速+0.3；↑ 伤害+0.3；↑ 伤害修正x1.5；↑ 射程+2.5；体型变大； 回满血
+I	13	The Virus	病毒	0	1	↑ 移速+0.2； 接触敌人使其中毒；角色每秒造成48点接触伤害
+I	14	Roid Rage	过量类固醇	0	1	↑ 移速+0.3；↑ 射程+2.5
+I	15	<3	<3	0	1	↑ 红心 +1心之容器； 回满血
+I	16	Raw Liver	生肝	0	1	↑ 红心 心之容器+2； 回满血
+I	17	Skeleton Key	骷髅钥匙	0	1	钥匙 +99钥匙
+I	18	A Dollar	一美元	0	1	硬币 +100硬币
+I	19	Boom!	轰！	0	1	炸弹 +10炸弹
+I	20	Transcendence	超凡升天	0	1	飞行!
+I	21	The Compass	指南针	0	1	在地图上显示图标；不会显示地图轮廓
+I	22	Lunch	午餐	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	23	Dinner	正餐	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	24	Dessert	甜点	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	25	Breakfast	早餐	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	26	Rotten Meat	烂肉	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	27	Wooden Spoon	木头勺子	0	1	↑ 移速+0.3
+I	28	The Belt	皮带	0	1	↑ 移速+0.3
+I	29	Mom's Underwear	妈妈的内裤	0	1	↑ 射程+2.5；生成3-6只蓝苍蝇
+I	30	Mom's Heels	妈妈的高跟鞋	0	1	↑ 射程+2.5；角色造成12点接触伤害
+I	31	Mom's Lipstick	妈妈的口红	0	1	↑ 射程+3.75；随机心 生成1随机心
+I	32	Wire Coat Hanger	铁丝衣架	139	1	↑ 射速+0.7
+I	33	The Bible	圣经	0	3	在当前房间飞行； 立即击杀妈腿和妈心；注意： 当对撒但使用时, 角色会死亡
+I	34	The Book of Belial	彼列之书	0	3	持有时, 恶魔房/天使房几率+12.5%； 使用后, 在当前房间中获得:；↑ 伤害+2
+I	35	The Necronomicon	死灵之书	36	3	对房间中所有敌人造成40点伤害
+I	36	The Poop	大便	0	3	生成1个大便并击退敌人；可以放在靠近坑的位置然后炸掉作为桥
+I	37	Mr. Boom	炸弹先生	0	3	在角色下方放置1大炸弹, 造成185点伤害
+I	38	Tammy's Head	塔米猫的头	0	3	在角色周围发射10颗泪弹；泪弹与角色的效果一致, 额外+25点伤害
+I	39	Mom's Bra	妈妈的胸罩	0	3	使房间中所有敌人石化4秒
+I	40	Kamikaze	神风！	0	3	在角色位置造成一次爆炸；造成40点伤害
+I	41	Mom's Pad	妈妈的卫生巾	0	3	使房间中所有敌人恐惧5秒；生成1只蓝苍蝇
+I	42	Bob's Rotten Head	鲍勃的烂头	0	3	向发射方向投掷头； 头接触到敌人时爆炸并产生毒气；造成1x角色伤害+185的伤害
+I	44	Teleport!	传送！	0	3	将角色传送至除错误房外的房间
+I	45	Yum Heart	美味的心	0	3	治疗1红心
+I	46	Lucky Foot	幸运脚	0	1	↑ 幸运+1；提升房间清理奖励几率；赌博时赢的几率更高；将一些坏胶囊变成好胶囊
+I	47	Doctor's Remote	胎儿博士的遥控器	0	3	史诗胎儿博士 使用时, 瞄准十字准星；1.5秒后导弹降落在准星处；造成20x角色伤害
+I	48	Cupid's Arrow	丘比特之箭	0	1	穿刺泪弹
+I	49	Shoop Da Whoop	嗖-哒-呜！	0	3	下一次发射由激光取代；在0.83秒内造成24x角色伤害
+I	50	Steven	史蒂文	0	1	↑ 伤害+1
+I	51	Pentagram	五芒星	0	1	↑ 伤害+1； 恶魔房/天使房几率+10%
+I	52	Dr. Fetus	胎儿博士	0	1	↓ 射速修正x0.4；炸弹 角色的泪弹由炸弹取代； 该炸弹造成10x角色伤害；若结果超过60, 则改为5x+30
+I	53	Magneto	万磁王	0	1	角色吸引掉落物；自动打开2格远的箱子, 忽略刺箱伤害
+I	54	Treasure Map	藏宝图	0	1	揭示地图轮廓；不显示房间图标
+I	55	Mom's Eye	妈妈的眼睛	0	1	50%几率向后发射1颗泪弹； 幸运5: 100%几率
+I	56	Lemon Mishap	烦事柠檬	0	3	留下一摊水迹；水迹每秒造成24点伤害；水迹在离开房间前持续存在
+I	57	Distant Admiration	仰慕之交	0	1	中范围环绕苍蝇；每秒造成75点接触伤害
+I	58	Book of Shadows	影之书	0	3	无敌10秒
+I	60	The Ladder	梯子	0	1	角色能走过1格间隙
+I	62	Charm of the Vampire	吸血鬼之魅	0	1	↑ 伤害+0.3； 每击杀13个敌人治疗半红心
+I	63	The Battery	蓄电池	0	1	电池 主动道具可以过载充能至使用2次
+I	64	Steam Sale	Steam大促	0	1	商店物品价格-50%
+I	65	Anarchist Cookbook	无政府主义者食谱	0	3	在房间中央附近生成6个即爆炸弹
+I	66	The Hourglass	沙漏	0	3	使敌人减速8秒
+I	67	Sister Maggy	玛姬姐妹	0	1	发射普通泪弹；泪弹造成6点伤害
+I	68	Technology	科技	0	1	角色会发射激光而不是泪弹
+I	69	Chocolate Milk	巧克力牛奶	0	1	可蓄力泪弹； 伤害随蓄力时间提升, 最高4x
+I	70	Growth Hormones	生长激素	0	1	↑ 移速+0.2；↑ 伤害+1
+I	71	Mini Mush	小蘑菇	0	1	↑ 移速+0.3；↑ 射程+2.5；↑ 体型变小
+I	72	Rosary	念珠	0	1	↑ 射速+0.5；魂心 +3魂心；圣经 圣经添加至所有道具池
+I	73	Cube of Meat	肉块	6	1	1级: 环绕物；2级: 可发射泪弹的环绕物；3级: 食肉男孩；4级: 超级食肉男孩
+I	74	A Quarter	25美分	10	1	硬币 +25硬币
+I	75	PhD	药学博士证	0	1	治疗2红心；胶囊 生成1胶囊；胶囊 将负面胶囊变为正面的； 献血机得到的硬币更多
+I	76	X-Ray Vision	X光透视	0	1	隐藏房 打开所有隐藏房入口
+I	77	My Little Unicorn	彩虹独角兽	0	3	在6秒内获得:；↑ 移速+0.28；无敌；角色无法发射泪弹, 但每秒造成40点接触伤害
+I	78	Book of Revelations	启示录	7	3	魂心 +1魂心； 持有时, 恶魔房/天使房几率+17.5%；使用后, 本层头目由天启骑士取代
+I	79	The Mark	咒印	0	1	↑ 移速+0.2；↑ 伤害+1；黑心 +1黑心
+I	80	The Pact	契约	0	1	↑ 射速+0.7；↑ 伤害+0.5；黑心 +2黑心
+I	81	Dead Cat	嗝屁猫	0	1	↑ 生命+9；死亡时, 角色以1心之容器重生；注意： 拾起时, 将角色的心之容器设置为1个
+I	82	Lord of the Pit	深渊领主	0	1	↑ 移速+0.3；飞行
+I	83	The Nail	钉子	9	3	使用后:；半颗黑心 +半黑心； 在当前房间中获得:；↑ 伤害+2；↓ 移速-0.18；角色每秒造成40点接触伤害；角色可粉碎接触的石头
+I	84	We Need To Go Deeper!	我们需要深入挖掘！	0	3	打开1个跳过本层的活板门； 在有装饰(草/碎石/纸/宝石等)的地板上使用时, 改为生成暗门
+I	85	Deck of Cards	卡牌盒	0	3	卡牌 生成1卡牌
+I	86	Monstro's Tooth	萌死戳的牙	13	3	召唤萌死戳进行一次践踏, 造成120点伤害；注意： 若房间没有敌人, 则萌死戳会落在角色上
+I	87	Loki's Horns	洛基的角	15	1	25%几率向4个方向发射泪弹； 幸运15: 100%几率
+I	88	Little Chubby	小胖蛆	0	1	向角色发射方向冲刺；每秒造成52.5点接触伤害
+I	89	Spider Bite	蜘蛛之咬	0	1	25%几率发射减速泪弹； 幸运15: 100%几率
+I	90	The Small Rock	小石头	12	1	↑ 射速+0.2；↑ 伤害+1；↓ 移速-0.2
+I	91	Spelunker Hat	探窟帽	0	1	揭示相邻房间的类型；隐藏房 可以揭示隐藏房和超级隐藏房；阻挡掉落弹幕的伤害
+I	92	Super Bandage	超级绷带	0	1	↑ 红心 +1心之容器； 治疗1红心；魂心 +2魂心
+I	93	The Gamekid	游戏掌机	26	3	在6.5秒内获得:；无敌；角色无法发射, 但每秒造成40点接触伤害；半颗红心 每击杀2个敌人治疗半红心； 使房间中的所有敌人恐惧
+I	94	Sack of Pennies	硬币袋	0	1	硬币 每2个房间随机生成1硬币
+I	95	Robo-Baby	机器宝宝	0	1	发射激光；激光造成3.5点伤害
+I	96	Little C.H.A.D.	查德宝宝	25	1	半颗红心 每3个房间生成1半红心
+I	97	The Book of Sin	七原罪之书	22	3	生成1随机掉落物
+I	98	The Relic	圣遗物	0	1	魂心 每7-8个房间生成1魂心
+I	99	Little Gish	吉什宝宝	23	1	发射减速泪弹；泪弹造成3.5点伤害
+I	100	Little Steven	史蒂文宝宝	24	1	发射追踪泪弹；泪弹造成3.5点伤害
+I	101	The Halo	光环	27	1	↑ 红心 +1心之容器；↑ 移速+0.3；↑ 射速+0.2；↑ 伤害+0.3；↑ 射程+1.5； 治疗1红心
+I	102	Mom's Bottle of Pills	妈妈的药瓶	0	3	胶囊 生成1胶囊
+I	103	The Common Cold	普通感冒	0	1	25%几率发射有毒泪弹； 幸运12: 100%几率
+I	104	The Parasite	寄生虫	31	1	泪弹击中后会分裂为2颗；分裂的泪弹造成的伤害减半
+I	105	The D6	六面骰	0	3	重置房间中的底座道具
+I	106	Mr. Mega	大爆弹先生	28	1	↑ 炸弹伤害x1.85；炸弹 +5炸弹
+I	107	Pinking Shears	锯齿剪	0	3	在当前房间中获得:；飞行；角色的身体与头分离, 每秒造成23.5点接触伤害
+I	108	The Wafer	圣饼	0	1	大多数伤害降低为半心
+I	109	Money = Power	金钱=力量	0	1	↑ 角色每持有硬币1硬币, 伤害+0.04
+I	110	Mom's Contacts	妈妈的美瞳	0	1	↑ 射程+1.5；20%几率发射石化泪弹； 幸运20: 50%几率
+I	111	The Bean	豆子	0	3	对附近敌人造成5点伤害并使其中毒；中毒的敌人受到6次角色伤害
+I	112	Guardian Angel	守护天使	45	1	环绕物；提高所有其他环绕物的速度；阻挡弹幕；每秒造成105点接触伤害
+I	113	Demon Baby	恶魔宝宝	47	1	自动向靠近的敌人发射；泪弹造成3点伤害
+I	114	Mom's Knife	妈妈的菜刀	43	1	角色的泪弹由可投掷的菜刀取代； 持拿时菜刀造成2x角色伤害, 蓄力1/3时为上限6x；继续蓄力只会增加投掷距离；返回角色时, 伤害降至2x
+I	115	Ouija Board	通灵板	0	1	↑ 射速+0.5；灵体泪弹
+I	116	9 Volt	9伏特	0	1	电池 自动对主动道具的第1格充能；电池 拾起时, 将主动道具完全充能
+I	117	Dead Bird	死鸟	0	1	受伤时, 生成1只攻击敌人的鸟；鸟每秒造成4.3点接触伤害；角色只有半心时, 切换房间也持续存在
+I	118	Brimstone	硫磺火	0	1	↓ 射速修正x0.33； 角色的泪弹由可蓄力的鲜血激光取代； 在0.63秒内造成9x角色伤害
+I	119	Blood Bag	血袋	147	1	↑ 红心 +1心之容器；↑ 移速+0.3； 治疗4红心
+I	120	Odd Mushroom (Thin)	怪异蘑菇(小)	0	1	↑ 移速+0.3；↑ 射速+1.7；↓ 伤害修正x0.9；↓ 伤害-0.4
+I	121	Odd Mushroom (Thick)	怪异蘑菇(大)	0	1	↑ 红心 +1心之容器；↑ 伤害+1；↑ 射程+1.5；↓ 移速-0.2
+I	122	Whore of Babylon	巴比伦大淫妇	0	1	当不多于半红心时:；↑ 移速+0.3；↑ 伤害+1.5
+I	123	Monster Manual	怪物手册	0	3	在本层生成1个随机跟班
+I	124	Dead Sea Scrolls	死海古卷	0	3	触发1次随机主动道具的效果
+I	125	Bobby-Bomb	波比炸弹	0	1	炸弹 +5炸弹；追踪炸弹
+I	126	Razor Blade	剃刀片	0	3	↑ 在当前房间中伤害+1.2；注意： 对角色造成1心伤害；在房间中首次使用后, 改为造成半心伤害；红心 优先消耗红心
+I	127	Forget Me Now	遗忘药	48	3	重置整层
+I	128	Forever Alone	孤独一生	0	1	远范围苍蝇环绕物；每秒造成30点接触伤害
+I	129	Bucket of Lard	桶装猪油	0	1	↑ 红心 +2心之容器；↓ 移速-0.2
+I	130	A Pony	小黑马	0	3	持有时:； 设置移速至少为1.5；飞行；使用后, 向角色移动方向冲刺
+I	131	Bomb Bag	炸弹袋	0	1	炸弹 每3个房间生成1炸弹
+I	132	A Lump of Coal	煤块	0	1	泪弹前进越远伤害越高
+I	133	Guppy's Paw	嗝屁猫的爪子	0	3	魂心 将1心之容器转换为3魂心
+I	134	Guppy's Tail	嗝屁猫的尾巴	0	1	宝箱 33%几率将房间清理奖励变成箱子；33%几率使奖励消失
+I	135	IV Bag	献血袋	0	3	硬币 对角色造成半红心伤害并生成1-2硬币；红心 优先消耗红心
+I	136	Best Friend	最好的朋友	0	3	生成1个诱饵, 吸引敌人并在5秒后爆炸
+I	137	Remote Detonator	起爆器	0	3	炸弹 +5炸弹；角色的炸弹不再自动爆炸；使用时, 使角色的炸弹同时引爆
+I	138	Stigmata	圣痕	0	1	↑ 红心 +1心之容器；↑ 伤害+0.3； 治疗1红心
+I	139	Mom's Purse	妈妈的钱包	0	1	生成1随机饰品； 角色可以持有2个饰品
+I	140	Bob's Curse	鲍勃的诅咒	0	1	炸弹 +5炸弹； 角色的炸弹会产生毒气； 免疫中毒
+I	141	Pageant Boy	盛装男孩	0	1	硬币 生成7随机硬币
+I	142	Scapular	肩衣	0	1	魂心 当受伤至半心时, 角色获得1魂心；每房间只会发生一次；离开并重进房间可以再次触发；注意： 献血不触发
+I	143	Speed Ball	混合麻药	0	1	↑ 移速+0.3；↑ 弹速+0.2
+I	144	Bum Friend	乞丐朋友	0	1	硬币 捡起附近的硬币；每3-4硬币生成1随机掉落物
+I	145	Guppy's Head	嗝屁猫的头	0	3	生成2-4只蓝苍蝇
+I	146	Prayer Card	祈祷卡	0	3	永恒之心 +1永恒之心
+I	147	Notched Axe	残损铁镐	0	3	使用时, 角色持拿铁镐；持拿时, 允许角色打碎当前房间中接触的石头, 隐藏房入口, 并对敌人造成伤害；攻击时, 降低铁镐的充能；进入新层时, 铁镐完全充能
+I	148	Infestation	害虫横行	0	1	受伤时, 生成2-6只蓝苍蝇
+I	149	Ipecac	吐根酊	140	1	↑ 伤害+40；↓ 射速修正x0.33；↓ 射程x0.8；↓ 弹速-0.2；角色的泪弹呈抛物线射出； 泪弹会爆炸并使击中的敌人中毒
+I	150	Tough Love	严厉的爱	0	1	10%几率发射牙齿, 造成3.2x角色伤害； 幸运9: 100%几率
+I	151	The Mulligan	虫群复击	0	1	泪弹击中敌人时有1/6几率生成1只蓝苍蝇
+I	152	Technology 2	科技II	0	1	↓ 射速修正x0.67；角色右眼泪弹由持续激光取代； 激光每秒造成2x角色伤害
+I	153	Mutant Spider	变异蜘蛛	0	1	↓ 射速修正x0.42；角色同时发射4颗泪弹
+I	154	Chemical Peel	化学剥皮法	0	1	↑ 左眼伤害+2
+I	155	The Peeper	窥眼	0	1	↑ 左眼伤害修正x1.35；在房间中四处漂浮；每秒造成17.1点接触伤害
+I	156	Habit	修女服	0	1	电池 受伤时, 为主动道具回复1格充能
+I	157	Bloody Lust	嗜血	54	1	↑ 受伤时, 伤害增加；每层能叠加6次；效果在当前层持续
+I	158	Crystal Ball	水晶球	0	3	生成1魂心/符文/卡牌； 揭示全图(超级隐藏房除外)；持有时:； 星象房几率+15%； 若有跳过宝箱房则改为100%
+I	159	Spirit of the Night	夜之幽魂	0	1	灵体泪弹；飞行
+I	160	Crack The Sky	撕裂苍穹	0	3	在敌人附近生成5道光柱；在0.8秒内每道光柱造成8x角色伤害+160的伤害
+I	161	Ankh	安卡十字	0	1	死亡时, 以???(小蓝人)重生
+I	162	Celtic Cross	凯尔特十字	50	1	受伤时, 20%几率使角色暂时无敌； 幸运27: 100%几率
+I	163	Ghost Baby	幽灵宝宝	0	1	发射灵体泪弹；泪弹造成3.5点伤害
+I	164	The Candle	蓝蜡烛	0	3	投掷蓝火；造成接触伤害, 阻挡弹幕, 2秒后消失
+I	165	Cat-o-nine-tails	九尾鞭	0	1	↑ 伤害+1；↑ 弹速+0.23
+I	166	D20	二十面骰	49	3	重置房间中的所有掉落物
+I	167	Harlequin Baby	小丑宝宝	0	1	以V字形发射2颗泪弹；泪弹造成4点伤害
+I	168	Epic Fetus	史诗胎儿博士	62	1	发射泪弹改为瞄准十字准星；1.5秒后火箭降落在准星处； 火箭造成20x角色伤害
+I	169	Polyphemus	巨人独眼	0	1	↑ 伤害+4；↑ 伤害修正x2；↓ 射速修正x0.42；泪弹击杀敌人伤害溢出时会穿透敌人前进
+I	170	Daddy Longlegs	长腿蛛父	0	1	每4秒践踏附近敌人；每秒造成40点伤害
+I	171	Spider Butt	蜘蛛屁股	0	3	使敌人减速4秒；所有敌人受到10点伤害；被击杀敌人生成蓝蜘蛛
+I	172	Sacrificial Dagger	献祭匕首	53	1	环绕物；阻挡弹幕；每秒造成112.5点接触伤害
+I	173	Mitre	主教冠	0	1	魂心 红心生成时有33%几率由魂心取代
+I	174	Rainbow Baby	彩虹宝宝	0	1	发射随机泪弹；泪弹造成3-5点伤害
+I	175	Dad's Key	爸爸的钥匙	58	3	打开房间中所有的门, 包括隐藏房超级隐藏房隐藏房, 挑战房和超级撒旦的门
+I	176	Stem Cells	干细胞	0	1	↑ 红心 +1心之容器；↑ 弹速+0.16； 治疗1红心
+I	177	Portable Slot	便携式老虎机	0	3	硬币 花费1硬币, 几率生成1掉落物
+I	178	Holy Water	圣水	0	1	向角色发射方向投掷自身；击中敌人时, 造成7点伤害并破碎；留下的水迹能石化敌人并造成伤害
+I	179	Fate	宿命	113	1	永恒之心 +1永恒之心；飞行
+I	180	The Black Bean	黑豆	0	1	受伤时, 角色放出一连串屁； 屁会留下毒气并偏转弹幕
+I	181	White Pony	小白马	0	3	持有时:； 设置移速至少为1.5；飞行；使用后, 向角色移动方向冲刺, 留下光柱
+I	182	Sacred Heart	圣心	0	1	↑ 红心 +1心之容器；↑ 伤害修正x2.3；↑ 伤害+1；↓ 射速-0.4；↓ 弹速-0.25； 回满血；追踪泪弹
+I	183	Toothpicks	牙签	0	1	↑ 射速+0.7；↑ 弹速+0.16
+I	184	Holy Grail	圣杯	0	1	↑ 红心 +1心之容器； 治疗1红心；飞行
+I	185	Dead Dove	死鸽	0	1	灵体泪弹；飞行
+I	186	Blood Rights	血之权利	56	3	对所有敌人造成40点伤害；注意： 对角色造成1心伤害；在房间中首次使用后, 改为造成半心伤害；红心 优先消耗红心
+I	187	Guppy's Hairball	嗝屁猫的毛球	65	1	移动时会使毛球摇动；毛球击杀敌人时变大；球越大, 造成的伤害越高
+I	188	Abel	亚伯	51	1	与角色移动互为镜像；向角色发射泪弹；泪弹造成3.5点伤害
+I	189	SMB Super Fan	超级食肉男孩死忠粉	63	1	↑ 红心 +1心之容器；↑ 移速+0.2；↑ 射速+0.2；↑ 伤害+0.3；↑ 射程+2.5； 回满血
+I	190	Pyro	烟火盛宴	0	1	炸弹 +99炸弹
+I	191	3 Dollar Bill	3美元纸币	0	1	角色的泪弹每2-3秒获得随机效果
+I	192	Telepathy for Dummies	心灵感应傻瓜式教程	0	3	在当前房间中获得:；↑ 射程+3；追踪泪弹
+I	193	Meat!	生肉！	0	1	↑ 红心 +1心之容器；↑ 伤害+0.3； 治疗1红心
+I	194	Magic 8 Ball	魔力八号球	0	1	↑ 弹速+0.16；卡牌 生成1卡牌； 星象房几率+15%
+I	195	Mom's Coin Purse	妈妈的零钱包	0	1	胶囊 生成4胶囊
+I	196	Squeezy	挤压玩具	0	1	↑ 射速+0.4；魂心 生成2魂心
+I	197	Jesus Juice	耶稣果汁	0	1	↑ 伤害+0.5；↑ 射程+1.5
+I	198	Box	盒子	0	1	每种掉落物生成1个
+I	199	Mom's Key	妈妈的钥匙	0	1	钥匙 +2钥匙；箱子中的掉落物更多
+I	200	Mom's Eyeshadow	妈妈的眼影	0	1	10%几率发射魅惑泪弹； 幸运27: 100%几率
+I	201	Iron Bar	铁块	0	1	↑ 伤害+0.3； 10%几率发射混乱泪弹； 幸运27: 100%几率
+I	202	Midas Touch	弥达斯之触	0	1	接触敌人时使其石化并变成金块；角色根据持有硬币量造成接触伤害；硬币 击杀金敌人会生成硬币；角色生成的大便为金大便的几率更高
+I	203	Humbling Bundle	慈善捆绑包	0	1	掉落物有50%几率成对出现
+I	204	Fanny Pack	挎包	0	1	受伤时, 50%几率生成1随机掉落物
+I	205	Sharp Plug	锋利插头	0	1	电池 使用未完全充能的主动道具时, 以半心充能1格；红心 优先消耗红心
+I	206	Guillotine	断头台	107	1	↑ 射速+0.5；↑ 伤害+1；角色的头变成环绕物, 不会承受受伤, 每秒造成56点接触伤害
+I	207	Ball of Bandages	绷带球	0	1	1级: 环绕物； 2级: 发射魅惑泪弹的环绕物； 3级: 绷带女孩； 4级: 超级绷带女孩
+I	208	Champion Belt	冠军腰带	0	1	↑ 伤害+1；精英敌人几率从5%增至20%；不增加精英头目的几率
+I	209	Butt Bombs	屁股炸弹	0	1	炸弹 +5炸弹； 爆炸会使房间中所有敌人混乱并造成10点伤害
+I	210	Gnawed Leaf	狸猫树叶	0	1	完全不行动1秒后, 角色无敌
+I	211	Spiderbaby	蜘蛛宝宝	0	1	受伤时, 生成3-5只蓝蜘蛛
+I	212	Guppy's Collar	嗝屁猫的项圈	0	1	死亡时, 50%几率以半心重生
+I	213	Lost Contact	丢失的隐形眼镜	0	1	↓ 弹速-0.15；角色的泪弹能摧毁敌人的弹幕
+I	214	Anemic	贫血	0	1	↑ 射程+1.5； 受伤时, 在房间中留下血迹；血迹每秒造成6点伤害
+I	215	Goat Head	山羊头	0	1	100%恶魔房/天使房几率
+I	216	Ceremonial Robes	仪式法袍	0	1	↑ 伤害+1；黑心 +3黑心
+I	217	Mom's Wig	妈妈的假发	0	1	治疗1红心；发射泪弹时, 5%几率生成1只蓝蜘蛛； 幸运10: 100%几率
+I	218	Placenta	胎盘	0	1	↑ 红心 +1心之容器； 治疗1红心； 每分钟50%几率治疗半红心
+I	219	Old Bandage	旧绷带	0	1	↑ 空心容器 +1空心之容器；红心 受伤时, 20%几率生成1红心
+I	220	Sad Bombs	悲伤炸弹	0	1	炸弹 +5炸弹；角色的炸弹爆炸时环形发射10颗泪弹
+I	221	Rubber Cement	橡胶胶水	150	1	角色的泪弹会在敌人和障碍物上反弹
+I	222	Anti-Gravity	反重力	0	1	↑ 射速+1；按住发射键会使泪弹悬空；松开后, 所有泪弹会向发射方向继续前进
+I	223	Pyromaniac	纵火狂	0	1	炸弹 +5炸弹；免疫爆炸和火焰； 受爆炸击中时治疗半红心
+I	224	Cricket's Body	柯吉猫的身体	0	1	↑ 射速+0.5；↓ 射程修正x0.8；泪弹击中后会分裂为4颗；分裂的泪弹造成的伤害减半
+I	225	Gimpy	兽性面具	0	1	魂心 受伤时, 8%几率生成1魂心； 每级幸运+2%几率；半颗红心 敌人死亡时几率掉落1半红心
+I	226	Black Lotus	黑莲花	0	1	↑ 红心 +1心之容器； 治疗1红心；魂心 +1魂心；黑心 +1黑心
+I	227	Piggy Bank	小猪存钱罐	0	1	硬币 +3硬币；受伤时, 生成1-2硬币
+I	228	Mom's Perfume	妈妈的香水	0	1	↑ 射速+0.5； 15%几率发射恐惧泪弹
+I	229	Monstro's Lung	萌死戳的肺	0	1	↓ 射速修正x0.23； 泪弹可蓄力并在松开时散射
+I	230	Abaddon	亚巴顿	128	1	↑ 移速+0.2；↑ 伤害+1.5；↓ 黑心 将所有心之容器转换为黑心；黑心 +2黑心； 15%几率发射恐惧泪弹
+I	231	Ball of Tar	焦油球	0	1	10%几率发射减速泪弹； 幸运18: 100%几率； 角色会留下减速水迹
+I	232	Stop Watch	怀表	138	1	↑ 移速+0.3； 使房间中的所有敌人的攻击和移速降至80%
+I	233	Tiny Planet	小小星球	0	1	↑ 射程+7；灵体泪弹；角色的泪弹环绕在角色周围
+I	234	Infestation 2	害虫横行II	0	1	击杀敌人时, 生成1只蓝蜘蛛
+I	236	E. Coli	大肠杆菌	0	1	接触敌人时, 使其变成大便
+I	237	Death's Touch	死神之触	103	1	↑ 伤害+1.5；↑ 泪弹尺寸x2；↓ 射速-0.3；穿刺泪弹
+I	238	Key Piece #1	钥匙碎片1	0	1	注意： 集齐两个钥匙碎片可开启金色大门； 天使房几率+25%； 永恒之心几率+2%
+I	239	Key Piece #2	钥匙碎片2	0	1	注意： 集齐两个钥匙碎片可开启金色大门； 天使房几率+25%； 永恒之心几率+2%
+I	240	Experimental Treatment	实验性疗法	141	1	↑ 随机提升4项属性；↓ 随机降低2项属性
+I	241	Contract From Below	地狱契约	0	1	所有房间清理奖励翻倍；33%几率房间清理奖励消失
+I	242	Infamy	耻辱假面	0	1	50%几率阻挡弹幕
+I	243	Trinity Shield	三位一体盾	0	1	阻挡角色发射方向的敌人弹幕
+I	244	Tech.5	科技0.5	0	1	时不时发射激光
+I	245	20/20	完美视力	0	1	↓ 伤害修正x0.8；角色同时发射2颗泪弹
+I	246	Blue Map	蓝地图	134	1	隐藏房 在地图上揭示隐藏房
+I	247	BFFS!	好朋友一辈子！	0	1	跟班造成的伤害翻倍
+I	248	Hive Mind	虫群之心	0	1	蓝蜘蛛/蓝苍蝇造成的伤害翻倍；蜘蛛/苍蝇类跟班变得更强
+I	249	There's Options	额外选择	135	1	允许角色击败头目后从2个道具中选择
+I	250	Bogo Bombs	炸弹买一送一	0	1	炸弹 所有炸弹掉落物变成一对炸弹
+I	251	Starter Deck	新手牌组	0	1	卡牌 拾起时, 生成1卡牌；角色能携带2卡牌；将所有胶囊变成卡牌
+I	252	Little Baggy	小药袋	146	1	胶囊 拾起时, 生成1胶囊；角色能携带2胶囊；将所有卡牌变成胶囊
+I	253	Magic Scab	魔法血痂	0	1	↑ 红心 +1心之容器；↑ 幸运+1； 治疗1红心
+I	254	Blood Clot	血块	0	1	↑ 左眼伤害+1；↑ 左眼射程+2.75
+I	255	Screw	螺丝	0	1	↑ 射速+0.5；↑ 弹速+0.2
+I	256	Hot Bombs	炙热炸弹	0	1	炸弹 +5炸弹； 角色的炸弹造成接触伤害； 角色的炸弹爆炸时会留下火焰； 免疫火焰(弹幕除外)
+I	257	Fire Mind	火焰意志	0	1	角色的泪弹可点燃敌人；击中敌人时, 泪弹有10%几率爆炸； 幸运13: 100%几率；注意： 爆炸也会伤到角色
+I	258	Missing No.	编号丢失	105	1	拾起时和每次进入新层时, 重置角色属性和持有道具
+I	259	Dark Matter	暗物质	0	1	↑ 伤害+1； 33%几率发射恐惧泪弹； 幸运20: 100%几率
+I	260	Black Candle	黑蜡烛	136	1	免疫诅咒；黑心 +1黑心； 恶魔房/天使房几率+15%
+I	261	Proptosis	眼球突出	0	1	↑ 伤害+0.5；↓ 泪弹前进越远伤害越低；泪弹在最近时近距离造成3x伤害, 0.8秒后无伤害
+I	262	Missing Page 2	遗失的书页2	0	1	黑心 +1黑心；受伤至1心时, 对房间中所有敌人造成伤害；死灵之书 黑心和类似死灵之书的效果造成的伤害翻倍
+I	263	Clear Rune	透明符文	0	3	符文 拾起时, 生成1符文；符文 触发角色持有的符文/魂石的效果
+I	264	Smart Fly	智能苍蝇	0	1	环绕物；每秒造成6.5点接触伤害；角色受伤前, 阻挡弹幕；角色受伤后, 追击附近敌人
+I	265	Dry Baby	枯骨宝宝	0	1	当被敌人弹幕击中时, 10%几率对房间中所有敌人造成40点伤害
+I	266	Juicy Sack	粘液卵囊	0	1	留下减速水迹；清理房间后, 生成1-2只蓝蜘蛛
+I	267	Robo-Baby 2.0	机器宝宝2.0	102	1	发射激光；激光造成3.5点伤害；向角色发射方向移动
+I	268	Rotten Baby	腐烂宝宝	0	1	角色发射时, 生成蓝苍蝇
+I	269	Headless Baby	无头宝宝	0	1	留下每秒造成6点伤害的水迹
+I	270	Leech	水蛭	0	1	追击敌人； 击杀敌人时为角色治疗半红心；每秒造成3.2点接触伤害
+I	271	Mystery Sack	神秘的袋子	124	1	每5-6个房间生成1随机掉落物
+I	272	BBF	大美蝇	0	1	友好的爆炸苍蝇；爆炸造成100点伤害；注意： 爆炸也会伤到角色
+I	273	Bob's Brain	鲍勃的脑浆子	0	1	向角色发射方向冲刺；接触到敌人时爆炸； 爆炸造成100点伤害并使敌人中毒；注意： 爆炸也会伤到角色
+I	274	Best Bud	生死之交	0	1	受伤时, 在房间中生成1个中范围环绕物；环绕物每秒造成150点接触伤害
+I	275	Lil' Brimstone	硫磺火宝宝	0	1	蓄力并发射硫磺火硫磺火激光；激光在0.63秒内造成24点伤害
+I	276	Isaac's Heart	以撒的心脏	129	1	角色无敌；生成跟随角色的心脏；角色发射时心脏蓄力, 停止发射时释放散射泪弹；注意： 心脏受伤时, 角色也会受伤
+I	277	Lil' Haunt	恶灵宝宝	0	1	追击并使敌人恐惧；每秒造成4点接触伤害
+I	278	Dark Bum	黑暗乞丐	0	1	红心 捡起附近的红心；每捡起1.5红心, 生成1黑心/符文/卡牌/胶囊/蜘蛛
+I	279	Big Fan	大粉丝	0	1	较大的环绕物；每秒造成30点接触伤害
+I	280	Sissy Long Legs	长腿蛛妹妹	0	1	在有敌人的房间中随机生成蓝蜘蛛, 最多5只； 魅惑接触的敌人
+I	281	Punching Bag	受气包	0	1	诱饵跟班；敌人有时会以他而不是角色作为目标
+I	282	How To Jump	跳跃教程	0	3	允许角色跳过间隙和障碍物
+I	283	D100	一百面骰	133	3	复制房间中的1掉落物；重置角色的移速, 射速, 伤害, 射程和被动道具；重置房间中的所有底座道具, 掉落物和石头；重新开始当前房间, 重生所有敌人并降级
+I	284	D4	四面骰	148	3	重置所有角色持有的被动道具
+I	285	D10	十面骰	0	3	使房间中所有敌人降级；例如, 所有红苍蝇变成黑苍蝇
+I	286	Blank Card	空白卡牌	121	3	触发角色持有的卡牌的效果
+I	287	Book of Secrets	秘密之书	122	3	高亮当前房间中的暗门石头与标记石头； 在本层获得以下三种效果之一:；藏宝图 藏宝图；指南针 指南针 ；蓝地图 蓝地图；只获得尚未激活的效果；如果三者都已拥有, 获得X光透视效果
+I	288	Box of Spiders	蜘蛛盒	0	3	生成4-8只蓝蜘蛛
+I	289	Red Candle	红蜡烛	137	3	投掷红火；火焰可造成接触伤害, 阻挡弹幕, 在造成或阻挡4次伤害后或10秒后消失
+I	290	The Jar	罐子	0	3	红心 满血时, 最多将4红心存入罐中；使用时, 所存红心全部掉在地上
+I	291	Flush!	冲水！	0	3	使非头目敌人变成大便；立即击杀便便类敌人和头目；熄灭火堆并将房间充满水；将岩浆坑变为可行走的地面
+I	292	The Satanic Bible	撒但圣经	126	3	黑心 +1黑心；恶魔房 在头目战斗前使用, 头目房道具会变成恶魔交易；购买恶魔交易与在恶魔房后果相同；不影响虚空层的底座道具
+I	293	Head of Krampus	坎卜斯的头	143	3	硫磺火 在四个方向上发射硫磺火激光；每道激光在1.33秒内造成200点伤害
+I	294	Butter Bean	棉豆	145	3	击退附近的敌人和弹幕；将敌人击退到障碍物上会造成10点伤害
+I	295	Magic Fingers	魔术手指	0	3	对房间中所有敌人造成2x角色伤害+10的伤害；硬币 花费1硬币
+I	296	Converter	转换器	0	3	红心 将1魂心/黑心转换为1心之容器
+I	297	Pandora's Box	潘多拉魔盒	119	3	根据所在层生成奖励:；1章1: 2魂心; 1章2: 2炸弹+2钥匙；2章1: 1首领房道具; 2章2: 2章1+2魂心；3章1: 4魂心; 3章2: 20硬币；4章1: 2首领房道具; 4章2: 圣经圣经；???/虚空: 无；阴间: 1恶魔房道具+1黑心; 教堂: 1天使房道具+1永恒之心；暗室: 解锁搬家盒搬家盒; 玩具箱: 1硬币；家: 红钥匙红钥匙
+I	298	Unicorn Stump	独角兽的残角	0	3	在6秒内获得:；↑ 移速+0.28；无敌；角色无法发射(也没有接触伤害)
+I	299	Taurus	金牛座	0	1	↓ 移速-0.3；↑ 在有敌人的房间中, 移速缓慢增加；移速达到2时, 角色无敌并造成接触伤害, 持续5秒；随后, 在当前房间中失去金牛座移速加成
+I	300	Aries	白羊座	0	1	↑ 移速+0.25；移速大于0.85时, 角色免疫接触伤害, 并对敌人造成25点接触伤害
+I	301	Cancer	巨蟹座	0	1	魂心 +3魂心；受伤后, 在当前房间中后续所受伤害降低为半心
+I	302	Leo	狮子座	0	1	体型变大；粉碎接触的石头
+I	303	Virgo	室女座	0	1	受伤时, 几率获得10秒无敌； 幸运10: 100%几率；将负面胶囊变成正面的
+I	304	Libra	天秤座	0	1	+6硬币, 炸弹, 钥匙；平衡角色属性；后续的属性变化会分散到各个属性
+I	305	Scorpio	天蝎座	0	1	有毒泪弹
+I	306	Sagittarius	人马座	0	1	↑ 移速+0.2；穿刺泪弹
+I	307	Capricorn	摩羯座	0	1	↑ 红心 +1心之容器；↑ 移速+0.1；↑ 射速+0.5；↑ 伤害+0.5；↑ 射程+0.75；+1硬币, 炸弹, 钥匙； 治疗1红心
+I	308	Aquarius	宝瓶座	0	1	角色留下水迹； 水迹每秒造成0.66x角色伤害, 并继承角色的泪弹效果
+I	309	Pisces	双鱼座	0	1	↑ 射速+0.5；↑ 泪弹尺寸+0.12；提高泪弹击退力
+I	310	Eve's Mascara	夏娃的睫毛膏	112	1	↑ 伤害修正x2；↓ 射速修正x0.66；↓ 弹速-0.5
+I	311	Judas' Shadow	犹大的影子	108	1	死亡时, 以伤害修正x2的犹大之影重生
+I	312	Maggy's Bow	抹大拉的蝴蝶结	109	1	↑ 红心 +1心之容器；所有红心治疗量翻倍
+I	313	Holy Mantle	神圣屏障	0	1	阻挡每个房间第一次受到的伤害
+I	314	Thunder Thighs	霹雳大腿	0	1	↑ 红心 +1心之容器；↓ 移速-0.4； 治疗1红心；角色摧毁接触的石头
+I	315	Strange Attractor	怪异磁铁	0	1	角色的泪弹吸引敌人, 掉落物和饰品；泪弹落地时效果吸引更强
+I	316	Cursed Eye	诅咒之眼	0	1	蓄力发射5颗泪弹；注意： 蓄力未满时受伤会将角色传送至随机房间
+I	317	Mysterious Liquid	神秘液体	0	1	角色的泪弹会留下水迹；水迹每秒造成30点伤害
+I	318	Gemini	双子座	0	1	近战跟班；每秒造成6点接触伤害
+I	319	Cain's Other Eye	该隐的另一只眼	110	1	随机方向发射与角色相同效果的泪弹； 造成0.75x角色伤害
+I	320	???'s Only Friend	???唯一的朋友	114	1	可控制的苍蝇；造成每秒15点接触伤害
+I	321	Samson's Chains	参孙的脚镣	115	1	可拖动的球, 能够摧毁石头；每秒造成10.7点接触伤害
+I	322	Mongo Baby	蒙戈宝宝	0	1	复制其他跟班的泪弹效果；造成2x所复制跟班的伤害；若没有跟班, 则发射普通的3.5伤害泪弹
+I	323	Isaac's Tears	以撒的泪盆	106	3	向8个方向发射泪弹；泪弹复制角色泪弹的效果, 外加5点伤害；发射泪弹时充能
+I	324	Undefined	未定义	125	3	传送至宝箱房/隐藏房/超级隐藏房/错误房
+I	325	Scissors	剪刀	30	3	当前房间中将角色的头变为不动的跟班；独立控制角色身体, 向发射方向抛射泪弹
+I	326	Breath of Life	生命之息	0	3	按住使用键时消耗充能条；充能条为空时角色暂时无敌；无敌时, 角色接触到敌人会召唤光柱；如果阻挡伤害时机完美, 则发射4向圣光并获得短暂护盾；注意： 按住过久会对角色造成伤害
+I	327	The Polaroid	全家福	57	1	若不多于半红心时受伤, 则获得5秒无敌
+I	328	The Negative	底片	78	1	↑ 伤害+1；若不多于半红心时受伤, 则对房间中所有敌人造成伤害
+I	329	The Ludovico Technique	鲁多维科科技	0	1	角色的泪弹由1颗巨大的可控泪弹取代
+I	330	Soy Milk	豆奶	0	1	↑ 射速修正x5.5；↓ 伤害修正x0.2；↓ 泪弹尺寸-0.3；大幅降低击退力
+I	331	Godhead	神性	156	1	↑ 伤害+0.5；↓ 射速-0.3；↓ 弹速-0.3；追踪泪弹； 泪弹具有光环, 每秒造成60点伤害
+I	332	Lazarus' Rags	拉撒路的绷带	116	1	死亡时, 以'复活的拉撒路'重生
+I	333	The Mind	思想	130	1	获得完整的地图效果
+I	334	The Body	肉体	131	1	↑ 红心 +3心之容器
+I	335	The Soul	灵魂	132	1	魂心 +2魂心；获得排斥敌人和弹幕的光环
+I	336	Dead Onion	烂洋葱	0	1	↑ 泪弹尺寸+0.22；↓ 射程-1.5；↓ 弹速-0.4；穿刺+灵体泪弹
+I	337	Broken Watch	损坏的怀表	0	1	每4个房间减速一次；13%几率由加速取代
+I	338	Boomerang	回旋镖	0	3	可投掷的回旋镖；使敌人石化并造成2x角色伤害；可带回物品
+I	339	Safety Pin	安全别针	0	1	↑ +2.5射程；↑ +0.16弹速；黑心 +1黑心
+I	340	Caffeine Pill	咖啡因片	0	1	↑ 移速+0.3；↑ 体型变小；胶囊 生成1随机胶囊
+I	341	Torn Photo	撕碎的照片	0	1	↑ 射速+0.7；↑ 弹速+0.16
+I	342	Blue Cap	蓝盖蘑菇	0	1	↑ 红心 +1心之容器；↑ 射速+0.7；↓ 弹速-0.16； 治疗1红心
+I	343	Latch Key	弹簧锁钥匙	0	1	↑ 幸运+1；魂心 +1魂心；钥匙 生成2钥匙
+I	344	Match Book	火柴盒	0	1	黑心 +1黑心；炸弹 生成3炸弹； 生成火柴棍
+I	345	Synthoil	合成油脂	0	1	↑ 伤害+1；↑ 射程+2.5
+I	346	A Snack	零食	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	347	Diplopia	复视	0	3	复制房间中所有底座道具和掉落物
+I	348	Placebo	安慰剂	0	3	胶囊 触发角色持有胶囊的效果
+I	349	Wooden Nickel	木制镍币	244	3	硬币 59%几率生成1随机硬币
+I	350	Toxic Shock	毒性休克	0	1	进入房间时, 使所有敌人中毒；被毒死的敌人留下水迹；水迹每秒造成30点伤害
+I	351	Mega Bean	超级豆子	0	3	使房间中所有敌人石化并造成100点伤害； 造成5点伤害并使附近敌人中毒；向角色移动方向发出岩石波；岩石波可打开隐藏房和粉碎岩石
+I	352	Glass Cannon	玻璃大炮	0	3	发射1颗巨大的穿刺灵体泪弹, 造成10x角色伤害；注意： 持有时受伤:；↓ 额外受到2心伤害；↓ 大炮破碎持续数个房间；↑ 在当前房间中射程+1.5, 并留下血迹；额外伤害不会击杀以撒；自伤不会触发该效果
+I	353	Bomber Boy	炸弹人	0	1	炸弹 +5炸弹；炸弹十字爆炸
+I	354	Crack Jacks	琥珀爆米花	0	1	↑ 红心 +1心之容器； 治疗1红心； 生成1饰品
+I	355	Mom's Pearls	妈妈的珍珠项链	0	1	↑ 射程+2.5；↑ 幸运+1；魂心 +1魂心
+I	356	Car Battery	车载电池	0	1	电池 使用主动道具时触发效果两次
+I	357	Box of Friends	朋友盒	203	3	在当前房间复制所有跟班；恶魔宝宝 若没有跟班, 则在当前房间获得1个恶魔宝宝
+I	358	The Wiz	蠢巫帽	0	1	同时对角发射2颗泪弹
+I	359	8 Inch Nails	八寸钉	0	1	↑ 伤害+1.5；提高击退力
+I	360	Incubus	淫魔	190	1	发射泪弹, 效果和属性与角色一致； 造成0.75x角色伤害
+I	361	Fate's Reward	宿命的报答	183	1	发射泪弹, 效果和属性与角色一致；射速是其他跟班的一半
+I	362	Lil Chest	小箱子	192	1	清理房间后, 33%几率生成1随机掉落物
+I	363	Sworn Protector	宣誓守护者	189	1	环绕物；每秒造成105点接触伤害；吸引并阻挡弹幕；在1个房间中阻挡10颗弹幕时, 生成1永恒之心
+I	364	Friend Zone	浅交朋友	0	1	中范围苍蝇环绕物；每秒造成45点接触伤害
+I	365	Lost Fly	迷路苍蝇	0	1	沿着房间中的墙/障碍物行进；每秒造成30点接触伤害；吸引附近敌人的仇恨
+I	366	Scatter Bombs	分裂炸弹	0	1	炸弹 +5炸弹；角色的炸弹会炸成4-5个小炸弹
+I	367	Sticky Bombs	粘性炸弹	0	1	炸弹 +5炸弹； 角色的炸弹会粘在敌人身上并留下减速水迹；用炸弹击杀敌人会生成蓝蜘蛛
+I	368	Epiphora	溢泪症	0	1	↑ 持续向单方向发射会逐渐提高射速, 最多为原来的2x
+I	369	Continuum	连续统	0	1	↑ 射程+3；灵体泪弹；泪弹会过屏幕, 从另一边回来
+I	370	Mr. Dolly	玩偶先生	0	1	↑ +0.7射速；↑ +2.5射程；随机心 拾起时生成3随机心
+I	371	Curse of the Tower	塔之诅咒	0	1	注意： 受伤时, 生成6个即爆炸弹；该炸弹继承角色的炸弹效果
+I	372	Charged Baby	充电宝宝	0	1	在未清理的房间中, 每30秒产生以下效果之一:；电池 生成1电池(每房间最多2次)；电池 为主动道具充能1格(每房间最多2次)；将房间中所有敌人石化
+I	373	Dead Eye	死亡之眼	0	1	↑ 每次成功击中敌人伤害+25%(最高+100%)；未击中时, 几率重置修正
+I	374	Holy Light	圣光	0	1	10%几率发射圣光泪弹, 击中时会产生光柱； 幸运9: 50%几率； 光柱造成3x角色伤害
+I	375	Host Hat	寄居骷髅帽	0	1	免疫爆炸和掉落弹幕；25%几率反弹敌人弹幕
+I	376	Restock	补货	0	1	商店物品购买后会立刻补货；每次补货价格都会提高
+I	377	Bursting Sack	爆裂虫卵	0	1	蜘蛛类敌人不再以角色为目标, 也不对角色造成接触伤害
+I	378	Number two	大号	0	1	持续发射3秒后, 生成1大便炸弹
+I	379	Pupula Duplex	双瞳	0	1	↑ 泪弹尺寸x2；灵体泪弹
+I	380	Pay To Play	充钱游戏	268	1	硬币 +5硬币；硬币 钥匙方块, 门和箱子必须用硬币打开而不是钥匙
+I	381	Eden's Blessing	伊甸的祝福	188	1	↑ 射速+0.7；下一局开始时, 获得1随机道具
+I	382	Friendly Ball	友好球	0	3	可以扔向敌人将其捕捉；下一次使用则会生成相同的友好敌人；靠近捕捉后的球会立即将道具充能
+I	383	Tear Detonator	眼泪引爆器	0	3	引爆屏幕中的泪弹, 每颗泪弹分裂为6颗并以环状散开
+I	384	Lil Gurdy	肉山宝宝	0	1	弹出并在房间中反弹, 速度基于蓄力时间；根据蓄力时间, 每次击中造成5-20点接触伤害
+I	385	Bumbo	乞丐宝	0	1	硬币 捡起附近的硬币；捡起7, 13, 25硬币时升级；2级: 清理房间后, 几率生成掉落物或道具；3级: 发射泪弹, 击中时几率生成硬币；4级: 追击敌人, 每秒造成37.5点接触伤害；4级: 继续捡硬币, 能生成掉落物或道具
+I	386	D12	D12	181	3	将障碍物重置为其他随机类型的障碍物(大便/罐子/TNT/红大便/石头等)；小几率重置为按钮/击杀按钮/暗门/活板门
+I	387	Censer	香炉	193	1	产生大片光环, 能够使其中的敌人和弹幕减速
+I	388	Key Bum	钥匙乞丐	200	1	钥匙 捡起附近的钥匙；宝箱 生成随机宝箱作为回报
+I	389	Rune Bag	符文袋	218	1	符文 每7-8个房间生成1随机符文/魂石
+I	390	Seraphim	撒拉弗	0	1	发射圣心泪弹；泪弹造成10点伤害
+I	391	Betrayal	背叛	182	1	敌人弹幕会击中其他敌人, 并引起内讧
+I	392	Zodiac	黄道十二宫	202	1	每层获得1个随机星座道具效果
+I	393	Serpent's Kiss	蛇蝎之吻	220	1	15%几率发射有毒泪弹； 使接触的敌人中毒；黑心 因接触而中毒的敌人死亡时, 20%几率掉落黑心
+I	394	Marked	十字准星	0	1	↑ 射速+0.7；↑ 射程+3；角色自动向地上的可控红色标记发射泪弹；跟班也向标记发射；按掉落键(使用键)停止发射并重置标记位置
+I	395	Tech X	科技X	0	1	角色的泪弹由可蓄力的激光环取代；激光环尺寸和伤害随蓄力时间增加, 最多增加1x
+I	396	Ventricle Razor	心室手术刀	0	3	创造最多2个传送门；可以在不同房间放置
+I	397	Tractor Beam	牵引光束	0	1	↑ 射速+1；↑ 射程+2.5；↑ 弹速+0.16；角色的泪弹受角色面前的光束指引
+I	398	God's Flesh	神体蘑菇	0	1	20%几率发射使敌人缩小的泪弹；缩小的敌人可以被踩死
+I	399	Maw of the Void	虚空之喉	186	1	持续发射泪弹2.35秒后, 松开发射键会产生黑硫磺火圈；黑圈在2秒内造成30x角色伤害
+I	400	Spear of Destiny	命运之矛	0	1	在角色面前生成一根矛； 每秒造成约8.57x角色伤害, 几率使接触到的敌人恐惧
+I	401	Explosivo	爆炸物	0	1	25%几率发射粘性泪弹；粘住的泪弹在几秒后变大并爆炸, 造成1x角色伤害+60的伤害
+I	402	Chaos	混沌	0	1	底座道具会从随机道具池产生；生成1-6随机掉落物
+I	403	Spider Mod	蜘蛛模组	0	1	显示泪弹伤害和所有敌人的血条；接触敌人时, 施加随机状态效果；清理房间后, 几率生成蓝蜘蛛/小电池
+I	404	Farting Baby	放屁宝宝	0	1	阻挡弹幕；受击时, 10%几率放屁, 效果为魅惑/中毒/击退三种其一；屁造成5-6点伤害
+I	405	GB Bug	恶性漏洞	201	1	可投掷(双击发射键)；重置其接触到的敌人和掉落物
+I	406	D8	八面骰	231	3	角色的伤害, 射速, 射程, 移速属性的修正x0.5-x2；修正在每次使用后重置
+I	407	Purity	纯洁	180	1	↑ 根据光环颜色对角色属性进行增强；受伤时, 移除光环, 在下个房间获得新的光环；黄色 = ↑ 移速+0.5；蓝色 = ↑ 射速+2；红色 = ↑ 伤害+4；橙色 = ↑ 射程+3
+I	408	Athame	祭祀之刃	184	1	25%几率在被击杀敌人周围生成黑色硫磺火圈；黑圈2秒内造成30x角色伤害； 每级幸运+2.5%几率
+I	409	Empty Vessel	空容器	187	1	黑心 +2黑心；空心容器 角色没有红心时:；获得飞行；在有敌人的房间中, 每40秒产生1个持续10秒的护盾
+I	410	Evil Eye	邪恶之眼	194	1	3.33%几率发射眼睛； 幸运20: 10%几率；眼睛缓慢移动并发射与角色方向一致的泪弹
+I	411	Lusty Blood	血嗜	198	1	↑ 击杀敌人时, 在当前房间中伤害+0.5；最多击杀10个敌人伤害+5
+I	412	Cambion Conception	恶魔受胎	219	1	受伤15次, 30次, 60次, 90次时, 永久获得1个恶魔跟班；最多产生4个跟班
+I	413	Immaculate Conception	圣灵受胎	222	1	每拾起15次心, 永久获得1个天使跟班并生成1魂心；最多产生5个跟班
+I	414	More Options	更多选择	0	1	宝箱房 允许宝箱房道具二选一
+I	415	Crown of Light	光明之冠	0	1	魂心 +2魂心；若角色无不满的心之容器:；↑ 伤害修正x2；↓ 弹速-0.3；受伤后, 在当前房间中效果消失
+I	416	Deep Pockets	深口袋	238	1	硬币 若清理房间没有奖励, 则生成1-3硬币；硬币 提高硬币上限至999
+I	417	Succubus	魅魔	221	1	在房间中漂浮的跟班, 产生伤害光环, 每秒造成7.5-10点伤害；↑ 站在光环中伤害修正x1.5
+I	418	Fruit Cake	水果蛋糕	0	1	每颗泪弹都有不同效果
+I	419	Teleport 2.0	传送2.0	0	3	传送至未探索的随机房间；等级: 房间>首领房>超级隐藏房>商店>宝箱房>献祭房> >图书馆>诅咒房>>>以撒的房间> >宝箱房>星象房>隐藏房>恶魔房天使房>
+I	420	Black Powder	黑色粉末	0	1	在地上走1个圈会产生五角星符号, 4秒内造成130点接触伤害
+I	421	Kidney Bean	腰豆	0	3	魅惑近距离的所有敌人
+I	422	Glowing Hour Glass	发光沙漏	0	3	将角色带回上个房间, 回退所有使用时房间的行动；每层仅可使用三次；沙漏 用尽次数后与沙漏作用一致, 即使敌人减速8秒
+I	423	Circle of Protection	保护之环	0	1	角色周围产生1个大光环, 每秒造成1x角色伤害；几率反弹敌人弹幕
+I	424	Sack Head	福袋头	0	1	掉落物有33%几率由福袋取代；生成1福袋
+I	425	Night Light	小夜灯	0	1	在角色面前生成锥形光, 使其中的敌人和弹幕减速；移除当前层黑暗诅咒
+I	426	Obsessed Fan	狂热粉丝	0	1	模仿角色移动, 有0.66秒延迟；每秒造成30点接触伤害
+I	427	Mine Crafter	工矿炸药包	0	3	生成1个可推的TNT桶；在相同房间中第二次使用时, 远程引爆之前生成的桶
+I	428	PJs	睡衣	0	1	回满血；魂心 +4魂心
+I	429	Head of the Keeper	店主的头	0	1	硬币 敌人被泪弹中时, 5%几率掉落1硬币
+I	430	Papa Fly	狙击蝇老爹	0	1	模仿角色移动, 有0.66秒延迟；向附近敌人发射泪弹, 造成1x角色伤害
+I	431	Multidimensional Baby	多维宝宝	0	1	模仿角色移动, 有0.66秒延迟；经过它的泪弹会分成2个并有射程+弹速加成
+I	432	Glitter Bombs	闪光炸弹	0	1	炸弹 +5炸弹；角色的炸弹爆炸时, 63%几率生成1随机掉落物, 15%几率魅惑炸到的敌人；每次生成掉落物后, 本层上述生成几率-1%
+I	433	My Shadow	我的影子	195	1	紧跟着角色的影子； 当敌人接触影子时, 在当前房间中生成1个友好的黑蛆； 黑蛆每秒造成8.7点伤害
+I	434	Jar of Flies	苍蝇罐	0	3	击杀敌人时, 在罐子里加入1只蓝苍蝇, 最多20只；使用时, 释放所有苍蝇
+I	435	Lil Loki	洛基宝宝	0	1	十字发射泪弹；泪弹造成3.5点伤害
+I	436	Milk!	牛奶！	0	1	阻挡弹幕； 受击10次后, 破裂并在本层获得射速提升
+I	437	D7	七面骰	0	3	重新开始房间并重生所有敌人；能够从同一房间获得多次清理房间奖励
+I	438	Binky	奶嘴	0	1	↑ 射速+0.75；魂心 +1魂心；↑ 体型变小
+I	439	Mom's Box	妈妈的盒子	0	3	生成1随机饰品；持有时:；↑ 幸运+1； 饰品效果翻倍
+I	440	Kidney Stone	肾结石	232	1	角色约每25秒停止发射并蓄力, 释放散射泪弹和1颗肾结石
+I	441	Mega Blast	超级喷射	0	3	发射超级撒但激光15秒；激光在房间和层之间持续存在
+I	442	Dark Prince's Crown	黑王子之冠	290	1	红心为1时:；↑ 射速+2；↑ 射程+1.5；↑ 弹速+0.2
+I	443	Apple!	苹果！	0	1	↑ 射速+0.3； 6.66%几率发射刀片, 造成4x角色伤害； 幸运14: 100%几率
+I	444	Lead Pencil	铅笔	0	1	角色每发射15颗泪弹, 抛射大量泪弹
+I	445	Dog Tooth	狗牙	0	1	↑ 移速+0.1；↑ 伤害+0.3；隐藏房 在隐藏房/超级隐藏房相邻房间时会有一声狼嚎； 进入石头下有暗门的房间时会有一声吠叫
+I	446	Dead Tooth	烂牙	0	1	发射泪弹时, 角色周围会有使敌人中毒的绿环
+I	447	Linger Bean	流连豆	0	1	每连续发射4秒时, 生成一朵便便云；10秒内尺寸不断变大；尺寸越大伤害越低；可通过射击便便云使其移动
+I	448	Shard of Glass	玻璃碎片	0	1	受伤时:；红心 25%几率生成1红心； 角色流血, 向角色发射方向喷泪弹；流血每20秒造成半红心伤害；治疗红心, 红心用尽或下一次受伤致死时, 流血停止
+I	449	Metal Plate	金属板	0	1	魂心 +1魂心； 使敌人的弹幕有25%几率反弹为混乱泪弹
+I	450	Eye of Greed	贪婪的眼睛	308	1	每发射20颗泪弹, 发射1颗的硬币泪弹, 造成1.5x角色伤害+10的伤害；被硬币泪弹击中的敌人会变为金块；硬币 击杀金敌人掉落1-4硬币；注意： 发射硬币泪弹消耗1硬币
+I	451	Tarot Cloth	塔罗牌桌布	0	1	卡牌 生成1卡牌；卡牌 使用的卡牌效果翻倍或增强
+I	452	Varicose Veins	静脉曲张	0	1	受伤时:；围着角色发射10颗高伤害泪弹； 泪弹造成1x角色伤害+25的伤害；贫血 20%几率获得贫血效果
+I	453	Compound Fracture	复杂性骨折	291	1	↑ 射程+1.5；泪弹击中时碎成1-3个小骨片
+I	454	Polydactyly	多指畸形	0	1	生成1符文/卡牌/胶囊；允许角色携带2卡牌/符文/胶囊
+I	455	Dad's Lost Coin	爸爸丢失的硬币	307	1	↑ 射程+2.5； 生成1幸运硬币
+I	456	Midnight Snack	夜宵	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	457	Cone Head	蛋头	0	1	魂心 +1魂心；20%几率阻挡伤害
+I	458	Belly Button	肚脐	0	1	生成1随机饰品； 允许角色携带2饰品
+I	459	Sinus Infection	鼻窦炎	0	1	20%几率发射粘性鼻屎； 鼻屎每秒造成1x角色伤害, 能粘住10秒； 不受幸运影响
+I	460	Glaucoma	青光眼	0	1	5%几率发射混乱泪弹；屏幕会稍暗一些
+I	461	Parasitoid	拟寄生物	0	1	15%几率发射虫卵； 幸运5: 50%几率； 虫卵击中时, 生成减速水迹和1只蓝蜘蛛/蓝苍蝇
+I	462	Eye of Belial	彼列之眼	299	1	↑ 射程+1.5；穿刺泪弹；泪弹击中敌人后, 获得追踪效果并伤害翻倍
+I	463	Sulfuric Acid	硫酸	0	1	↑ 伤害+0.3；25%几率发射能摧毁石头和打开门的泪弹
+I	464	Glyph of Balance	平衡符号	297	1	魂心 +2魂心；房间清理奖励和精英怪掉落角色最需要的掉落物
+I	465	Analog Stick	模拟摇杆	0	1	↑ 射速+0.35；向任意方向发射泪弹
+I	466	Contagion	传染病	0	1	房间中首个击杀的敌人会产生毒气并使周围敌人中毒；被中毒的敌人死亡仍会产生毒气
+I	467	Finger!	手指！	0	1	对手指指向的敌人持续造成0.1x角色伤害
+I	468	Shade	阴影	285	1	跟随角色移动, 有0.66秒延迟；每秒造成75点接触伤害；造成666伤害后被角色吸收, 角色获得接触伤害效果
+I	469	Depression	抑郁症	0	1	留下水迹；水迹每秒造成6点伤害；接触到云的敌人会被圣光击中
+I	470	Hushy	死寂宝宝	315	1	在房间中四处漂浮；每秒造成30点接触伤害；角色发射时停止移动；停下来时可阻挡弹幕并散射泪弹
+I	471	Lil Monstro	萌死戳宝宝	0	1	蓄力, 散射泪弹；每颗泪弹造成3.5点伤害
+I	472	King Baby	国王宝宝	0	1	其他跟班都会跟着他, 并自动向敌人发射；角色发射时停止移动；停止发射时传送回角色位置
+I	473	Big Chubby	大胖蛆	0	1	非常慢地向前冲刺；阻挡弹幕；每秒造成40.5点接触伤害
+I	474	Broken Glass Cannon	损坏的玻璃大炮	0	3	使用时变回玻璃大炮
+I	475	Plan C	计划C	305	3	对所有敌人造成9,999,999点伤害；注意： 在3秒后击杀角色
+I	476	D1	一面骰	296	3	复制房间中1随机掉落物；复制的掉落物可能与原来的不同
+I	477	Void	虚空	295	3	消耗房间中所有底座道具:；主动道具: 后续每次使用虚空时会激活其效果；↑ 被动道具: 提升2项随机属性
+I	478	Pause	暂停	0	3	暂停房间中所有敌人, 直到角色发射；角色接触暂停的敌人仍会受伤；30秒后解除暂停
+I	479	Smelter	熔炉	318	3	消耗角色持有的饰品并永久获得饰品效果；提升饰品的生成率
+I	480	Compost	堆肥	0	3	将掉落物变成蓝苍蝇/蓝蜘蛛；使现有的蓝苍蝇/蓝蜘蛛翻倍；若没有则生成1只蓝苍蝇/蓝蜘蛛
+I	481	Dataminer	数据破解	0	3	↑ 随机属性提升；↓ 随机属性降低； 当前房间中随机泪弹效果；将底座道具变为错误道具； 损坏当前房间中的所有贴图和音乐
+I	482	Clicker	遥控器	0	3	将角色换为其他随机角色；移除最近收集到的1个道具
+I	483	Mama Mega!	妈咪炸弹！	0	3	影响整层；炸碎所有障碍物；对所有敌人造成200点伤害；打开隐藏房的门；无论时间, 打开头目车轮战和死寂的门
+I	484	Wait What?	等等，啥？	0	3	使用时, 推走敌人并生成岩石波；岩石波可以开门或摧毁石头
+I	485	Crooked Penny	被掰弯的硬币	294	3	50%几率使房间中所有道具, 掉落物和箱子翻倍；50%几率将上述内容移除并生成1硬币
+I	486	Dull Razor	钝剃刀片	288	3	使角色受伤但不掉血；触发'受伤时触发'道具的效果
+I	487	Potato Peeler	土豆削皮刀	0	3	空心容器 移除1心之容器, 获得:；↑ 伤害+0.2；肉块 肉块； 当前房间中获得:；↑ 射程+1.5；贫血 留下血迹
+I	488	Metronome	节拍器	303	3	在当前房间中获得1个随机道具的效果
+I	489	D infinity	无限面骰	282	3	可以通过掉落键(使用键)更改为任意骰子道具(计数二十面骰计数二十面骰除外)
+I	490	Eden's Soul	伊甸的灵魂	289	3	根据当前房间的道具池生成2个随机道具；起始无充能
+I	491	Acid Baby	毒瘾宝宝	0	1	胶囊 每7个房间生成1随机胶囊； 使用胶囊会使房间中所有敌人中毒
+I	492	YO LISTEN!	嘿，听好！	0	1	↑ 幸运+1；使隐藏房, 标记石头和暗门的地点高亮
+I	493	Adrenaline	肾上腺素	0	1	↑ 空心之容器能提高伤害；空心之容器越多, 随后的伤害加成越高
+I	494	Jacob's Ladder	雅各布天梯	0	1	泪弹击中时, 生成1道电弧；电弧造成0.5x角色伤害；电弧可电穿最多4个其他敌人
+I	495	Ghost Pepper	断魂椒	0	1	8%几率发射蓝火, 能阻挡弹幕并造成接触伤害； 幸运10: 50%几率；火焰不断缩小, 2秒后消失
+I	496	Euthanasia	安乐死	292	1	3.33%几率发射针； 幸运13: 25%几率；针会立即击杀通常敌人, 并爆出10颗泪弹； 针击中头目造成3x角色伤害
+I	497	Camo Undies	迷彩内裤	0	1	进入房间时, 使所有敌人混乱并使角色伪装, 直到角色开始发射；↑ 伪装时移速+0.5；解除伪装时, 对角色周围造成伤害, 并获得非常短暂的射速和伤害提升
+I	498	Duality	二元性	306	1	恶魔房和天使房生成时会同时生成；进入其一, 另一个就会消失
+I	499	Eucharist	圣餐	283	1	天使房的几率为100%
+I	500	Sack of Sacks	袋中袋	298	1	每7-8个房间生成1福袋
+I	501	Greed's Gullet	贪婪的胃袋	335	1	红心 角色每持有25硬币+1心之容器
+I	502	Large Zit	大青春痘	0	1	发射时, 时不时额外发射一颗白色青春痘, 造成2x角色伤害并使敌人减速；受伤时, 向随机方向发射一颗青春痘
+I	503	Little Horn	小魔角	0	1	5%几率发射能召唤巨角恶魔的手的泪弹； 运气15: 20%几率；手会立即杀死敌人或对头目造成36点伤害；角色每秒造成7点接触伤害
+I	504	Brown Nugget	棕色粪块	316	3	生成1只向敌人发射的苍蝇炮塔；泪弹造成3.5点伤害
+I	505	Poke Go	宝可GO	0	1	进入有敌人的房间时, 20%几率生成魅惑的敌人
+I	506	BackStabber	背刺	0	1	若泪弹击中敌人后背, 则造成的伤害翻倍并造成流血, 使敌人留下水迹并在移动时受伤
+I	507	Sharp Straw	尖头吸管	0	3	对所有敌人造成1x角色伤害+敌人最大血量10%的伤害；半颗红心 造成伤害时, 15%几率生成半红心
+I	508	Mom's Razor	妈妈的剃刀	0	1	能造成流血的环绕物, 使敌人在移动时受伤； 每秒造成1.5x角色伤害
+I	509	Bloodshot Eye	血丝眼	0	1	附近有敌人时, 每0.33秒发射一颗泪弹的环绕物；泪弹造成3.5点伤害；每秒造成20点接触伤害
+I	510	Delirious	精神错乱	338	3	生成1个友好的百变怪版的头目；切换房间持续存在；注意： 一次只能激活1个头目；道具充能取决于上次生成的头目品质
+I	511	Angry Fly	愤怒苍蝇	352	1	在随机敌人周围环绕直到该敌人死亡；每秒对其他敌人造成30点接触伤害
+I	512	Black Hole	黑洞	349	3	可投掷的黑洞, 会吸入所有东西；每秒造成6点接触伤害；摧毁附近的石头；持续6秒
+I	513	Bozo	派对帽	353	1	↑ 伤害+0.1；魂心 +1魂心； 几率魅惑/恐惧敌人；受伤时, 5%几率生成1个彩虹大便
+I	514	Broken Modem	损坏的调制解调器	354	1	随机间隔使一些敌人和弹幕短暂停滞；暂停的弹幕消失；25%几率使清理房间奖励翻倍
+I	515	Mystery Gift	神秘礼物	350	3	根据当前房间的道具池生成1个随机道具；几率生成煤块煤块/大便便便
+I	516	Sprinkler	洒水器	351	3	生成1个洒水器, 转圈发射泪弹
+I	517	Fast Bombs	快速炸弹	356	1	炸弹 +7炸弹；移除放置炸弹的冷却；炸弹相互之间不会击退
+I	518	Buddy in a Box	伙伴盲盒	355	1	与合作宝宝外观一样的跟班；随机泪弹效果；效果每层都会变化
+I	519	Lil Delirium	精神错乱宝宝	357	1	每10秒变成随机跟班
+I	520	Jumper Cables	跨接电缆	367	1	每击杀15个敌人主动道具充能1格
+I	521	Coupon	代金券	364	3	使商店/恶魔房的随机1个物品免费；商店 持有时, 进入商店必有1个商店物品打折
+I	522	Telekinesis	念力	365	3	使靠近角色的敌人弹幕停滞3秒, 结束后弹幕会被抛开；效果期间推开靠近的敌人
+I	523	Moving Box	搬家盒	366	3	使用时, 储存当前房间中最多10掉落物；再次使用将储存物放回地上；允许角色在房间之间搬东西
+I	524	Technology Zero	科技零	369	1	泪弹以电弧连接； 电弧每秒造成4.5x角色伤害
+I	525	Leprosy	麻风病	368	1	受伤时, 生成1个阻挡弹幕的环绕物；同时最多有3个环绕物；环绕物受伤过多后被摧毁
+I	526	7 Seals	七印	372	1	生成小天启骑士跟班, 能生成对应的蝗虫；骑士及其蝗虫每10秒更换一次
+I	527	Mr. Me!	自我先生！	371	3	几秒内显示可移动光标, 随后生成幽灵, 根据光标位置:；打开门或箱子；带回物品； 50%几率在商店/恶魔房偷东西；攻击敌人直到目标死亡；炸开墙/石头/天使雕像/店主/机器/乞丐；按下压力板
+I	528	Angelic Prism	天使棱镜	373	1	棱镜环绕物；友方泪弹击中它会分裂成4个
+I	529	Pop!	噗！	374	1	角色的泪弹会彼此弹开, 停止移动时消失
+I	530	Death's List	死神名册	376	1	按顺序击杀标记的敌人可获得奖励
+I	531	Haemolacria	泪血症	377	1	↑ 伤害+1；↑ 伤害修正x1.5；↓ 射速修正x0.33；↓ 射程x0.8；角色的泪弹呈抛物线前进, 击中时分裂成更小的泪弹
+I	532	Lachryphagy	食泪症	378	1	角色的泪弹前进时减速, 停止后会爆裂成8颗小泪弹；泪弹可以合并变大
+I	533	Trisagion	三圣颂	380	1	角色的泪弹由光束弹取代；每秒造成15次0.33x角色伤害
+I	534	Schoolbag	书包	379	1	允许角色持有2个主动道具；按掉落键(使用键)切换
+I	535	Blanket	毛毯	385	1	治疗1红心；魂心 +1魂心； 进入头目房时产生神圣屏障护盾, 阻挡1次伤害
+I	536	Sacrificial Altar	祭坛	383	3	献祭最多2个跟班并生成同样数量的恶魔房道具；硬币 将蓝蜘蛛/蓝苍蝇变成硬币
+I	537	Lil Spewer	呕吐虫宝宝	384	1	胶囊 生成1随机胶囊；发射一条水迹；每次使用胶囊后, 水迹类型改变
+I	538	Marbles	弹珠袋	386	1	生成3随机饰品；熔炉 受伤时, 10%几率消耗角色持有的饰品并永久获得其效果
+I	539	Mystery Egg	神秘的卵	387	1	受伤时, 生成1个魅惑的敌人；未受伤清理的房间越多, 生成的帮手更强
+I	540	Flat Stone	扁石	382	1	角色的泪弹会在地面弹起； 每次弹起对附近敌人造成0.25x角色伤害
+I	541	Marrow	骨髓	392	1	红心 生成3红心；骨心容器 +1骨心
+I	542	Slipped Rib	滑肋骨	393	1	环绕物；反弹敌人弹幕
+I	543	Hallowed Ground	圣地大便	398	1	受伤时, 生成白大便；在大便光环中时:；↑ 射速修正x2.5；↑ 伤害修正x1.2；追踪泪弹；50%几率阻挡伤害
+I	544	Pointy Rib	尖肋骨	394	1	漂浮在角色前方的骨刺；每秒造成6x角色伤害
+I	545	Book of the Dead	亡者之书	401	3	当前房间中每击杀1个敌人, 生成1个骨头环绕物/魅惑的骷髅仔；最多生成8个
+I	546	Dad's Ring	爸爸的戒指	400	1	获得能使敌人石化的光环
+I	547	Divorce Papers	离婚协议书	397	1	↑ 射速+0.7；骨心容器 +1骨心； 生成神秘纸片饰品
+I	548	Jaw Bone	颌骨	395	1	回旋镖状的跟班；造成7点接触伤害；能捡起并带回掉落物
+I	549	Brittle Bones	脆骨症	396	1	骨心容器 角色所有的心之容器由6空骨心取代；失去骨心时:；↑ 射速+0.4；向四周方向发射8颗骨头泪弹
+I	550	Broken Shovel	铲子碎片	0	3	妈腿会持续攻击角色；使用后, 在当前房间中(或头目车轮战1波次)妈腿攻击停止；注意： (试着带着它通过头目车轮战!)
+I	551	Broken Shovel	铲子碎片	0	1	破铲子的第二部分；注意： 在"暗室"的土丘上使用铲子
+I	552	Mom's Shovel	妈妈的铲子	0	3	生成通往下一层的活板门； 在有装饰(草/碎石/纸/宝石等)的地板上使用时, 改为生成暗门；注意： 在"暗室"的土丘上使用铲子
+I	553	Mucormycosis	毛霉菌病	0	1	25%几率发射粘性孢子泪弹； 不受幸运影响；孢子命中后2.5秒爆炸, 造成伤害, 使附近敌人中毒并释放更多孢子
+I	554	2Spooky	恐怖如斯	0	1	使近距离的敌人恐惧
+I	555	Golden Razor	金剃刀片	0	3	硬币 拾起时+5硬币； 花费5硬币, 并在当前房间中获得:；↑ 伤害+1.2
+I	556	Sulfur	炼金硫磺	0	3	在当前房间中获得硫磺火硫磺火；多次使用使伤害更高, 激光更大
+I	557	Fortune Cookie	幸运饼干	0	3	获得其一:；1条预言；魂心 1魂心；符文 1符文/魂石；卡牌 1塔罗牌； 1饰品
+I	558	Eye Sore	眼瘤	0	1	几率向随机方向发射1-3颗额外泪弹； 不受运气影响
+I	559	120 Volt	220伏	0	1	反复电击附近敌人； 电击每秒造成3.75x角色伤害；电弧可电穿最多4个其他敌人
+I	560	It Hurts	好疼	0	1	受伤时, 在当前房间中获得:；↑ 首次受伤射速+1.2；↑ 后续受伤射速+0.4；在角色周围释放10颗泪弹；泪弹击中时留下水迹
+I	561	Almond Milk	杏仁奶	0	1	↑ 射速修正x4；↓ 伤害修正x0.3；↓ 泪弹尺寸-0.16；泪弹随机获得蠕虫饰品和一些道具的效果
+I	562	Rock Bottom	谷底石	0	1	↑ 本局游戏中属性不会再降低
+I	563	Nancy Bombs	魅彩炸弹	0	1	炸弹 +5炸弹；炸弹具有随机爆炸效果
+I	564	A Bar of Soap	肥皂	0	1	↑ 射速+0.5；↑ 弹速+0.2
+I	565	Blood Puppy	嗜血小宠	0	1	追击敌人；击杀15个敌人后, 会造成更多伤害, 每击杀10个敌人掉落半红心, 但也会尝试对角色造成伤害；击杀40个敌人后, 会造成更多伤害, 掉落整红心, 可以摧毁石头；对其造成足够多伤害可使其回到第一阶段
+I	566	Dream Catcher	捕梦网	0	1	半颗魂心 进入新层时+1半魂心；在每层过场噩梦中显示下一层的头目战和宝箱房道具
+I	567	Paschal Candle	逾越节蜡烛	0	1	↑ 若清理房间且不受伤害, 则射速+0.4；最多+2(5个房间)
+I	568	Divine Intervention	神圣干预	0	1	双击发射键产生护盾；护盾持续1秒, 能推开敌人, 反弹敌人弹幕和激光
+I	569	Blood Oath	血誓	0	1	注意： 进入新层时, 吸走角色的所有红心, 但根据失去的红心获得移速和伤害加成；致死时保留半红心；对于受击效果, 每失去半红心都算作单独一击
+I	570	Playdough Cookie	黏土饼干	0	1	角色的每颗泪弹都有不同的颜色和效果
+I	571	Orphan Socks	孤儿的袜子	0	1	↑ 移速+0.3；魂心 +2魂心；免疫水迹和尖刺
+I	572	Eye of the Occult	玄秘魔眼	0	1	↑ 伤害+1；↑ 射程+2；↓ 弹速-0.16；角色的泪弹飞行时可控
+I	573	Immaculate Heart	无瑕圣心	0	1	↑ 红心 +1心之容器；↑ 伤害修正x1.2； 回满血；20%几率额外发射1颗环绕灵体泪弹
+I	574	Monstrance	圣体匣	0	1	角色获得造成伤害的光环；敌人越靠近角色, 光环造成的伤害越高
+I	575	The Intruder	侵体蜘蛛	0	1	蜘蛛埋在角色头里, 额外发射4颗减速泪弹, 造成1.5点伤害；受伤时, 蜘蛛离开头并追击敌人
+I	576	Dirty Mind	龌龊之心	0	1	所有粪滴敌人变得友好；摧毁大便时, 生成1-4个粪滴；粪滴类型取决于大便类型；石头可能会由大便取代
+I	577	Damocles	达摩克里斯之剑	0	3	在角色头上悬着剑, 并使底座道具翻倍；有价格或箱子中的道具不翻倍；注意： 受伤后, 剑每帧有极低几率立即击杀角色；无敌效果可以避免死亡
+I	578	Free Lemonade	免费柠檬水	0	3	生成大范围的黄色水迹；水迹每秒造成24点伤害
+I	579	Spirit Sword	英灵剑	0	1	攻击方式改为挥剑； 剑造成3x角色伤害+3.5的伤害, 挥剑速度与按发射键速度一样快； 可蓄力发动旋转攻击；满血时发射剑气
+I	580	Red Key	红钥匙	0	3	在常规房间旁产生门形轮廓指示的红色房间；红色房间可以是特殊房间； 进入13x13地图范围外的房间时, 将角色传送至错误房
+I	581	Psy Fly	灵能苍蝇	0	1	追击并反弹敌人弹幕；每秒造成15点接触伤害
+I	582	Wavy Cap	迷幻蘑菇	0	3	↑ 射速+0.75；↓ 移速-0.03；扭曲画面；每次使用后需要更多充能；离开或清理房间可减弱效果
+I	583	Rocket in a Jar	罐中火箭	0	1	炸弹 +5炸弹；发射时放置炸弹, 炸弹由发射火箭取代
+I	584	Book of Virtues	美德之书	0	3	持有时, 天使房几率+12.5%；生成1魂火环绕跟班, 发射灵体泪弹但可被摧毁；与其它主动道具组合可产生特殊魂火；天使房 将第一个恶魔房变为天使房； 恶魔交易后仍会出现天使房
+I	585	Alabaster Box	白玉香膏盒	0	3	必须通过拾起魂心充能, 使用时生成:；魂心 3魂心；天使房 2个天使房道具；恶魔房 若已进行过恶魔交易, 则改为2魂心和1个天使房道具
+I	586	The Stairway	天堂阶梯	0	1	天使房 在每层的初始房间生成梯子, 通向特殊天使房商店
+I	588	Sol	太阳	0	1	首领房 揭示头目房位置； 击败头目后, 在本层获得:；↑ 伤害+3；↑ 幸运+1； 太阳的效果；电池 将主动道具完全充能； 移除诅咒
+I	589	Luna	月亮	0	1	每层额外增加1个隐藏房和超级隐藏房；每层揭示1个隐藏房； 隐藏房内有光束, 接触时在本层获得:；↑ 射速+0.5；↑ 每层首个光柱额外+0.5射速；半颗魂心 1半魂心
+I	590	Mercurius	水星	0	1	↑ 移速+0.4；大多数门会永久保持打开
+I	591	Venus	金星	0	1	↑ 红心 +1心之容器； 治疗1红心； 魅惑附近敌人
+I	592	Terra	地球	0	1	↑ 伤害+1；角色的泪弹由石头取代；石头伤害不定, 可摧毁障碍物并有更强的击退力
+I	593	Mars	火星	0	1	双击移动键使角色冲锋； 冲锋时角色无敌, 造成4x角色伤害+8的伤害； 3秒冷却
+I	594	Jupiter	木星	0	1	↑ 空心容器 +2空心之容器；↓ 移速-0.3； 治疗2红心； 静止不动时, 移速逐渐升高至+0.5； 移动时释放毒气； 免疫中毒
+I	595	Saturnus	土星	0	1	进入房间时生成7颗泪弹在角色周围环绕；这些泪弹持续13秒, 造成1.5x角色伤害+5的伤害；敌人弹幕有几率加入环绕
+I	596	Uranus	天王星	0	1	角色发射冰冻泪弹, 击杀敌人时使其冻结；可以推开冻结的敌人, 撞碎时向四周发射10个冰锥
+I	597	Neptunus	海王星	0	1	不发射时3秒内累积射速加成；角色发射时降低射速加成
+I	598	Pluto	冥王星	0	1	↑ 射速+0.7；角色大幅缩小, 允许挤过物体；弹幕可以越过角色
+I	599	Voodoo Head	巫毒娃娃头	0	1	诅咒房 每层额外生成1个诅咒房；升级诅咒房的布局和奖励；硬币 每个诅咒房生成1硬币
+I	600	Eye Drops	眼药水	0	1	↑ 左眼射速修正x1.4
+I	601	Act of Contrition	痛悔短祷	0	1	↑ 射速+0.7；永恒之心 +1永恒之心； 进行过恶魔交易后天使房仍然会出现； 减缓受红心伤害后减少恶魔房/天使房的几率
+I	602	Member Card	会员卡	0	1	商店 在商店内生成1个通往地下商店的暗门, 售卖饰品, 符文, 卡牌, 特殊心和任意道具池的道具
+I	603	Battery Pack	电池组	0	1	电池 生成2-4电池；电池 将主动道具完全充能
+I	604	Mom's Bracelet	妈妈的手镯	0	3	允许角色举起并投掷石头/TNT/大便/友好粪滴/寄居骷髅等障碍物；举起的东西可以带到其他房间
+I	605	The Scooper	挖眼勺	0	3	↑ 右眼伤害修正x1.35； 在当前房间中召唤1个眼球跟班, 每秒造成36点伤害并留下血迹
+I	606	Ocular Rift	邪眼裂口	0	1	5%几率发射在落地时生成裂隙的泪弹； 幸运15: 20%几率；裂隙每秒造成3x角色伤害, 并吸引附近的敌人, 掉落物和弹幕
+I	607	Boiled Baby	脓液囊宝宝	0	1	向四周随机喷射泪弹；泪弹造成3.5或5.25点伤害
+I	608	Freezer Baby	冰冻宝宝	0	1	发射石化泪弹, 造成3.5点伤害； 击杀时使敌人冻结
+I	609	Eternal D6	永恒六面骰	0	3	重置房间中所有道具；25%几率删除道具而不是重置
+I	610	Bird Cage	鸟肥笼	0	1	角色在房间中首次受伤时, 跃向敌人；造成45点伤害并释放岩石波；之后追击敌人, 每秒造成6.5点接触伤害
+I	611	Larynx	声带	497	3	角色怒吼, 击退周围的敌人并造成伤害；充能越多, 怒吼效果越强
+I	612	Lost Soul	迷失游魂	0	1	受伤时时死亡, 会在下一层重生；如果存活时带到下一层, 生成:；魂心 3魂心；永恒之心 2永恒之心；宝箱房 1个宝箱房道具；天使房 1个天使房道具
+I	614	Blood Bombs	鲜血炸弹	0	1	↑ 红心 +1心之容器； 治疗5红心；半颗红心 若角色没有炸弹, 则可以花费半红心放置炸弹；角色的炸弹会留下血迹
+I	615	Lil' Dumpy	屁球宝宝	0	1	角色即将受伤时, 弹开敌人或弹幕；几率反弹其周围的弹幕；弹开后需要触碰才能再次激活
+I	616	Bird's Eye	鸟眼椒	0	1	8%几率发射红火, 阻挡敌人弹幕并造成接触伤害； 幸运11: 50%几率；火焰造成或阻挡4次伤害后或10秒后消失
+I	617	Lodestone	磁石	0	1	17%几率发射使敌人磁化的泪弹； 运气5: 100%几率；磁化的敌人吸引掉落物, 弹幕和其它敌人
+I	618	Rotten Tomato	烂番茄	0	1	17%几率发射标记敌人的泪弹； 运气5: 100%几率；被标记的敌人会被其他敌人攻击
+I	619	Birthright	长子名分	0	1	不同角色效果不同
+I	621	Red Stew	红豆汤	0	1	↑ 伤害+21.6； 回满血；增加的伤害在3分钟内会不断衰减；效果尚存时击杀敌人会延长时间
+I	622	Genesis	创世记	0	3	移除角色的所有道具和掉落物；将角色传送至特殊的卧室, 内有掉落物和箱子；每移除1个道具, 角色就可从来自相同道具池的3个道具选择；离开卧室时, 将角色带到下一层
+I	623	Sharp Key	尖头钥匙	0	3	钥匙 +5钥匙；向角色发射方向投掷角色的1钥匙；投掷的钥匙可造成伤害, 摧毁障碍物或开门；被钥匙击杀的敌人有几率掉落箱子里的物品, 包括道具
+I	624	Booster Pack	扩展包	0	1	卡牌 生成5随机卡牌
+I	625	Mega Mush	超级蘑菇	0	3	角色巨化并获得:；↑ 伤害修正x4；↑ 射程+2；↓ 射速-1.9；无敌；能踩碎障碍物和敌人； 持续30秒, 能在房间之间和层之间持续
+I	626	Knife Piece 1	菜刀碎片1	0	1	与菜刀碎片2菜刀碎片2结合变为可投掷的菜刀, 造成25点伤害；菜刀能打开红色肉门
+I	627	Knife Piece 2	菜刀碎片2	0	1	与菜刀碎片1菜刀碎片1结合变为可投掷的菜刀, 造成25点伤害；菜刀能打开红色肉门
+I	628	Death Certificate	死亡证明	0	3	将角色传送至含有所有游戏道具的一层；拾起1个道具后回到之前的房间
+I	629	Bot Fly	机器苍蝇	0	1	发射能摧毁敌人弹幕的护盾泪弹；每秒造成3点接触伤害
+I	631	Meat Cleaver	切肉刀	0	3	使敌人分裂为2个40%血量的小型版本；本身能分裂的敌人(比如嫉妒)改为造成分裂所需的伤害；对无法分裂的敌人造成25点伤害
+I	632	Evil Charm	邪眼护符	0	1	↑ 幸运+2；免疫火焰伤害, 混乱, 恐惧, 蜘蛛网, 毒气效果；获得1秒水迹免疫
+I	633	Dogma	教条	0	1	↑ 移速+0.1；↑ 伤害+2；飞行, 单次神圣屏障神圣屏障护盾；红心 若角色少于6心, 则以红心和魂心治疗至6心
+I	634	Purgatory	炼狱恶鬼	0	1	在有敌人的房间中的地面生成红色裂缝；走过裂缝时会召唤追踪爆炸幽灵
+I	635	Stitches	织布魔偶	0	3	生成1个跟班, 向角色发射方向移动；使用时, 角色与跟班互换位置, 并短暂无敌；传送到物体上可以造成伤害或将其摧毁
+I	636	R Key	R键	0	3	整局重新开始；已收集的道具, 饰品, 属性和掉落物保留；计时器不重置
+I	637	Knockout Drops	强力安眠药	0	1	10%几率发射拳头, 对敌人造成强力击退和混乱； 运气9: 100%几率；撞到墙/障碍物的敌人会受到伤害
+I	638	Eraser	橡皮擦	0	3	掷出橡皮, 秒杀击中的敌人；击杀的敌人在本局游戏中不会再出现；对头目造成15点伤害；每层只能使用一次
+I	639	Yuck Heart	难吃的心	0	3	腐心 +1腐心
+I	640	Urn of Souls	灵魂之瓮	0	3	喷射火焰；击杀1个敌人, 瓮增加1格充能
+I	641	Akeldama	血田	0	1	在有敌人的房间中, 在角色身后产生一串泪弹；泪弹造成3.5点伤害
+I	642	Magic Skin	玄奇驴皮	0	3	生成当前房间道具池的1个道具；将1心之容器/1骨心/2魂心变为1碎心；生成当前房间道具池的1个道具；注意： 若角色不再持有, 则有几率将后续道具替换(1次使用后33%, 2次后50%, 3次后100%)；若玄奇驴皮在本层道具底座上, 则降低几率
+I	643	Revelation	终末天启	0	1	魂心 +2魂心；飞行； 可蓄力发射高伤害圣光柱；不会取代角色的泪弹
+I	644	Consolation Prize	安慰奖	0	1	↑ 提升角色速度/射速/伤害/射程中最低的属性；根据角色持有的最少掉落物, 生成3硬币/1炸弹/1钥匙
+I	645	Tinytoma	小畸胎瘤	0	1	阻挡弹幕的大型环绕物；每秒造成3.5点接触伤害；受击3次时, 分裂为更小的畸胎瘤；小畸胎瘤被摧毁时产生蓝蜘蛛；被完全摧毁时, 5秒后重生
+I	646	Brimstone bombs	硫磺火炸弹	0	1	炸弹 +5炸弹；硫磺火 角色的炸弹爆炸时, 释放十字血柱；血柱不会伤到角色
+I	647	4.5 Volt	4.5伏特	0	1	清理房间不再对主动道具充能；对敌人造成伤害时缓慢充能；充能所需伤害量随层数提升
+I	649	Fruity Plum	甜甜糖梅宝	0	1	在房间中斜角前进, 向路径上发射泪弹, 造成3点伤害；每秒造成6点接触伤害
+I	650	Plum Flute	糖梅溜溜笛	0	3	在当前房间中召唤1只友好的糖梅宝宝, 持续10秒
+I	651	Star of Bethlehem	伯列恒之星	0	1	从本层初始房间向首领房头目房缓慢移动；角色领先则移动加快, 角色落后则移动减慢；站在光环中获得:；↑ 射速修正x2.5；↑ 伤害修正x1.8；追踪泪弹；50%几率忽略伤害
+I	652	Cube Baby	冰块宝宝	0	1	经过时可踢开； 使敌人减速, 根据速度造成最多17.5点接触伤害； 击杀时使敌人冻结
+I	653	Vade Retro	驱魔护符	0	3	持有时, 非幽灵的敌人在死亡时生成小的红色幽灵；使用时, 引爆所有红色幽灵；使用时, 也会击杀所有血量低于50%的幽灵类敌人(包括头目)
+I	654	False PHD	伪造药学博士证	0	1	黑心 +1黑心；胶囊 识别所有胶囊；胶囊 好胶囊变为坏的；↑ 吃降低属性的胶囊, 伤害+0.6；黑心 吃其它坏胶囊, 生成1黑心
+I	655	Spin to Win	幸运转盘	0	3	获得1个陀螺环绕物, 阻挡敌人弹幕, 每秒造成10.5点接触伤害；↑ 使用时获得:；↑ 移速+0.5；提升环绕物的速度和伤害
+I	657	Vasculitis	血管炎	0	1	敌人死亡时爆出泪弹, 继承角色的泪弹效果
+I	658	Giant Cell	巨细胞	0	1	受伤时生成小以撒；小以撒追击附近敌人并向其发射
+I	659	Tropicamide	托吡卡胺	0	1	↑ 射程+2.5；↑ 泪弹尺寸+0.22
+I	660	Card Reading	牌意解读	0	1	在每层的初始房间中生成2个传送门；离开房间时传送门消失； 红色: 头目房； 黄色: 宝箱房； 蓝色: 隐藏房
+I	661	Quints	五胞胎	0	1	敌人死亡处生成1个不动跟班；最多5个跟班
+I	663	Tooth and Nail	肉中刺	0	1	每6秒获得1秒无敌；效果触发前角色会闪光
+I	664	Binge Eater	大胃王	0	1	↑ 红心 +1心之容器； 回满血；所有底座道具会周期性地切换为食物道具；拾起食物道具时获得:； 额外治疗1红心；↑ 暂时伤害+3.6；↑ 永久提升2项属性(取决于食物)；↓ 永久移速-0.03
+I	665	Guppy's Eye	嗝屁猫的眼睛	0	1	在打开或摧毁前, 揭示宝箱箱子, 福袋, 店主, 火堆的内容
+I	667	Strawman	稻草人	503	1	炸弹 +1炸弹； 生成店主作为第二个角色；店主死亡时生成蓝蜘蛛并永久移除稻草人及其拾起的道具； 店主活着时恶魔交易花费硬币；注意： 店主也能拾起剧情道具
+I	668	Dad's Note	爸爸的便条	0	1	开始回溯；之前留在宝箱房或首领房头目房的饰品会变成红钥匙碎片
+I	669	Sausage	腊肠	0	1	↑ 红心 +1心之容器；↑ 移速+0.2；↑ 射速+0.5；↑ 伤害+0.5；↑ 射程+2.5；↑ 弹速+0.16；↑ 幸运+1； 回满血； 恶魔房/天使房几率+6.9%； 星象房几率+6.9%
+I	670	Options?	选择？	0	1	允许角色从两个不同的房间清理奖励中选择
+I	671	Candy Heart	糖心	0	1	↑ 用红心治疗时, 永久获得随机属性提升；红心 生成1红心
+I	672	A Pound of Flesh	一磅肉	0	1	恶魔交易消耗硬币； 商店道具花费心之容器； 商店消耗品被尖刺环绕
+I	673	Redemption	赎罪	0	1	进入恶魔房且不拿任何道具/掉落物后, 进入新层获得:；↑ 伤害+1；魂心 +1魂心
+I	674	Spirit Shackles	灵魂枷锁	0	1	承受致命伤害时, 将角色变为幽灵并被锁链束缚在尸体上, 留有半心继续战斗；幽灵存活10秒后, 角色重生；必须通过拾起魂心充能
+I	675	Cracked Orb	碎裂的宝珠	0	1	受伤时:；打开房间中所有上锁的门；揭示地图上1个随机房间；摧毁所有标记石头和暗门石头
+I	676	Empty Heart	空虚之心	0	1	空心容器 当不多于1红心开始新层时, +1空心之容器
+I	677	Astral Projection	灵魂出窍	0	1	在有敌人的房间中首次受伤时, 获得:；灵体泪弹；飞行；抵消下次伤害；时间暂停2秒；2秒内逐渐提升移速和射速
+I	678	C Section	剖腹产	0	1	角色的泪弹由蓄力攻击取代, 发射追踪灵体胎儿； 胎儿每秒造成2.8x角色伤害
+I	679	Lil Abaddon	亚巴顿宝宝	0	1	虚空之喉 蓄力并发射虚空之喉进行攻击的跟班；1秒内造成52.5点伤害
+I	680	Montezuma's Revenge	水土不服症	0	1	蓄力后方发射短程高伤害光柱；不取代角色泪弹
+I	681	Lil Portal	黑洞宝宝	0	1	双击发射键可发射传送门；发射后造成接触伤害；消耗经过的掉落物；消耗掉落物会提升其尺寸, 伤害并生成1只蓝苍蝇；消耗2-3掉落物生成至特殊房间的传送门, 跟班在本层后续中消失；房间中的内容本局持续存在
+I	682	Worm Friend	触手朋友	0	1	有时会从地面伸出一条触手束缚敌人；受缚的敌人每秒受到8点伤害, 减速并无法移动
+I	683	Bone Spurs	骨刺	0	1	敌人死亡时生成骨片；骨片可阻挡弹幕并造成接触伤害
+I	684	Hungry Soul	饥饿幽魂	0	1	击杀敌人时, 33%几率生成幽灵；幽灵追击敌人, 造成接触伤害并在5秒后爆炸；角色不受该爆炸伤害
+I	685	Jar of Wisps	魂火罐	0	3	生成1随机魂火；每次使用多生成1魂火, 最多12个
+I	686	Soul Locket	灵魂吊坠	0	1	↑ 拾起魂心时, 永久获得随机属性提升；魂心 生成1魂心
+I	687	Friend Finder	寻友护符	0	3	生成1个永久魅惑的敌人, 并模拟角色移动和攻击
+I	688	Inner Child	内在孩童	0	1	+1生命；死亡时:；角色在相同房间以半心重生；↑ 移速+0.2；↑ 体型大幅变小
+I	689	Glitched Crown	错误王冠	491	1	底座道具在5个随机道具之间快速切换
+I	690	Belly Jelly	肚肚软糖	492	1	敌人能被角色弹开；50%几率抵消接触伤害；50%几率反弹敌人弹幕
+I	691	Sacred Orb	十字圣球	501	1	阻止品质为0 品质/1 品质的道具生成；33%几率重置品质为2 品质的道具
+I	692	Sanguine Bond	血色羁绊	494	1	在恶魔房中生成地刺；在地刺上受伤可获得:；35%: 无；33%: ↑ 伤害+0.5；15%: 6硬币；10%: 2黑心；5%: 随机恶魔房道具；2%: 利维坦套装
+I	693	The Swarm	虫群	495	1	获得8只环绕苍蝇；清理房间后, 生成1只新苍蝇；阻挡弹幕后, 苍蝇变成蓝苍蝇
+I	694	Heartbreak	心碎	496	1	↑ 每个碎心+0.25伤害；碎心 +3碎心；碎心 致死时, 致死伤害改为+2碎心；注意： 角色12碎心时死亡
+I	695	Bloody Gust	嗜血腥风	0	1	受伤时, 在本层获得:；↑ 移速提升；↑ 射速提升；最多移速+1.02, 射速+3
+I	696	Salvation	救恩	499	1	角色周围环绕光环；站在光环中过久的敌人受到十字光柱攻击；受伤时, 在本层中提升光环的大小
+I	697	Vanishing Twin	消失的胞胎	0	1	进入头目房时, 生成头目的复制体；击败复制体可额外生成1个道具；复制体更慢, 血量只有75%
+I	698	Twisted Pair	作孽双子	502	1	发射与角色相同属性和效果泪弹的2个跟班； 造成0.375x角色伤害
+I	699	Azazel's Rage	阿撒泻勒之怒	498	1	硫磺火 清理4个房间后, 进入新房间时, 发射大型硫磺火激光
+I	700	Echo Chamber	回声室	504	1	使用符文/卡牌/胶囊时, 也使用在拾起回声室之后使用的最近3个符文/卡牌/胶囊
+I	701	Isaac's Tomb	以撒的坟墓	505	1	每层开始时生成1旧宝箱旧箱子；旧箱子需要1钥匙打开, 含有魂心/饰品/天使房道具/妈妈, 爸爸相关的道具
+I	702	Vengeful Spirit	复仇之魂	506	1	受伤时, 生成1环绕魂火；魂火发射泪弹, 不阻挡弹幕, 下一层消失；最多6魂火
+I	703	Esau Jr.	小以扫	507	3	在当前角色和小以扫之间切换；小以扫拥有3黑心, 伤害+2, 飞行, 首次使用时获得与主角色等量的随机道具；两个角色道具和血量独立；注意： 任意角色死亡, 游戏结束
+I	704	Berserk!	狂怒！	590	3	电池 造成伤害时充能； 5秒内获得:；↑ 移速+0.4；↑ 射速修正x0.5；↑ 射速+2；↑ 伤害+3；只能使用特定近战武器, 能反弹弹幕； 击杀敌人可延长此状态1秒, 并获得短暂无敌
+I	705	Dark Arts	暗仪刺刀	587	3	1秒内(发射前)获得:；↑ 移速+1；角色可穿过敌人/弹幕并使其静止；效果结束时, 伤害静止的敌人, 移除静止的弹幕, 在角色位置产生冲击；穿过的敌人/弹幕越多, 伤害和冲击越强
+I	706	Abyss	无底坑	597	3	消耗房间中所有底座道具并对应生成蝗虫跟班；一些道具会生成特殊蝗虫； 蝗虫造成1x角色伤害, 并根据道具品质修正:；0 品质 - 0.5x；1 品质 - 0.75x；2 品质 - 1.0x；3 品质 - 1.5x；4 品质 - 2.0x
+I	707	Supper	晚餐	0	1	↑ 红心 +1心之容器； 治疗1红心
+I	708	Stapler	订书机	0	1	↑ 伤害+1；角色所有泪弹都从右眼发射
+I	709	Suplex!	背摔！	0	3	角色向移动方向冲刺；冲到敌人或头目时将其举起并摔在地上；根据角色体型造成摔伤并产生岩石波；冲刺和摔击时角色无敌
+I	710	Bag of Crafting	合成宝袋	586	3	收集最多8个掉落物, 不能再拿出；集满时使用可将掉落物合成为道具；道具品质取决于掉落物品质
+I	711	Flip	生死逆转	592	3	进入有底座道具的房间时, 在底座上显示另一个虚道具；使用时, 调换虚实道具位置；在拿走第一个道具后使用生死逆转时, 允许角色拾起另一个；注意： 单独的虚道具在离开房间后消失
+I	712	Lemegeton	所罗门魔典	599	3	生成1个环绕物, 获得随机道具的效果；该道具由25%几率来自当前房间的道具池, 75%几率来自宝箱房/头目房/商店道具池
+I	713	Sumptorium	圣血吸管	589	3	移除半心并创造1个血团；血团复制角色的泪弹；不同类型的心产生不同血量, 伤害和泪弹效果的血团
+I	714	Recall	召回	0	3	从任意距离召回遗骸的身体；遗骸之魂在遗骸返回时无敌
+I	715	Hold	保留	0	3	若未存有大便, 则将下一个大便存入；若存有大便, 则使用该大便
+I	716	Keeper's Sack	店主的胯袋	0	1	拾起时, 生成3硬币和1钥匙；商店 每花费3硬币获得其一:；↑ +0.03移速；↑ 伤害+0.5；↑ 射程+0.25
+I	717	Keeper's Kin	店主的亲友	596	1	石头和障碍物在被摧毁时生成2只蓝蜘蛛；石头在有敌人的房间中时不时会产生蓝蜘蛛
+I	719	Keeper's Box	店主的盒子	0	3	商店 生成1个可购买的商店道具/掉落物
+I	720	Everything Jar	百宝罐	0	3	根据充能量生成掉落物；充能奖励:； 1:大便 2:硬币 3:炸弹 4:钥匙； 5:红心 6:胶囊 7:卡牌 8:魂心； 9:金心 10:金钥匙 11:金炸弹； 12充能时触发一个随机强力效果
+I	721	TMTRAINER	错误技	500	1	使后续道具都为错误道具；错误道具的效果完全随机
+I	722	Anima Sola	孤魂铁索	600	3	禁锢离角色最近的敌人5秒；被禁锢的敌人无法移动或攻击
+I	723	Spindown Dice	计数二十面骰	584	3	将房间中所有道具重置为内部ID减1的道具
+I	724	Hypercoagulation	高凝血	585	1	红心 受伤时, 根据受伤量掉落半红心或整红心；产生的红心弹出并在1.5秒后消失
+I	725	IBS	大肠激躁症	588	1	造成足够伤害使角色闪红色；闪红时松开发射键, 触发其一:；投掷1个随机大便；产生增益水迹；放毒屁；生成5个激活的炸弹
+I	726	Hemoptysis	咯血症	591	1	双击发射键使角色咯血；咯血造成1.5x角色伤害；1秒冷却； 硫磺火激光对受影响的敌人造成额外伤害
+I	727	Ghost Bombs	幽灵炸弹	594	1	炸弹 +5炸弹；爆炸时生成幽灵追击敌人；幽灵每秒造成2x角色伤害, 并在10秒后爆炸
+I	728	Gello	格罗	595	3	在当前房间中, 角色会迸出恶魔跟班；恶魔向最近的敌人发射, 模仿角色属性和泪弹效果； 其泪弹造成0.75x角色伤害
+I	729	Decap Attack	飞头攻击	598	3	向一方向投掷角色的头；头造成接触伤害, 在落点发射泪弹；再次使用或接触时, 将头收回
+I	730	Glass Eye	玻璃眼	0	1	↑ 伤害+0.75；↑ 幸运+1
+I	731	Stye	麦粒肿	0	1	↑ 右眼伤害修正x1.28；↑ 右眼射程+6.5；↓ 右眼弹速-0.3
+I	732	Mom's Ring	妈妈的戒指	0	1	↑ 伤害+1；符文 生成1随机符文/魂石
